@@ -184,7 +184,7 @@
 |**2026-11-23**|**Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action**|Seongchan Kim et.al.|[2611.31240](http://arxiv.org/abs/2611.31240)|null|
 |**2026-11-23**|**Two messages suffice for quantum interactive proof systems**|Yupan Liu et.al.|[2611.31236](http://arxiv.org/abs/2611.31236)|null|
 |**2026-11-23**|**Nonabelianization map for the $W_{3,c=2}$ conformal blocks. Part I**|Qianyu Hao et.al.|[2611.31232](http://arxiv.org/abs/2611.31232)|null|
-|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**| Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
+|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**|Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
 |**2026-11-23**|**Central limit theorem for energies of determinantal point processes on complex manifolds I**|Hao Wu et.al.|[2611.31229](http://arxiv.org/abs/2611.31229)|null|
 |**2026-11-23**|**Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ**|Daniel Theron et.al.|[2611.31228](http://arxiv.org/abs/2611.31228)|null|
 |**2026-11-23**|**A proof of the chemical recurrence conjecture in two dimensions**|Andrea Agazzi et.al.|[2611.31221](http://arxiv.org/abs/2611.31221)|null|
@@ -3650,9 +3650,9 @@
 |**2026-11-23**|**Modern Self-Supervised Vision Transformers Are Pareidolic**|Zihang Lin et.al.|[2611.31238](http://arxiv.org/abs/2611.31238)|null|
 |**2026-11-23**|**Let Vision-Language Models Generate Images through Their Representations**|JB Kim et.al.|[2611.31237](http://arxiv.org/abs/2611.31237)|null|
 |**2026-11-23**|**Two messages suffice for quantum interactive proof systems**|Yupan Liu et.al.|[2611.31236](http://arxiv.org/abs/2611.31236)|null|
-|**2026-11-23**|**The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments**| The Simons Observatory Collaboration et.al.|[2611.31235](http://arxiv.org/abs/2611.31235)|null|
+|**2026-11-23**|**The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments**|The Simons Observatory Collaboration et.al.|[2611.31235](http://arxiv.org/abs/2611.31235)|null|
 |**2026-11-23**|**Nonabelianization map for the $W_{3,c=2}$ conformal blocks. Part I**|Qianyu Hao et.al.|[2611.31232](http://arxiv.org/abs/2611.31232)|null|
-|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**| Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
+|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**|Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
 |**2026-11-23**|**Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ**|Daniel Theron et.al.|[2611.31228](http://arxiv.org/abs/2611.31228)|null|
 |**2026-11-23**|**How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling**|Abhishek Sharma et.al.|[2611.31227](http://arxiv.org/abs/2611.31227)|null|
 |**2026-11-23**|**Analytical solution of general interface problems for reaction-advection-diffusion equations**|Andreas Chatziafratis et.al.|[2611.31226](http://arxiv.org/abs/2611.31226)|null|
@@ -5295,11 +5295,11 @@
 |**2026-11-24**|**iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction**|Vansh Kapoor et.al.|[2611.33141](http://arxiv.org/abs/2611.33141)|null|
 |**2026-11-24**|**Prospects and limitations of adaptive variational quantum algorithms for lattice field theories: a case study in 2+1 dimensions**|Nico Dichter et.al.|[2611.33138](http://arxiv.org/abs/2611.33138)|null|
 |**2026-11-24**|**A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit**|Hussamuddin Syed et.al.|[2611.33133](http://arxiv.org/abs/2611.33133)|null|
-|**2026-11-24**|**Exploratory Midtraining for Robot Policies**| Kshitiz et.al.|[2611.33130](http://arxiv.org/abs/2611.33130)|null|
+|**2026-11-24**|**Exploratory Midtraining for Robot Policies**|Kshitiz et.al.|[2611.33130](http://arxiv.org/abs/2611.33130)|null|
 |**2026-11-24**|**MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing**|Scott Piersall et.al.|[2611.33119](http://arxiv.org/abs/2611.33119)|null|
 |**2026-11-23**|**Quantum-geometry-tuned Mott transition and emergent heavy fermions in a topological flat band**|Ya-Hui Zhang et.al.|[2611.31242](http://arxiv.org/abs/2611.31242)|null|
 |**2026-11-23**|**Two messages suffice for quantum interactive proof systems**|Yupan Liu et.al.|[2611.31236](http://arxiv.org/abs/2611.31236)|null|
-|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**| Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
+|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**|Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
 |**2026-11-23**|**Simple design of adaptive protocols for quantum metrology with limited data**|Ricard Ravell Rodríguez et.al.|[2611.31230](http://arxiv.org/abs/2611.31230)|null|
 |**2026-11-23**|**Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ**|Daniel Theron et.al.|[2611.31228](http://arxiv.org/abs/2611.31228)|null|
 |**2026-11-23**|**Analytical solution of general interface problems for reaction-advection-diffusion equations**|Andreas Chatziafratis et.al.|[2611.31226](http://arxiv.org/abs/2611.31226)|null|
@@ -7000,7 +7000,7 @@
 |**2026-11-23**|**Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action**|Seongchan Kim et.al.|[2611.31240](http://arxiv.org/abs/2611.31240)|null|
 |**2026-11-23**|**Let Vision-Language Models Generate Images through Their Representations**|JB Kim et.al.|[2611.31237](http://arxiv.org/abs/2611.31237)|null|
 |**2026-11-23**|**Two messages suffice for quantum interactive proof systems**|Yupan Liu et.al.|[2611.31236](http://arxiv.org/abs/2611.31236)|null|
-|**2026-11-23**|**The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments**| The Simons Observatory Collaboration et.al.|[2611.31235](http://arxiv.org/abs/2611.31235)|null|
+|**2026-11-23**|**The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments**|The Simons Observatory Collaboration et.al.|[2611.31235](http://arxiv.org/abs/2611.31235)|null|
 |**2026-11-23**|**TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming**|Hani Alomari et.al.|[2611.31233](http://arxiv.org/abs/2611.31233)|null|
 |**2026-11-23**|**Nonabelianization map for the $W_{3,c=2}$ conformal blocks. Part I**|Qianyu Hao et.al.|[2611.31232](http://arxiv.org/abs/2611.31232)|null|
 |**2026-11-23**|**Central limit theorem for energies of determinantal point processes on complex manifolds I**|Hao Wu et.al.|[2611.31229](http://arxiv.org/abs/2611.31229)|null|
@@ -8702,10 +8702,10 @@
 |**2026-11-23**|**Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action**|Seongchan Kim et.al.|[2611.31240](http://arxiv.org/abs/2611.31240)|null|
 |**2026-11-23**|**Modern Self-Supervised Vision Transformers Are Pareidolic**|Zihang Lin et.al.|[2611.31238](http://arxiv.org/abs/2611.31238)|null|
 |**2026-11-23**|**Let Vision-Language Models Generate Images through Their Representations**|JB Kim et.al.|[2611.31237](http://arxiv.org/abs/2611.31237)|null|
-|**2026-11-23**|**The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments**| The Simons Observatory Collaboration et.al.|[2611.31235](http://arxiv.org/abs/2611.31235)|null|
+|**2026-11-23**|**The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments**|The Simons Observatory Collaboration et.al.|[2611.31235](http://arxiv.org/abs/2611.31235)|null|
 |**2026-11-23**|**A Fractional Chern Semimetal: Exact Wavefunction and Conformal Criticality**|Fa-Jie Wang et.al.|[2611.31234](http://arxiv.org/abs/2611.31234)|null|
 |**2026-11-23**|**TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming**|Hani Alomari et.al.|[2611.31233](http://arxiv.org/abs/2611.31233)|null|
-|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**| Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
+|**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**|Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
 |**2026-11-23**|**Simple design of adaptive protocols for quantum metrology with limited data**|Ricard Ravell Rodríguez et.al.|[2611.31230](http://arxiv.org/abs/2611.31230)|null|
 |**2026-11-23**|**Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ**|Daniel Theron et.al.|[2611.31228](http://arxiv.org/abs/2611.31228)|null|
 |**2026-11-19**|**Posterior Matching Distillation**|Hidir Yesiltepe et.al.|[2611.26629](http://arxiv.org/abs/2611.26629)|null|
