@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
+|**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Guian Fang et.al.|[2612.04360](http://arxiv.org/abs/2612.04360)|null|
+|**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
+|**2026-12-02**|**Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy**|Keiya Hirashima et.al.|[2612.04351](http://arxiv.org/abs/2612.04351)|null|
+|**2026-12-02**|**TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction**|Duochao Shi et.al.|[2612.04347](http://arxiv.org/abs/2612.04347)|null|
+|**2026-12-02**|**Flavor-incoherent Luttinger liquids from emergent paraparticles**|Chinmay Giridhar et.al.|[2612.04345](http://arxiv.org/abs/2612.04345)|null|
+|**2026-12-02**|**Intrinsic transverse momentum and soft initial-state radiation in low- $p_\mathrm{T}$ Drell-Yan production with PYTHIA8-PDF2ISR**|Dušan Subotić et.al.|[2612.04343](http://arxiv.org/abs/2612.04343)|null|
+|**2026-12-02**|**Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes**|Peng Yang et.al.|[2612.04341](http://arxiv.org/abs/2612.04341)|null|
+|**2026-12-02**|**Heterogeneities in Cell Size Enhance the Reach of Mechanochemical Signals in Epithelial Tissues**|Rafael Almada et.al.|[2612.04339](http://arxiv.org/abs/2612.04339)|null|
+|**2026-12-02**|**Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background**|Nikita S. Khatiya et.al.|[2612.04337](http://arxiv.org/abs/2612.04337)|null|
 |**2026-12-01**|**Towards a quantum ruby lattice antiferromagnet**|Pratyay Ghosh et.al.|[2612.02449](http://arxiv.org/abs/2612.02449)|null|
 |**2026-12-01**|**WASD: Writing Agents Steer Dreams**|Xi Lin et.al.|[2612.02446](http://arxiv.org/abs/2612.02446)|null|
 |**2026-12-01**|**Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration**|Anguie Gonzalez Duque et.al.|[2612.02441](http://arxiv.org/abs/2612.02441)|null|
@@ -1918,6 +1928,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|Qixin Xiao et.al.|[2612.04361](http://arxiv.org/abs/2612.04361)|null|
+|**2026-12-02**|**WAMderer: Spatially Grounded World-Action Model for Coherent Traversals**|Siyoon Jin et.al.|[2612.04359](http://arxiv.org/abs/2612.04359)|null|
+|**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
+|**2026-12-02**|**LoP3R: Long Sequence Panoramic 3D Reconstruction**|Mungyeom Kim et.al.|[2612.04356](http://arxiv.org/abs/2612.04356)|null|
+|**2026-12-02**|**Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation**|Shahrzad Haddadan et.al.|[2612.04355](http://arxiv.org/abs/2612.04355)|null|
+|**2026-12-02**|**Rover: Interaction-Preserving Video Reshooting**|Chaoyue Song et.al.|[2612.04354](http://arxiv.org/abs/2612.04354)|null|
+|**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
+|**2026-12-02**|**ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait**|Liming Kuang et.al.|[2612.04350](http://arxiv.org/abs/2612.04350)|null|
+|**2026-12-02**|**Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding**|Woojeong Jin et.al.|[2612.04349](http://arxiv.org/abs/2612.04349)|null|
+|**2026-12-02**|**TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction**|Duochao Shi et.al.|[2612.04347](http://arxiv.org/abs/2612.04347)|null|
 |**2026-12-01**|**MARS: Segment Anything via Correspondence Matching**|Yufei Deng et.al.|[2612.02457](http://arxiv.org/abs/2612.02457)|null|
 |**2026-12-01**|**GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion**|Runyi Yang et.al.|[2612.02454](http://arxiv.org/abs/2612.02454)|null|
 |**2026-12-01**|**CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models**|Junyuan Xiao et.al.|[2612.02452](http://arxiv.org/abs/2612.02452)|null|
@@ -3633,6 +3653,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
+|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362](http://arxiv.org/abs/2612.04362)|null|
+|**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|Qixin Xiao et.al.|[2612.04361](http://arxiv.org/abs/2612.04361)|null|
+|**2026-12-02**|**Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation**|Shahrzad Haddadan et.al.|[2612.04355](http://arxiv.org/abs/2612.04355)|null|
+|**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
+|**2026-12-02**|**Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts**|Adolfo Gonzalez et.al.|[2612.04348](http://arxiv.org/abs/2612.04348)|null|
+|**2026-12-02**|**Thermodynamic uncertainty relations for a chiral three-terminal quantum machine**|Gaetano Sammartino et.al.|[2612.04346](http://arxiv.org/abs/2612.04346)|null|
+|**2026-12-02**|**Intrinsic transverse momentum and soft initial-state radiation in low- $p_\mathrm{T}$ Drell-Yan production with PYTHIA8-PDF2ISR**|Dušan Subotić et.al.|[2612.04343](http://arxiv.org/abs/2612.04343)|null|
+|**2026-12-02**|**Fabrication-constrained design of beam-riding nanophotonic lightsails**|Alexander Itin et.al.|[2612.04340](http://arxiv.org/abs/2612.04340)|null|
+|**2026-12-02**|**Heterogeneities in Cell Size Enhance the Reach of Mechanochemical Signals in Epithelial Tissues**|Rafael Almada et.al.|[2612.04339](http://arxiv.org/abs/2612.04339)|null|
 |**2026-12-01**|**Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents**|John Lau et.al.|[2612.02456](http://arxiv.org/abs/2612.02456)|null|
 |**2026-12-01**|**GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion**|Runyi Yang et.al.|[2612.02454](http://arxiv.org/abs/2612.02454)|null|
 |**2026-12-01**|**Graph Minor Decomposition in Almost-Linear Time**|MohammadTaghi Hajiaghayi et.al.|[2612.02453](http://arxiv.org/abs/2612.02453)|null|
@@ -5301,6 +5331,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
+|**2026-12-02**|**Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy**|Keiya Hirashima et.al.|[2612.04351](http://arxiv.org/abs/2612.04351)|null|
+|**2026-12-02**|**Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding**|Woojeong Jin et.al.|[2612.04349](http://arxiv.org/abs/2612.04349)|null|
+|**2026-12-02**|**Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts**|Adolfo Gonzalez et.al.|[2612.04348](http://arxiv.org/abs/2612.04348)|null|
+|**2026-12-02**|**Flavor-incoherent Luttinger liquids from emergent paraparticles**|Chinmay Giridhar et.al.|[2612.04345](http://arxiv.org/abs/2612.04345)|null|
+|**2026-12-02**|**Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes**|Peng Yang et.al.|[2612.04341](http://arxiv.org/abs/2612.04341)|null|
+|**2026-12-02**|**Inferring cognitive profiles with cognition-conditioned deep inverse planning**|Sounak Banerjee et.al.|[2612.04336](http://arxiv.org/abs/2612.04336)|null|
+|**2026-12-02**|**Native Autoregressive Few-step Video Diffusion Model**|Haoyu Wu et.al.|[2612.04334](http://arxiv.org/abs/2612.04334)|null|
+|**2026-12-02**|**Quantum inverse Faraday effect from optical hopfions**|Emma Minarelli et.al.|[2612.04333](http://arxiv.org/abs/2612.04333)|null|
+|**2026-12-02**|**FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration**|Sean MacAvaney et.al.|[2612.04332](http://arxiv.org/abs/2612.04332)|null|
 |**2026-12-01**|**GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion**|Runyi Yang et.al.|[2612.02454](http://arxiv.org/abs/2612.02454)|null|
 |**2026-12-01**|**Towards a quantum ruby lattice antiferromagnet**|Pratyay Ghosh et.al.|[2612.02449](http://arxiv.org/abs/2612.02449)|null|
 |**2026-12-01**|**Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration**|Anguie Gonzalez Duque et.al.|[2612.02441](http://arxiv.org/abs/2612.02441)|null|
@@ -7009,6 +7049,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
+|**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Guian Fang et.al.|[2612.04360](http://arxiv.org/abs/2612.04360)|null|
+|**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
+|**2026-12-02**|**LoP3R: Long Sequence Panoramic 3D Reconstruction**|Mungyeom Kim et.al.|[2612.04356](http://arxiv.org/abs/2612.04356)|null|
+|**2026-12-02**|**Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation**|Shahrzad Haddadan et.al.|[2612.04355](http://arxiv.org/abs/2612.04355)|null|
+|**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
+|**2026-12-02**|**ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait**|Liming Kuang et.al.|[2612.04350](http://arxiv.org/abs/2612.04350)|null|
+|**2026-12-02**|**TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction**|Duochao Shi et.al.|[2612.04347](http://arxiv.org/abs/2612.04347)|null|
+|**2026-12-02**|**Flavor-incoherent Luttinger liquids from emergent paraparticles**|Chinmay Giridhar et.al.|[2612.04345](http://arxiv.org/abs/2612.04345)|null|
+|**2026-12-02**|**Existence of strong solutions of the stochastic Ericksen-Leslie system with general Frank constants**|Zhewen Feng et.al.|[2612.04344](http://arxiv.org/abs/2612.04344)|null|
 |**2026-12-01**|**On Mode Stability via Seiberg-Witten Theory**|Michele Giorgi et.al.|[2612.02455](http://arxiv.org/abs/2612.02455)|null|
 |**2026-12-01**|**Graph Minor Decomposition in Almost-Linear Time**|MohammadTaghi Hajiaghayi et.al.|[2612.02453](http://arxiv.org/abs/2612.02453)|null|
 |**2026-12-01**|**Towards a quantum ruby lattice antiferromagnet**|Pratyay Ghosh et.al.|[2612.02449](http://arxiv.org/abs/2612.02449)|null|
@@ -8728,6 +8778,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
+|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362](http://arxiv.org/abs/2612.04362)|null|
+|**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|Qixin Xiao et.al.|[2612.04361](http://arxiv.org/abs/2612.04361)|null|
+|**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Guian Fang et.al.|[2612.04360](http://arxiv.org/abs/2612.04360)|null|
+|**2026-12-02**|**WAMderer: Spatially Grounded World-Action Model for Coherent Traversals**|Siyoon Jin et.al.|[2612.04359](http://arxiv.org/abs/2612.04359)|null|
+|**2026-12-02**|**SomaWAM: Learning How the Body Meets the World**|Yinxi Wang et.al.|[2612.04358](http://arxiv.org/abs/2612.04358)|null|
+|**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
+|**2026-12-02**|**LoP3R: Long Sequence Panoramic 3D Reconstruction**|Mungyeom Kim et.al.|[2612.04356](http://arxiv.org/abs/2612.04356)|null|
+|**2026-12-02**|**Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation**|Shahrzad Haddadan et.al.|[2612.04355](http://arxiv.org/abs/2612.04355)|null|
+|**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
 |**2026-12-01**|**Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents**|John Lau et.al.|[2612.02456](http://arxiv.org/abs/2612.02456)|null|
 |**2026-12-01**|**On Mode Stability via Seiberg-Witten Theory**|Michele Giorgi et.al.|[2612.02455](http://arxiv.org/abs/2612.02455)|null|
 |**2026-12-01**|**GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion**|Runyi Yang et.al.|[2612.02454](http://arxiv.org/abs/2612.02454)|null|
