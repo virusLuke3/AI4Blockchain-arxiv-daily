@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
+|**2026-12-03**|**Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information**|Ryo Sakai et.al.|[2612.06305](http://arxiv.org/abs/2612.06305)|null|
+|**2026-12-03**|**What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages**|Jaume Ivars Grimalt et.al.|[2612.06303](http://arxiv.org/abs/2612.06303)|null|
+|**2026-12-03**|**Self-Reinforcing Creativity in Diffusion Generative Models**|Maya Vishnevsky et.al.|[2612.06302](http://arxiv.org/abs/2612.06302)|null|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301](http://arxiv.org/abs/2612.06301)|null|
+|**2026-12-03**|**DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**|Jinbin Bai et.al.|[2612.06298](http://arxiv.org/abs/2612.06298)|null|
+|**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
+|**2026-12-03**|**Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs**|Caleb Lammers et.al.|[2612.06296](http://arxiv.org/abs/2612.06296)|null|
+|**2026-12-03**|**Empirical Influence Function for Nonparametric Regression: The Compositional Covariates Case**|Ana M. Bianco et.al.|[2612.06294](http://arxiv.org/abs/2612.06294)|null|
 |**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
 |**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Guian Fang et.al.|[2612.04360](http://arxiv.org/abs/2612.04360)|null|
 |**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
@@ -1928,6 +1938,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling**|Majid E. Abbasov et.al.|[2612.06278](http://arxiv.org/abs/2612.06278)|null|
+|**2026-12-03**|**Characterization of timelike curvature bounds via optimal transport**|Christian Ketterer et.al.|[2612.06249](http://arxiv.org/abs/2612.06249)|null|
+|**2026-12-03**|**How and Why to Train Your Control Barrier-Value Function**|Manuel Hess et.al.|[2612.06244](http://arxiv.org/abs/2612.06244)|null|
+|**2026-12-03**|**Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations**|Pantazis Deligiannis et.al.|[2612.06202](http://arxiv.org/abs/2612.06202)|null|
+|**2026-12-03**|**Gaia Data Release 4. Content and Properties**| Gaia Collaboration et.al.|[2612.06191](http://arxiv.org/abs/2612.06191)|null|
+|**2026-12-03**|**Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets**| Gaia Collaboration et.al.|[2612.06171](http://arxiv.org/abs/2612.06171)|null|
+|**2026-12-03**|**Gaia Data Release 4: Global patterns in the quasar proper motions**| Gaia Collaboration et.al.|[2612.06165](http://arxiv.org/abs/2612.06165)|null|
+|**2026-12-03**|**SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models**|Shakeeb Khan Elie Tamer Qingsong Yao et.al.|[2612.06149](http://arxiv.org/abs/2612.06149)|null|
+|**2026-12-03**|**Resource Utilisation and Optimization for Sustainable Computing**|Mayank Patel et.al.|[2612.06143](http://arxiv.org/abs/2612.06143)|null|
+|**2026-12-03**|**Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds**|Wenbin Wang et.al.|[2612.06100](http://arxiv.org/abs/2612.06100)|null|
 |**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|Qixin Xiao et.al.|[2612.04361](http://arxiv.org/abs/2612.04361)|null|
 |**2026-12-02**|**WAMderer: Spatially Grounded World-Action Model for Coherent Traversals**|Siyoon Jin et.al.|[2612.04359](http://arxiv.org/abs/2612.04359)|null|
 |**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
@@ -3653,6 +3673,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Sampling from Pauli Representations of Quantum States**|Michele Minervini et.al.|[2612.06260](http://arxiv.org/abs/2612.06260)|null|
+|**2026-12-03**|**Language to Co-Design (L2D): Towards Self Evolving Robots**|Kehlani Fay et.al.|[2612.06259](http://arxiv.org/abs/2612.06259)|null|
+|**2026-12-03**|**Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids**|Shanshan Wang et.al.|[2612.06242](http://arxiv.org/abs/2612.06242)|null|
+|**2026-12-03**|**What Makes a Market Large?**|Thanh Nguyen et.al.|[2612.06241](http://arxiv.org/abs/2612.06241)|null|
+|**2026-12-03**|**Experimentally Determined Anisotropic and Temperature-Dependent Electron-Phonon Coupling in the Weyl Semimetal WTe $_2$**|Jinghang Dai et.al.|[2612.06166](http://arxiv.org/abs/2612.06166)|null|
+|**2026-12-03**|**Morphological control in a robophysical analog of aneuronal animals**|Alexander Leffell et.al.|[2612.06164](http://arxiv.org/abs/2612.06164)|null|
+|**2026-12-03**|**NetHack+: A Configurable Environment for Long-Horizon Agent Research**|Jonathan Liu et.al.|[2612.06161](http://arxiv.org/abs/2612.06161)|null|
+|**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|null|
+|**2026-12-03**|**Dynamo mechanisms in a stratified nonuniformly rotating self-gravitating plasma**|M. I. Kopp et.al.|[2612.06130](http://arxiv.org/abs/2612.06130)|null|
+|**2026-12-03**|**Investigating Leptogenesis in a Modular $A_4$ Type-III Seesaw framework with Fast Cosmic Expansion**|Debjyoti Dutta et.al.|[2612.06129](http://arxiv.org/abs/2612.06129)|null|
 |**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
 |**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362](http://arxiv.org/abs/2612.04362)|null|
 |**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|Qixin Xiao et.al.|[2612.04361](http://arxiv.org/abs/2612.04361)|null|
@@ -5331,6 +5361,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**A hybrid magnon-optical quantum system in a stoichiometric erbium antiferromagnet**|Matt Shmukler et.al.|[2612.04508](http://arxiv.org/abs/2612.04508)|null|
 |**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
 |**2026-12-02**|**Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy**|Keiya Hirashima et.al.|[2612.04351](http://arxiv.org/abs/2612.04351)|null|
 |**2026-12-02**|**Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding**|Woojeong Jin et.al.|[2612.04349](http://arxiv.org/abs/2612.04349)|null|
@@ -5341,6 +5372,7 @@ layout: default
 |**2026-12-02**|**Native Autoregressive Few-step Video Diffusion Model**|Haoyu Wu et.al.|[2612.04334](http://arxiv.org/abs/2612.04334)|null|
 |**2026-12-02**|**Quantum inverse Faraday effect from optical hopfions**|Emma Minarelli et.al.|[2612.04333](http://arxiv.org/abs/2612.04333)|null|
 |**2026-12-02**|**FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration**|Sean MacAvaney et.al.|[2612.04332](http://arxiv.org/abs/2612.04332)|null|
+|**2026-12-01**|**Learning interpretable Schur forms of recurrent weight matrices**|Alexander Lanine et.al.|[2612.02840](http://arxiv.org/abs/2612.02840)|null|
 |**2026-12-01**|**GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion**|Runyi Yang et.al.|[2612.02454](http://arxiv.org/abs/2612.02454)|null|
 |**2026-12-01**|**Towards a quantum ruby lattice antiferromagnet**|Pratyay Ghosh et.al.|[2612.02449](http://arxiv.org/abs/2612.02449)|null|
 |**2026-12-01**|**Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration**|Anguie Gonzalez Duque et.al.|[2612.02441](http://arxiv.org/abs/2612.02441)|null|
@@ -5361,6 +5393,9 @@ layout: default
 |**2026-11-30**|**How Many Structure Functions Characterize Heavy-Quark Fragmentation in the Transverse Plane?**|Rebecca von Kuk et.al.|[2611.41886](http://arxiv.org/abs/2611.41886)|null|
 |**2026-11-30**|**QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers**|Nasma Chaoui et.al.|[2611.41884](http://arxiv.org/abs/2611.41884)|null|
 |**2026-11-30**|**Seen Is Set in Stone: Do LLM Agents Know When Not to Look?**|Donghua Zhang et.al.|[2611.41883](http://arxiv.org/abs/2611.41883)|null|
+|**2026-11-30**|**When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi**|Weilin Li et.al.|[2611.41377](http://arxiv.org/abs/2611.41377)|null|
+|**2026-11-29**|**Sunk Slippage Is Not a General Cost: A Structural Census of 901 DeFi Exploit Proofs-of-Concept**|Sihao Kou et.al.|[2611.39610](http://arxiv.org/abs/2611.39610)|null|
+|**2026-11-27**|**Interplay of Electronic Correlations and Magnetism in Two-Dimensional Lanthanides**|Alireza Shabani et.al.|[2611.37449](http://arxiv.org/abs/2611.37449)|null|
 |**2026-11-25**|**Can image generation help visual reasoning? An empirical study**|Xueyang Yu et.al.|[2611.34935](http://arxiv.org/abs/2611.34935)|null|
 |**2026-11-25**|**An algebraic quantization of gravity from the null cone**|Venkatesa Chandrasekaran et.al.|[2611.34924](http://arxiv.org/abs/2611.34924)|null|
 |**2026-11-25**|**Bound Entanglement with Negative Partial Transpose Exists**|Islam Faisal et.al.|[2611.34921](http://arxiv.org/abs/2611.34921)|null|
@@ -5381,6 +5416,7 @@ layout: default
 |**2026-11-24**|**A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit**|Hussamuddin Syed et.al.|[2611.33133](http://arxiv.org/abs/2611.33133)|null|
 |**2026-11-24**|**Exploratory Midtraining for Robot Policies**|Kshitiz et.al.|[2611.33130](http://arxiv.org/abs/2611.33130)|null|
 |**2026-11-24**|**MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing**|Scott Piersall et.al.|[2611.33119](http://arxiv.org/abs/2611.33119)|null|
+|**2026-11-24**|**AgentBank: Banking on Blockchain Agentic Payments**|Yuexin Xiang et.al.|[2611.32389](http://arxiv.org/abs/2611.32389)|null|
 |**2026-11-23**|**Quantum-geometry-tuned Mott transition and emergent heavy fermions in a topological flat band**|Ya-Hui Zhang et.al.|[2611.31242](http://arxiv.org/abs/2611.31242)|null|
 |**2026-11-23**|**Two messages suffice for quantum interactive proof systems**|Yupan Liu et.al.|[2611.31236](http://arxiv.org/abs/2611.31236)|null|
 |**2026-11-23**|**Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data**|Euclid Collaboration et.al.|[2611.31231](http://arxiv.org/abs/2611.31231)|null|
@@ -5401,6 +5437,8 @@ layout: default
 |**2026-11-20**|**Explicational statistics: research for an AI age**|Sihai Dave Zhao et.al.|[2611.27961](http://arxiv.org/abs/2611.27961)|null|
 |**2026-11-20**|**Molecular structure breaks universality in screening behavior of electrolyte solutions**|Anna T. Bui et.al.|[2611.27955](http://arxiv.org/abs/2611.27955)|null|
 |**2026-11-20**|**Atmospheric parameters and chemical abundances of young stars with APOGEE -- II. Carbon, Nitrogen, Oxygen, and Sulphur abundances in Orion**|Ricardo López-Valdivia et.al.|[2611.27952](http://arxiv.org/abs/2611.27952)|null|
+|**2026-11-20**|**PCC: Proof-Carrying Credentials for Enhanced Anonymity and Post-Quantum Delegation**|Zixuan Wang et.al.|[2611.27250](http://arxiv.org/abs/2611.27250)|null|
+|**2026-11-20**|**Bottlenecked: The Capital Cost of Protected DeFi Lending**|Tarun Chitra et.al.|[2611.26948](http://arxiv.org/abs/2611.26948)|null|
 |**2026-11-19**|**PlayCraft: Designing Engaging Games from Agent Play Experience**|Weihao Cheng et.al.|[2611.26624](http://arxiv.org/abs/2611.26624)|null|
 |**2026-11-19**|**Path-Independent Deleveraging Rules**|Christoph Schlegel et.al.|[2611.26623](http://arxiv.org/abs/2611.26623)|null|
 |**2026-11-19**|**TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming**|Jinbin Luo et.al.|[2611.26619](http://arxiv.org/abs/2611.26619)|null|
@@ -5411,6 +5449,8 @@ layout: default
 |**2026-11-19**|**A Success Model at the End of Its Life Cycle: 30 Years of Regionalised Regional Rail in Germany**|Lukas Iffländer et.al.|[2611.26583](http://arxiv.org/abs/2611.26583)|null|
 |**2026-11-19**|**Activity-driven motion and deformation of a circular membrane domain**|Gonzalo Ferrandez Quinto et.al.|[2611.26578](http://arxiv.org/abs/2611.26578)|null|
 |**2026-11-19**|**Classically Trained Quantum Generative Models with Shared Training and Fine Tuning for Quantum Matter**|Mario Herrero-Gonzalez et.al.|[2611.26577](http://arxiv.org/abs/2611.26577)|null|
+|**2026-11-17**|**The Double Entropy Fit Index (DEFI): An Information-Theoretic Approach to Dimensionality Reduction and Clustering**|Gabriel Lawrence et.al.|[2611.23523](http://arxiv.org/abs/2611.23523)|null|
+|**2026-11-17**|**Nuclear mass calculation based on anisotropic kernel ridge regression and $α$ -decay chain recursion**|Jiaxin Gui et.al.|[2611.22804](http://arxiv.org/abs/2611.22804)|null|
 |**2026-11-16**|**Instant Weight-Space Consolidation for Long-Term Memory in LLMs**|Manan Suri et.al.|[2611.20759](http://arxiv.org/abs/2611.20759)|null|
 |**2026-11-16**|**UIAnchor: Anchoring UI Perception and Action Execution for Reliable Service-Composed Mobile Task Automation with GUI Agents**|Wentao Zhou et.al.|[2611.20753](http://arxiv.org/abs/2611.20753)|null|
 |**2026-11-16**|**Cavity Control of Emission Dynamics from Spin Defects in Hexagonal Boron Nitride**|Anuj Kumar Singh et.al.|[2611.20751](http://arxiv.org/abs/2611.20751)|null|
@@ -7049,6 +7089,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
+|**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**MINDI: The Missing Instance Dimension in Visual Foundation Models**|Florent Chiaroni et.al.|[2612.06304](http://arxiv.org/abs/2612.06304)|null|
+|**2026-12-03**|**DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**|Jinbin Bai et.al.|[2612.06298](http://arxiv.org/abs/2612.06298)|null|
+|**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
+|**2026-12-03**|**Empirical Influence Function for Nonparametric Regression: The Compositional Covariates Case**|Ana M. Bianco et.al.|[2612.06294](http://arxiv.org/abs/2612.06294)|null|
+|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Aditya Dutt et.al.|[2612.06289](http://arxiv.org/abs/2612.06289)|null|
+|**2026-12-03**|**Two Paths to Core+**|Matthew M. Casey et.al.|[2612.06283](http://arxiv.org/abs/2612.06283)|null|
 |**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
 |**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Guian Fang et.al.|[2612.04360](http://arxiv.org/abs/2612.04360)|null|
 |**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
@@ -8778,6 +8828,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
+|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information**|Ryo Sakai et.al.|[2612.06305](http://arxiv.org/abs/2612.06305)|null|
+|**2026-12-03**|**MINDI: The Missing Instance Dimension in Visual Foundation Models**|Florent Chiaroni et.al.|[2612.06304](http://arxiv.org/abs/2612.06304)|null|
+|**2026-12-03**|**What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages**|Jaume Ivars Grimalt et.al.|[2612.06303](http://arxiv.org/abs/2612.06303)|null|
+|**2026-12-03**|**Self-Reinforcing Creativity in Diffusion Generative Models**|Maya Vishnevsky et.al.|[2612.06302](http://arxiv.org/abs/2612.06302)|null|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301](http://arxiv.org/abs/2612.06301)|null|
 |**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
 |**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362](http://arxiv.org/abs/2612.04362)|null|
 |**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|Qixin Xiao et.al.|[2612.04361](http://arxiv.org/abs/2612.04361)|null|
