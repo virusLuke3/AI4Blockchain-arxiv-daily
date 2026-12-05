@@ -1,4 +1,4 @@
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -61,7 +61,7 @@
 |**2025-04-22**|**Trustworthy Decentralized Autonomous Machines: A New Paradigm in Automation Economy**|Fernando Castillo et.al.|[2504.15676](http://arxiv.org/abs/2504.15676)|null|
 |**2025-03-20**|**Financial Twin Chain, a Platform to Support Financial Sustainability in Supply Chains**|Giuseppe Galante et.al.|[2503.15980](http://arxiv.org/abs/2503.15980)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Smart Contracts & AI
 
@@ -88,7 +88,7 @@
 |**2025-10-07**|**Smart Contract Adoption under Discrete Overdispersed Demand: A Negative Binomial Optimization Perspective**|Jinho Cha et.al.|[2510.05487](http://arxiv.org/abs/2510.05487)|null|
 |**2025-10-06**|**LMM-Incentive: Large Multimodal Model-based Incentive Design for User-Generated Content in Web 3.0**|Jinbo Wen et.al.|[2510.04765](http://arxiv.org/abs/2510.04765)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Blockchain Consensus & AI
 
@@ -124,7 +124,7 @@
 |**2022-09-30**|**Blockchain-based Monitoring for Poison Attack Detection in Decentralized Federated Learning**|Ranwa Al Mallah et.al.|[2210.02873](http://arxiv.org/abs/2210.02873)|null|
 |**2021-11-12**|**Device-Independent-Quantum-Randomness-Enhanced Zero-Knowledge Proof**|Cheng-Long Li et.al.|[2111.06717](http://arxiv.org/abs/2111.06717)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## DeFi & AI
 
@@ -143,7 +143,7 @@
 |**2025-10-24**|**Machine Learning Prediction of Magnetic Proximity Effect in van der Waals Heterostructures: From Atoms to Moiré**|Lukas Cvitkovich et.al.|[2508.12406](http://arxiv.org/abs/2508.12406)|null|
 |**2025-09-12**|**Web3 x AI Agents: Landscape, Integrations, and Foundational Challenges**|Yiming Shen et.al.|[2508.02773](http://arxiv.org/abs/2508.02773)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Blockchain
 
@@ -1954,12 +1954,22 @@
 |**2026-02-04**|**Capacity Bounds on Doppler OFDM Channels**|Pablo Orellana et.al.|[2602.04862](http://arxiv.org/abs/2602.04862)|null|
 |**2026-02-04**|**CoT is Not the Chain of Truth: An Empirical Internal Analysis of Reasoning LLMs for Fake News Generation**|Zhao Tong et.al.|[2602.04856](http://arxiv.org/abs/2602.04856)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Smart Contract
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
+|**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
+|**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Ziqi Ye et.al.|[2612.06315](http://arxiv.org/abs/2612.06315)|null|
+|**2026-12-03**|**ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?**|Yusuf Dalva et.al.|[2612.06314](http://arxiv.org/abs/2612.06314)|null|
+|**2026-12-03**|**Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**|Jerry Xiong et.al.|[2612.06312](http://arxiv.org/abs/2612.06312)|null|
+|**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
+|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|null|
 |**2026-12-03**|**Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling**|Majid E. Abbasov et.al.|[2612.06278](http://arxiv.org/abs/2612.06278)|null|
 |**2026-12-03**|**Characterization of timelike curvature bounds via optimal transport**|Christian Ketterer et.al.|[2612.06249](http://arxiv.org/abs/2612.06249)|null|
 |**2026-12-03**|**How and Why to Train Your Control Barrier-Value Function**|Manuel Hess et.al.|[2612.06244](http://arxiv.org/abs/2612.06244)|null|
@@ -3691,12 +3701,22 @@
 |**2026-02-04**|**Homological Mirror Symmetry for orbifold log Calabi-Yau surfaces**|Bogdan Simeonov et.al.|[2602.04866](http://arxiv.org/abs/2602.04866)|null|
 |**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Soumya Jahagirdar et.al.|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Consensus
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
+|**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator**|Chan Bin Bark et.al.|[2612.06317](http://arxiv.org/abs/2612.06317)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory**|Gerald V. Dunne et.al.|[2612.06313](http://arxiv.org/abs/2612.06313)|null|
+|**2026-12-03**|**Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**|Jerry Xiong et.al.|[2612.06312](http://arxiv.org/abs/2612.06312)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
+|**2026-12-03**|**Quantum Geometric Bounds in Topological Matter from Calibrated Geometry**|Giandomenico Palumbo et.al.|[2612.06307](http://arxiv.org/abs/2612.06307)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
 |**2026-12-03**|**Sampling from Pauli Representations of Quantum States**|Michele Minervini et.al.|[2612.06260](http://arxiv.org/abs/2612.06260)|null|
 |**2026-12-03**|**Language to Co-Design (L2D): Towards Self Evolving Robots**|Kehlani Fay et.al.|[2612.06259](http://arxiv.org/abs/2612.06259)|null|
 |**2026-12-03**|**Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids**|Shanshan Wang et.al.|[2612.06242](http://arxiv.org/abs/2612.06242)|null|
@@ -5381,12 +5401,22 @@
 |**2026-02-04**|**Requirements for Teleportation in an Intercity Quantum Network**|Soubhadra Maiti et.al.|[2602.04869](http://arxiv.org/abs/2602.04869)|null|
 |**2026-02-04**|**CRoSS: A Continual Robotic Simulation Suite for Scalable Reinforcement Learning with High Task Diversity and Realistic Physics Simulation**|Yannick Denker et.al.|[2602.04868](http://arxiv.org/abs/2602.04868)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## DeFi
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
+|**2026-12-03**|**Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator**|Chan Bin Bark et.al.|[2612.06317](http://arxiv.org/abs/2612.06317)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?**|Yusuf Dalva et.al.|[2612.06314](http://arxiv.org/abs/2612.06314)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**Compressibility of randomized quantum measurement records reveals entanglement and criticality**|Zahra Farahmand et.al.|[2612.06300](http://arxiv.org/abs/2612.06300)|null|
+|**2026-12-03**|**A Landscape from a Polytope: One Million Candidate de Sitter Vacua**|Federico Compagnin et.al.|[2612.06295](http://arxiv.org/abs/2612.06295)|null|
+|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Aditya Dutt et.al.|[2612.06289](http://arxiv.org/abs/2612.06289)|null|
+|**2026-12-03**|**Universality of Entanglement Purification**|Allen Zang et.al.|[2612.06288](http://arxiv.org/abs/2612.06288)|null|
+|**2026-12-03**|**IPE: Inverse Physics Engine for Video**|Nuo Chen et.al.|[2612.06280](http://arxiv.org/abs/2612.06280)|null|
 |**2026-12-02**|**A hybrid magnon-optical quantum system in a stoichiometric erbium antiferromagnet**|Matt Shmukler et.al.|[2612.04508](http://arxiv.org/abs/2612.04508)|null|
 |**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
 |**2026-12-02**|**Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy**|Keiya Hirashima et.al.|[2612.04351](http://arxiv.org/abs/2612.04351)|null|
@@ -7111,15 +7141,21 @@
 |**2026-02-05**|**TxRay: Agentic Postmortem of Live Blockchain Attacks**|Ziyue Wang et.al.|[2602.01317](http://arxiv.org/abs/2602.01317)|null|
 |**2026-01-30**|**Quasiperiodic Skin Criticality in an Exactly Solvable Non-Hermitian Quasicrystal**|Zhangyuan Chen et.al.|[2601.23015](http://arxiv.org/abs/2601.23015)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Cryptography
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?**|Yusuf Dalva et.al.|[2612.06314](http://arxiv.org/abs/2612.06314)|null|
 |**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
 |**2026-12-03**|**MINDI: The Missing Instance Dimension in Visual Foundation Models**|Florent Chiaroni et.al.|[2612.06304](http://arxiv.org/abs/2612.06304)|null|
 |**2026-12-03**|**DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**|Jinbin Bai et.al.|[2612.06298](http://arxiv.org/abs/2612.06298)|null|
@@ -8852,14 +8888,20 @@
 |**2026-02-04**|**Characterizing $(d,h)$ -elliptic stable irreducible curves**|Juliana Coelho et.al.|[2602.04865](http://arxiv.org/abs/2602.04865)|null|
 |**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Soumya Jahagirdar et.al.|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## AI in Finance
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory**|Gerald V. Dunne et.al.|[2612.06313](http://arxiv.org/abs/2612.06313)|null|
 |**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
 |**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
 |**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
@@ -10574,7 +10616,7 @@
 |**2026-02-04**|**Multi-layer Cross-Attention is Provably Optimal for Multi-modal In-context Learning**|Nicholas Barnfield et.al.|[2602.04872](http://arxiv.org/abs/2602.04872)|null|
 |**2026-02-04**|**Multi-Head LatentMoE and Head Parallel: Communication-Efficient and Deterministic MoE Parallelism**|Chenwei Cui et.al.|[2602.04870](http://arxiv.org/abs/2602.04870)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/jhy-3/AI4Blockchain-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/jhy-3/AI4Blockchain-arxiv-daily/graphs/contributors

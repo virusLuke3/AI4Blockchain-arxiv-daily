@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -1938,6 +1938,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
+|**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
+|**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Ziqi Ye et.al.|[2612.06315](http://arxiv.org/abs/2612.06315)|null|
+|**2026-12-03**|**ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?**|Yusuf Dalva et.al.|[2612.06314](http://arxiv.org/abs/2612.06314)|null|
+|**2026-12-03**|**Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**|Jerry Xiong et.al.|[2612.06312](http://arxiv.org/abs/2612.06312)|null|
+|**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
+|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|null|
 |**2026-12-03**|**Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling**|Majid E. Abbasov et.al.|[2612.06278](http://arxiv.org/abs/2612.06278)|null|
 |**2026-12-03**|**Characterization of timelike curvature bounds via optimal transport**|Christian Ketterer et.al.|[2612.06249](http://arxiv.org/abs/2612.06249)|null|
 |**2026-12-03**|**How and Why to Train Your Control Barrier-Value Function**|Manuel Hess et.al.|[2612.06244](http://arxiv.org/abs/2612.06244)|null|
@@ -3673,6 +3683,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
+|**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator**|Chan Bin Bark et.al.|[2612.06317](http://arxiv.org/abs/2612.06317)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory**|Gerald V. Dunne et.al.|[2612.06313](http://arxiv.org/abs/2612.06313)|null|
+|**2026-12-03**|**Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**|Jerry Xiong et.al.|[2612.06312](http://arxiv.org/abs/2612.06312)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
+|**2026-12-03**|**Quantum Geometric Bounds in Topological Matter from Calibrated Geometry**|Giandomenico Palumbo et.al.|[2612.06307](http://arxiv.org/abs/2612.06307)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
 |**2026-12-03**|**Sampling from Pauli Representations of Quantum States**|Michele Minervini et.al.|[2612.06260](http://arxiv.org/abs/2612.06260)|null|
 |**2026-12-03**|**Language to Co-Design (L2D): Towards Self Evolving Robots**|Kehlani Fay et.al.|[2612.06259](http://arxiv.org/abs/2612.06259)|null|
 |**2026-12-03**|**Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids**|Shanshan Wang et.al.|[2612.06242](http://arxiv.org/abs/2612.06242)|null|
@@ -5361,6 +5381,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
+|**2026-12-03**|**Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator**|Chan Bin Bark et.al.|[2612.06317](http://arxiv.org/abs/2612.06317)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?**|Yusuf Dalva et.al.|[2612.06314](http://arxiv.org/abs/2612.06314)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**Compressibility of randomized quantum measurement records reveals entanglement and criticality**|Zahra Farahmand et.al.|[2612.06300](http://arxiv.org/abs/2612.06300)|null|
+|**2026-12-03**|**A Landscape from a Polytope: One Million Candidate de Sitter Vacua**|Federico Compagnin et.al.|[2612.06295](http://arxiv.org/abs/2612.06295)|null|
+|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Aditya Dutt et.al.|[2612.06289](http://arxiv.org/abs/2612.06289)|null|
+|**2026-12-03**|**Universality of Entanglement Purification**|Allen Zang et.al.|[2612.06288](http://arxiv.org/abs/2612.06288)|null|
+|**2026-12-03**|**IPE: Inverse Physics Engine for Video**|Nuo Chen et.al.|[2612.06280](http://arxiv.org/abs/2612.06280)|null|
 |**2026-12-02**|**A hybrid magnon-optical quantum system in a stoichiometric erbium antiferromagnet**|Matt Shmukler et.al.|[2612.04508](http://arxiv.org/abs/2612.04508)|null|
 |**2026-12-02**|**FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks**|Hongbo Chen et.al.|[2612.04353](http://arxiv.org/abs/2612.04353)|null|
 |**2026-12-02**|**Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy**|Keiya Hirashima et.al.|[2612.04351](http://arxiv.org/abs/2612.04351)|null|
@@ -7089,9 +7119,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?**|Yusuf Dalva et.al.|[2612.06314](http://arxiv.org/abs/2612.06314)|null|
 |**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
+|**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
 |**2026-12-03**|**MINDI: The Missing Instance Dimension in Visual Foundation Models**|Florent Chiaroni et.al.|[2612.06304](http://arxiv.org/abs/2612.06304)|null|
 |**2026-12-03**|**DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator**|Jinbin Bai et.al.|[2612.06298](http://arxiv.org/abs/2612.06298)|null|
@@ -8828,8 +8864,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
+|**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
+|**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
+|**2026-12-03**|**Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory**|Gerald V. Dunne et.al.|[2612.06313](http://arxiv.org/abs/2612.06313)|null|
 |**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311](http://arxiv.org/abs/2612.06311)|null|
+|**2026-12-03**|**Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing**|Hao Phung et.al.|[2612.06310](http://arxiv.org/abs/2612.06310)|null|
 |**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
 |**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
