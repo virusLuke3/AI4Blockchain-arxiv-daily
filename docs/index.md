@@ -1972,9 +1972,9 @@ layout: default
 |**2026-12-03**|**Characterization of timelike curvature bounds via optimal transport**|Christian Ketterer et.al.|[2612.06249](http://arxiv.org/abs/2612.06249)|null|
 |**2026-12-03**|**How and Why to Train Your Control Barrier-Value Function**|Manuel Hess et.al.|[2612.06244](http://arxiv.org/abs/2612.06244)|null|
 |**2026-12-03**|**Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations**|Pantazis Deligiannis et.al.|[2612.06202](http://arxiv.org/abs/2612.06202)|null|
-|**2026-12-03**|**Gaia Data Release 4. Content and Properties**| Gaia Collaboration et.al.|[2612.06191](http://arxiv.org/abs/2612.06191)|null|
-|**2026-12-03**|**Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets**| Gaia Collaboration et.al.|[2612.06171](http://arxiv.org/abs/2612.06171)|null|
-|**2026-12-03**|**Gaia Data Release 4: Global patterns in the quasar proper motions**| Gaia Collaboration et.al.|[2612.06165](http://arxiv.org/abs/2612.06165)|null|
+|**2026-12-03**|**Gaia Data Release 4. Content and Properties**|Gaia Collaboration et.al.|[2612.06191](http://arxiv.org/abs/2612.06191)|null|
+|**2026-12-03**|**Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets**|Gaia Collaboration et.al.|[2612.06171](http://arxiv.org/abs/2612.06171)|null|
+|**2026-12-03**|**Gaia Data Release 4: Global patterns in the quasar proper motions**|Gaia Collaboration et.al.|[2612.06165](http://arxiv.org/abs/2612.06165)|null|
 |**2026-12-03**|**SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models**|Shakeeb Khan Elie Tamer Qingsong Yao et.al.|[2612.06149](http://arxiv.org/abs/2612.06149)|null|
 |**2026-12-03**|**Resource Utilisation and Optimization for Sustainable Computing**|Mayank Patel et.al.|[2612.06143](http://arxiv.org/abs/2612.06143)|null|
 |**2026-12-03**|**Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds**|Wenbin Wang et.al.|[2612.06100](http://arxiv.org/abs/2612.06100)|null|
