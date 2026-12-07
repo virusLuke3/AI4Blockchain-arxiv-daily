@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Short Signature-Free Transactions in Byzantine Consensus**|Patrick O'Grady et.al.|[2612.07696](http://arxiv.org/abs/2612.07696)|null|
+|**2026-12-04**|**Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4**|Leo Brunswic et.al.|[2612.07467](http://arxiv.org/abs/2612.07467)|null|
+|**2026-12-04**|**A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing**|Natalia Chaudhry et.al.|[2612.06898](http://arxiv.org/abs/2612.06898)|null|
+|**2026-12-04**|**Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems**|Tran Viet Khoa et.al.|[2612.06675](http://arxiv.org/abs/2612.06675)|null|
 |**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
 |**2026-12-03**|**Low-entanglement tensor-network reservoir computing with memory provided by width**|Ryo Sakai et.al.|[2612.06309](http://arxiv.org/abs/2612.06309)|null|
 |**2026-12-03**|**Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information**|Ryo Sakai et.al.|[2612.06305](http://arxiv.org/abs/2612.06305)|null|
@@ -139,6 +143,7 @@ layout: default
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
 |**2026-12-03**|**Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs**|Caleb Lammers et.al.|[2612.06296](http://arxiv.org/abs/2612.06296)|null|
 |**2026-12-03**|**Empirical Influence Function for Nonparametric Regression: The Compositional Covariates Case**|Ana M. Bianco et.al.|[2612.06294](http://arxiv.org/abs/2612.06294)|null|
+|**2026-12-03**|**CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees**|Jie Yin et.al.|[2612.05445](http://arxiv.org/abs/2612.05445)|null|
 |**2026-12-02**|**Lightning Context Parallel**|Aryan V S et.al.|[2612.04363](http://arxiv.org/abs/2612.04363)|null|
 |**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Guian Fang et.al.|[2612.04360](http://arxiv.org/abs/2612.04360)|null|
 |**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
@@ -149,6 +154,10 @@ layout: default
 |**2026-12-02**|**Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes**|Peng Yang et.al.|[2612.04341](http://arxiv.org/abs/2612.04341)|null|
 |**2026-12-02**|**Heterogeneities in Cell Size Enhance the Reach of Mechanochemical Signals in Epithelial Tissues**|Rafael Almada et.al.|[2612.04339](http://arxiv.org/abs/2612.04339)|null|
 |**2026-12-02**|**Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background**|Nikita S. Khatiya et.al.|[2612.04337](http://arxiv.org/abs/2612.04337)|null|
+|**2026-12-02**|**Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services**|Gianluca Di Paola et.al.|[2612.04147](http://arxiv.org/abs/2612.04147)|null|
+|**2026-12-02**|**A Post-Centric Authenticity Verification System for Countering Misinformation on Social Media**|Kazumasa Omote et.al.|[2612.03561](http://arxiv.org/abs/2612.03561)|null|
+|**2026-12-02**|**Decentralized in design, concentrated in operation: Why a blockchain-based data marketplace did not become a sustained market**|Teruaki Hayashi et.al.|[2612.03030](http://arxiv.org/abs/2612.03030)|null|
+|**2026-12-01**|**Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams**|Phillip Lee et.al.|[2612.02549](http://arxiv.org/abs/2612.02549)|null|
 |**2026-12-01**|**Towards a quantum ruby lattice antiferromagnet**|Pratyay Ghosh et.al.|[2612.02449](http://arxiv.org/abs/2612.02449)|null|
 |**2026-12-01**|**WASD: Writing Agents Steer Dreams**|Xi Lin et.al.|[2612.02446](http://arxiv.org/abs/2612.02446)|null|
 |**2026-12-01**|**Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration**|Anguie Gonzalez Duque et.al.|[2612.02441](http://arxiv.org/abs/2612.02441)|null|
@@ -159,6 +168,7 @@ layout: default
 |**2026-12-01**|**Resonances in the infinite mass limit**|Henry Dumant et.al.|[2612.02424](http://arxiv.org/abs/2612.02424)|null|
 |**2026-12-01**|**The Nikodym Set problem over finite fields**|Ting-Wei Chao et.al.|[2612.02415](http://arxiv.org/abs/2612.02415)|null|
 |**2026-12-01**|**Optopiezo-anomalous Hall effect: Diagnosing altermagnets**|Mohsen Yarmohammadi et.al.|[2612.02414](http://arxiv.org/abs/2612.02414)|null|
+|**2026-12-02**|**Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United**|Luciano Juvinski et.al.|[2612.02245](http://arxiv.org/abs/2612.02245)|null|
 |**2026-11-30**|**Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening**|Qian'ang Mao et.al.|[2611.41303](http://arxiv.org/abs/2611.41303)|null|
 |**2026-11-29**|**Does Delegation Deliver? Identifying Challenges in Proof of Stake with Delegation**|Saidu Sokoto et.al.|[2611.39871](http://arxiv.org/abs/2611.39871)|null|
 |**2026-11-28**|**Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage**|Zeeshan Ali et.al.|[2611.38890](http://arxiv.org/abs/2611.38890)|null|
@@ -1938,6 +1948,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**|Dingxi Zhang et.al.|[2612.07985](http://arxiv.org/abs/2612.07985)|null|
+|**2026-12-04**|**Predicting Final Model Behavior with Function Coordinates is Feasible**|George Stoica et.al.|[2612.07984](http://arxiv.org/abs/2612.07984)|null|
+|**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|null|
+|**2026-12-04**|**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding**|Qiushi Lyu et.al.|[2612.07981](http://arxiv.org/abs/2612.07981)|null|
+|**2026-12-04**|**Transfer learning of superhard to flexible wide band gap inorganic materials**|Roopshree Banchode et.al.|[2612.07979](http://arxiv.org/abs/2612.07979)|null|
+|**2026-12-04**|**Re-Aim: Correcting Trajectory Drift in Frozen Video World Models**|Alican Karaomer et.al.|[2612.07976](http://arxiv.org/abs/2612.07976)|null|
+|**2026-12-04**|**Optimal Bilinear Complexity for Thin Rectangular Matrix Multiplication**|Keewoo Lee et.al.|[2612.07975](http://arxiv.org/abs/2612.07975)|null|
+|**2026-12-04**|**What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications**|Ayush Daga et.al.|[2612.07974](http://arxiv.org/abs/2612.07974)|null|
+|**2026-12-04**|**Geometric Graph Editing on the Line with Prescribed Proximity Counts**|Bodhayan Roy et.al.|[2612.07972](http://arxiv.org/abs/2612.07972)|null|
+|**2026-12-04**|**Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation**|Yoshinori Miyazaki et.al.|[2612.07971](http://arxiv.org/abs/2612.07971)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
 |**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
 |**2026-12-03**|**LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration**|Mian-Heng Shan et.al.|[2612.06318](http://arxiv.org/abs/2612.06318)|null|
@@ -3683,6 +3703,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Predicting Final Model Behavior with Function Coordinates is Feasible**|George Stoica et.al.|[2612.07984](http://arxiv.org/abs/2612.07984)|null|
+|**2026-12-04**|**Testing the Limits of Neutrino-Assisted Early Dark Energy**|Mary Gerhardinger et.al.|[2612.07982](http://arxiv.org/abs/2612.07982)|null|
+|**2026-12-04**|**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding**|Qiushi Lyu et.al.|[2612.07981](http://arxiv.org/abs/2612.07981)|null|
+|**2026-12-04**|**Transfer learning of superhard to flexible wide band gap inorganic materials**|Roopshree Banchode et.al.|[2612.07979](http://arxiv.org/abs/2612.07979)|null|
+|**2026-12-04**|**The Fay-Feuer gamma interval for weighted sums of Poisson counts is not always conservative**|Yuta Nonomiya et.al.|[2612.07978](http://arxiv.org/abs/2612.07978)|null|
+|**2026-12-04**|**A symmetry-based principle for non-Hermitian Dirac cone flattening**|Juan Pablo Esparza et.al.|[2612.07977](http://arxiv.org/abs/2612.07977)|null|
+|**2026-12-04**|**Optimal Bilinear Complexity for Thin Rectangular Matrix Multiplication**|Keewoo Lee et.al.|[2612.07975](http://arxiv.org/abs/2612.07975)|null|
+|**2026-12-04**|**What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications**|Ayush Daga et.al.|[2612.07974](http://arxiv.org/abs/2612.07974)|null|
+|**2026-12-04**|**Geometric Graph Editing on the Line with Prescribed Proximity Counts**|Bodhayan Roy et.al.|[2612.07972](http://arxiv.org/abs/2612.07972)|null|
+|**2026-12-04**|**Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation**|Yoshinori Miyazaki et.al.|[2612.07971](http://arxiv.org/abs/2612.07971)|null|
 |**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
 |**2026-12-03**|**Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator**|Chan Bin Bark et.al.|[2612.06317](http://arxiv.org/abs/2612.06317)|null|
@@ -7119,6 +7149,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Predicting Final Model Behavior with Function Coordinates is Feasible**|George Stoica et.al.|[2612.07984](http://arxiv.org/abs/2612.07984)|null|
+|**2026-12-04**|**Transfer learning of superhard to flexible wide band gap inorganic materials**|Roopshree Banchode et.al.|[2612.07979](http://arxiv.org/abs/2612.07979)|null|
+|**2026-12-04**|**The Fay-Feuer gamma interval for weighted sums of Poisson counts is not always conservative**|Yuta Nonomiya et.al.|[2612.07978](http://arxiv.org/abs/2612.07978)|null|
+|**2026-12-04**|**A symmetry-based principle for non-Hermitian Dirac cone flattening**|Juan Pablo Esparza et.al.|[2612.07977](http://arxiv.org/abs/2612.07977)|null|
+|**2026-12-04**|**What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications**|Ayush Daga et.al.|[2612.07974](http://arxiv.org/abs/2612.07974)|null|
+|**2026-12-04**|**Geometric Graph Editing on the Line with Prescribed Proximity Counts**|Bodhayan Roy et.al.|[2612.07972](http://arxiv.org/abs/2612.07972)|null|
+|**2026-12-04**|**A Simple World Action Model**|Haodong Li et.al.|[2612.07966](http://arxiv.org/abs/2612.07966)|null|
+|**2026-12-04**|**The 1:2:3 scaling relation for SOS level lines**|Joseph Chen et.al.|[2612.07964](http://arxiv.org/abs/2612.07964)|null|
+|**2026-12-04**|**Tensor diagrams and Ward identities in unitary matrix models**|Alexei Morozov et.al.|[2612.07961](http://arxiv.org/abs/2612.07961)|null|
+|**2026-12-04**|**Shoal: Hundreds of docked ligands per second on a single GPU**|AkshatKumar Nigam et.al.|[2612.07960](http://arxiv.org/abs/2612.07960)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
 |**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
