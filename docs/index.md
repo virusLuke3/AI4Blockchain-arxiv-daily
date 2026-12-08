@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -1948,6 +1948,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding**|Tiantian Yang et.al.|[2612.11624](http://arxiv.org/abs/2612.11624)|null|
+|**2026-12-07**|**Contributions to Numerical Treatment of Thermodynamic Admissibility in Data-Driven Computational Mechanics**|Roberto F. Ausas et.al.|[2612.11538](http://arxiv.org/abs/2612.11538)|null|
+|**2026-12-07**|**CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation**|Yinhao Wu et.al.|[2612.11489](http://arxiv.org/abs/2612.11489)|null|
+|**2026-12-07**|**Forming Gaia BH21 through isolated binary evolution**|A. Santos-García et.al.|[2612.11420](http://arxiv.org/abs/2612.11420)|null|
+|**2026-12-07**|**Projected Stochastic Gradient Langevin Dynamics for Constrained Sampling on Non-convex Domains**|Bingye Ni et.al.|[2612.11298](http://arxiv.org/abs/2612.11298)|null|
+|**2026-12-07**|**LOCK: A Common Contracted Basis for Rotational, Large-Amplitude, Spin, and Transition Operators**|Vincenzo Barone et.al.|[2612.11289](http://arxiv.org/abs/2612.11289)|null|
+|**2026-12-07**|**Self-affine sets with distinct lower and upper box dimensions**|Amlan Banaji et.al.|[2612.11237](http://arxiv.org/abs/2612.11237)|null|
+|**2026-12-07**|**Spectral circles for strongly continuous semigroups on Banach spaces**|Daniel Kmita et.al.|[2612.11054](http://arxiv.org/abs/2612.11054)|null|
+|**2026-12-07**|**PaperAvocado: Text-to-SVG Generation for Academic Illustrations**|MarkX Qian et.al.|[2612.11037](http://arxiv.org/abs/2612.11037)|null|
+|**2026-12-07**|**ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer**|Yichen Liu et.al.|[2612.11007](http://arxiv.org/abs/2612.11007)|null|
 |**2026-12-04**|**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**|Dingxi Zhang et.al.|[2612.07985](http://arxiv.org/abs/2612.07985)|null|
 |**2026-12-04**|**Predicting Final Model Behavior with Function Coordinates is Feasible**|George Stoica et.al.|[2612.07984](http://arxiv.org/abs/2612.07984)|null|
 |**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|null|
@@ -8904,6 +8914,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders**|Ananta R. Bhattarai et.al.|[2612.11716](http://arxiv.org/abs/2612.11716)|null|
+|**2026-12-07**|**Code Any Shape: Feedforward 3D Program Generation from a Single Image**|Zehan Zheng et.al.|[2612.11712](http://arxiv.org/abs/2612.11712)|null|
+|**2026-12-07**|**Action Decision Models for Computer Use**|Zixian Ma et.al.|[2612.11711](http://arxiv.org/abs/2612.11711)|null|
+|**2026-12-07**|**How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies**|Shantanu Jaiswal et.al.|[2612.11710](http://arxiv.org/abs/2612.11710)|null|
+|**2026-12-07**|**Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation**|Zixiang Zhao et.al.|[2612.11706](http://arxiv.org/abs/2612.11706)|null|
+|**2026-12-07**|**ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model**|Lifang Liang et.al.|[2612.11705](http://arxiv.org/abs/2612.11705)|null|
+|**2026-12-07**|**Data-Aware Inductive Miner (Extended Version)**|Margarida Ferreira et.al.|[2612.11704](http://arxiv.org/abs/2612.11704)|null|
+|**2026-12-07**|**WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling**|Chaofan Luo et.al.|[2612.11702](http://arxiv.org/abs/2612.11702)|null|
+|**2026-12-07**|**Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own**|Liang Yue et.al.|[2612.11691](http://arxiv.org/abs/2612.11691)|null|
+|**2026-12-07**|**BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack**|Md Nabi Newaz Khan et.al.|[2612.11681](http://arxiv.org/abs/2612.11681)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
 |**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|null|
