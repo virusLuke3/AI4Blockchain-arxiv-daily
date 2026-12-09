@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate**|Raman Singh et.al.|[2612.13109](http://arxiv.org/abs/2612.13109)|null|
+|**2026-12-08**|**STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration**|Wenyang Zhang et.al.|[2612.12784](http://arxiv.org/abs/2612.12784)|null|
+|**2026-12-07**|**An Economic Model of Consensus on Distributed Ledgers**|Hanna Halaburda et.al.|[2612.11166](http://arxiv.org/abs/2612.11166)|null|
+|**2026-12-04**|**PeptAI, an agent architecture for human-directed peptide research**|Rafael Rolli et.al.|[2612.10764](http://arxiv.org/abs/2612.10764)|null|
+|**2026-12-07**|**TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence**|Xiaohai Xu et.al.|[2612.10624](http://arxiv.org/abs/2612.10624)|null|
 |**2026-12-04**|**Short Signature-Free Transactions in Byzantine Consensus**|Patrick O'Grady et.al.|[2612.07696](http://arxiv.org/abs/2612.07696)|null|
 |**2026-12-04**|**Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4**|Leo Brunswic et.al.|[2612.07467](http://arxiv.org/abs/2612.07467)|null|
 |**2026-12-04**|**A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing**|Natalia Chaudhry et.al.|[2612.06898](http://arxiv.org/abs/2612.06898)|null|
@@ -1948,6 +1953,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Belief Propagation for Tensor Networks: A Free Energy Perspective**|Joseph Tindall et.al.|[2612.13693](http://arxiv.org/abs/2612.13693)|null|
+|**2026-12-08**|**Subset contraction and shape evolution in Brownian particle systems with singular attraction**|Hakeem Hannoon et.al.|[2612.13568](http://arxiv.org/abs/2612.13568)|null|
+|**2026-12-08**|**Training Language Models to Orchestrate Their Own Exploration**|Ian Wu et.al.|[2612.13552](http://arxiv.org/abs/2612.13552)|null|
+|**2026-12-08**|**Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries**|Ryan Williams et.al.|[2612.13498](http://arxiv.org/abs/2612.13498)|null|
+|**2026-12-08**|**Stable Multi-Principal Contracts**|Tamar Lachover et.al.|[2612.13475](http://arxiv.org/abs/2612.13475)|null|
+|**2026-12-08**|**Lévy semigroups on almost periodic function spaces**|David Berger et.al.|[2612.13452](http://arxiv.org/abs/2612.13452)|null|
+|**2026-12-08**|**Cyber-Physical Resilience Planning of EV Fast Charging Feeders with Distributed BESS Adequacy under Control Latency and Readiness Requirements**|Tien-Khai Nguyen et.al.|[2612.13447](http://arxiv.org/abs/2612.13447)|null|
+|**2026-12-08**|**The space of psc metrics with Yamabe positive boundary**|Georg Frenck et.al.|[2612.13443](http://arxiv.org/abs/2612.13443)|null|
+|**2026-12-08**|**Operator-Algebraic Equivalence of Hybrid Hamilton--Jacobi--Isaacs Reachability and Pontryagin Attainable Spaces via Connes Spectral Triples**|Richard H. Sherman et.al.|[2612.13435](http://arxiv.org/abs/2612.13435)|null|
+|**2026-12-08**|**Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation**|Kouhei Nakaji et.al.|[2612.13434](http://arxiv.org/abs/2612.13434)|null|
 |**2026-12-07**|**Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding**|Tiantian Yang et.al.|[2612.11624](http://arxiv.org/abs/2612.11624)|null|
 |**2026-12-07**|**Contributions to Numerical Treatment of Thermodynamic Admissibility in Data-Driven Computational Mechanics**|Roberto F. Ausas et.al.|[2612.11538](http://arxiv.org/abs/2612.11538)|null|
 |**2026-12-07**|**CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation**|Yinhao Wu et.al.|[2612.11489](http://arxiv.org/abs/2612.11489)|null|
@@ -3713,6 +3728,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**|Mengting Chen et.al.|[2612.13700](http://arxiv.org/abs/2612.13700)|null|
+|**2026-12-08**|**TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images**|Xiaoyu Liu et.al.|[2612.13699](http://arxiv.org/abs/2612.13699)|null|
+|**2026-12-08**|**Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies**|Tanuj Khattar et.al.|[2612.13694](http://arxiv.org/abs/2612.13694)|null|
+|**2026-12-08**|**Belief Propagation for Tensor Networks: A Free Energy Perspective**|Joseph Tindall et.al.|[2612.13693](http://arxiv.org/abs/2612.13693)|null|
+|**2026-12-08**|**N $^3$LO $0$ -Jettiness soft function with NLO subtractions**|Luca Buonocore et.al.|[2612.13692](http://arxiv.org/abs/2612.13692)|null|
+|**2026-12-08**|**Baxter's formulas for planar critical FK-percolation with $q>4$ and the isotropic antiferroelectric 6-vertex model**|Lucas D'Alimonte et.al.|[2612.13690](http://arxiv.org/abs/2612.13690)|null|
+|**2026-12-08**|**A Note on "Equilibrium Identification and Selection in Finite Games": Counterexamples to Completeness and a Corrected Termination Certificate**|Hyunwoo Lee et.al.|[2612.13689](http://arxiv.org/abs/2612.13689)|null|
+|**2026-12-08**|**Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA**|Sylvain Marsat et.al.|[2612.13688](http://arxiv.org/abs/2612.13688)|null|
+|**2026-12-08**|**Classifier two-sample tests for searches for CP violation in multibody decays**|Felipe Luan Souza de Almeida et.al.|[2612.13686](http://arxiv.org/abs/2612.13686)|null|
+|**2026-12-08**|**ITEM-x: Uniquely Optimal Acceleration via Sharp Zero-Chains**|SangYeop Woo et.al.|[2612.13685](http://arxiv.org/abs/2612.13685)|null|
 |**2026-12-04**|**Predicting Final Model Behavior with Function Coordinates is Feasible**|George Stoica et.al.|[2612.07984](http://arxiv.org/abs/2612.07984)|null|
 |**2026-12-04**|**Testing the Limits of Neutrino-Assisted Early Dark Energy**|Mary Gerhardinger et.al.|[2612.07982](http://arxiv.org/abs/2612.07982)|null|
 |**2026-12-04**|**PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding**|Qiushi Lyu et.al.|[2612.07981](http://arxiv.org/abs/2612.07981)|null|
@@ -5421,6 +5446,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images**|Xiaoyu Liu et.al.|[2612.13699](http://arxiv.org/abs/2612.13699)|null|
+|**2026-12-08**|**Streaming Speech Generation over CXL Shared Memory**|Mujahid Al Rafi et.al.|[2612.13683](http://arxiv.org/abs/2612.13683)|null|
+|**2026-12-08**|**Abelian Higgs vortices near a minimal surface with multiplicity**|Yang Li et.al.|[2612.13682](http://arxiv.org/abs/2612.13682)|null|
+|**2026-12-08**|**New Subfactors from Sieving Forests**|Zhengwei Liu et.al.|[2612.13671](http://arxiv.org/abs/2612.13671)|null|
+|**2026-12-08**|**A standardized schema for automated meta-analysis of white-matter tracts literature**|Stephen Kiilu et.al.|[2612.13658](http://arxiv.org/abs/2612.13658)|null|
+|**2026-12-08**|**ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation**|Zhijie Liu et.al.|[2612.13651](http://arxiv.org/abs/2612.13651)|null|
+|**2026-12-08**|**Continuous High-Flux Offline Production of $^{229}$ThF$^+$**|Huaxu Dan et.al.|[2612.13639](http://arxiv.org/abs/2612.13639)|null|
+|**2026-12-08**|**The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated**|David Hartmann et.al.|[2612.13623](http://arxiv.org/abs/2612.13623)|null|
+|**2026-12-08**|**Bayesian Positionwise Testing for Partial Rankings: Landslide or Photo Finish at the Ballon d'Or?**|Guanyu Hu et.al.|[2612.13615](http://arxiv.org/abs/2612.13615)|null|
+|**2026-12-08**|**Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2**|Umair Mehmood Imam et.al.|[2612.13614](http://arxiv.org/abs/2612.13614)|null|
 |**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator**|Chan Bin Bark et.al.|[2612.06317](http://arxiv.org/abs/2612.06317)|null|
 |**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
@@ -7159,6 +7194,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Linear Perturbation Theory for Cosmological First-Order Phase Transitions**|Yann Gouttenoire et.al.|[2612.13696](http://arxiv.org/abs/2612.13696)|null|
+|**2026-12-08**|**Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies**|Tanuj Khattar et.al.|[2612.13694](http://arxiv.org/abs/2612.13694)|null|
+|**2026-12-08**|**Belief Propagation for Tensor Networks: A Free Energy Perspective**|Joseph Tindall et.al.|[2612.13693](http://arxiv.org/abs/2612.13693)|null|
+|**2026-12-08**|**N $^3$LO $0$ -Jettiness soft function with NLO subtractions**|Luca Buonocore et.al.|[2612.13692](http://arxiv.org/abs/2612.13692)|null|
+|**2026-12-08**|**Baxter's formulas for planar critical FK-percolation with $q>4$ and the isotropic antiferroelectric 6-vertex model**|Lucas D'Alimonte et.al.|[2612.13690](http://arxiv.org/abs/2612.13690)|null|
+|**2026-12-08**|**A Note on "Equilibrium Identification and Selection in Finite Games": Counterexamples to Completeness and a Corrected Termination Certificate**|Hyunwoo Lee et.al.|[2612.13689](http://arxiv.org/abs/2612.13689)|null|
+|**2026-12-08**|**DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs**|Adrian E. Bayer et.al.|[2612.13687](http://arxiv.org/abs/2612.13687)|null|
+|**2026-12-08**|**Classifier two-sample tests for searches for CP violation in multibody decays**|Felipe Luan Souza de Almeida et.al.|[2612.13686](http://arxiv.org/abs/2612.13686)|null|
+|**2026-12-08**|**ITEM-x: Uniquely Optimal Acceleration via Sharp Zero-Chains**|SangYeop Woo et.al.|[2612.13685](http://arxiv.org/abs/2612.13685)|null|
+|**2026-12-08**|**AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent**|Jiaqi Li et.al.|[2612.13684](http://arxiv.org/abs/2612.13684)|null|
 |**2026-12-04**|**Predicting Final Model Behavior with Function Coordinates is Feasible**|George Stoica et.al.|[2612.07984](http://arxiv.org/abs/2612.07984)|null|
 |**2026-12-04**|**Transfer learning of superhard to flexible wide band gap inorganic materials**|Roopshree Banchode et.al.|[2612.07979](http://arxiv.org/abs/2612.07979)|null|
 |**2026-12-04**|**The Fay-Feuer gamma interval for weighted sums of Poisson counts is not always conservative**|Yuta Nonomiya et.al.|[2612.07978](http://arxiv.org/abs/2612.07978)|null|
@@ -8914,6 +8959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models**|Byungjun Kim et.al.|[2612.13701](http://arxiv.org/abs/2612.13701)|null|
+|**2026-12-08**|**WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**|Mengting Chen et.al.|[2612.13700](http://arxiv.org/abs/2612.13700)|null|
+|**2026-12-08**|**Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone**|Hai Zhu et.al.|[2612.13698](http://arxiv.org/abs/2612.13698)|null|
+|**2026-12-08**|**GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning**|Yunshan Li et.al.|[2612.13697](http://arxiv.org/abs/2612.13697)|null|
+|**2026-12-08**|**Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies**|Tanuj Khattar et.al.|[2612.13694](http://arxiv.org/abs/2612.13694)|null|
+|**2026-12-08**|**Belief Propagation for Tensor Networks: A Free Energy Perspective**|Joseph Tindall et.al.|[2612.13693](http://arxiv.org/abs/2612.13693)|null|
+|**2026-12-08**|**Static systems with many black holes and positive cosmological constant**|Stephen McCormick et.al.|[2612.13691](http://arxiv.org/abs/2612.13691)|null|
+|**2026-12-08**|**A Note on "Equilibrium Identification and Selection in Finite Games": Counterexamples to Completeness and a Corrected Termination Certificate**|Hyunwoo Lee et.al.|[2612.13689](http://arxiv.org/abs/2612.13689)|null|
+|**2026-12-08**|**Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA**|Sylvain Marsat et.al.|[2612.13688](http://arxiv.org/abs/2612.13688)|null|
+|**2026-12-08**|**DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs**|Adrian E. Bayer et.al.|[2612.13687](http://arxiv.org/abs/2612.13687)|null|
 |**2026-12-07**|**EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders**|Ananta R. Bhattarai et.al.|[2612.11716](http://arxiv.org/abs/2612.11716)|null|
 |**2026-12-07**|**Code Any Shape: Feedforward 3D Program Generation from a Single Image**|Zehan Zheng et.al.|[2612.11712](http://arxiv.org/abs/2612.11712)|null|
 |**2026-12-07**|**Action Decision Models for Computer Use**|Zixian Ma et.al.|[2612.11711](http://arxiv.org/abs/2612.11711)|null|
