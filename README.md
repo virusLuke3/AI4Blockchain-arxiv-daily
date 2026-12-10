@@ -1,4 +1,4 @@
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -61,7 +61,7 @@
 |**2025-04-22**|**Trustworthy Decentralized Autonomous Machines: A New Paradigm in Automation Economy**|Fernando Castillo et.al.|[2504.15676](http://arxiv.org/abs/2504.15676)|null|
 |**2025-03-20**|**Financial Twin Chain, a Platform to Support Financial Sustainability in Supply Chains**|Giuseppe Galante et.al.|[2503.15980](http://arxiv.org/abs/2503.15980)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Smart Contracts & AI
 
@@ -88,7 +88,7 @@
 |**2025-10-07**|**Smart Contract Adoption under Discrete Overdispersed Demand: A Negative Binomial Optimization Perspective**|Jinho Cha et.al.|[2510.05487](http://arxiv.org/abs/2510.05487)|null|
 |**2025-10-06**|**LMM-Incentive: Large Multimodal Model-based Incentive Design for User-Generated Content in Web 3.0**|Jinbo Wen et.al.|[2510.04765](http://arxiv.org/abs/2510.04765)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Blockchain Consensus & AI
 
@@ -124,7 +124,7 @@
 |**2022-09-30**|**Blockchain-based Monitoring for Poison Attack Detection in Decentralized Federated Learning**|Ranwa Al Mallah et.al.|[2210.02873](http://arxiv.org/abs/2210.02873)|null|
 |**2021-11-12**|**Device-Independent-Quantum-Randomness-Enhanced Zero-Knowledge Proof**|Cheng-Long Li et.al.|[2111.06717](http://arxiv.org/abs/2111.06717)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## DeFi & AI
 
@@ -143,12 +143,14 @@
 |**2025-10-24**|**Machine Learning Prediction of Magnetic Proximity Effect in van der Waals Heterostructures: From Atoms to Moiré**|Lukas Cvitkovich et.al.|[2508.12406](http://arxiv.org/abs/2508.12406)|null|
 |**2025-09-12**|**Web3 x AI Agents: Landscape, Integrations, and Foundational Challenges**|Yiming Shen et.al.|[2508.02773](http://arxiv.org/abs/2508.02773)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Blockchain
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis**|Yuexin Xiang et.al.|[2612.14298](http://arxiv.org/abs/2612.14298)|null|
+|**2026-12-08**|**Into a Darker Forest: Unveiling and Quantifying Sandwich Attacks on Solana**|Xuanming Liu et.al.|[2612.13805](http://arxiv.org/abs/2612.13805)|null|
 |**2026-12-08**|**Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate**|Raman Singh et.al.|[2612.13109](http://arxiv.org/abs/2612.13109)|null|
 |**2026-12-08**|**STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration**|Wenyang Zhang et.al.|[2612.12784](http://arxiv.org/abs/2612.12784)|null|
 |**2026-12-07**|**An Economic Model of Consensus on Distributed Ledgers**|Hanna Halaburda et.al.|[2612.11166](http://arxiv.org/abs/2612.11166)|null|
@@ -1969,12 +1971,22 @@
 |**2026-02-04**|**Capacity Bounds on Doppler OFDM Channels**|Pablo Orellana et.al.|[2602.04862](http://arxiv.org/abs/2602.04862)|null|
 |**2026-02-04**|**CoT is Not the Chain of Truth: An Empirical Internal Analysis of Reasoning LLMs for Fake News Generation**|Zhao Tong et.al.|[2602.04856](http://arxiv.org/abs/2602.04856)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Smart Contract
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Learning to Reason over Long-Horizon Personal Visual Data**|Thao Nguyen et.al.|[2612.15482](http://arxiv.org/abs/2612.15482)|null|
+|**2026-12-09**|**Akcoglu's maximal ergodic theorem on non-commutative $L_p$ -spaces**|Hiranmoy Ghorui et.al.|[2612.15450](http://arxiv.org/abs/2612.15450)|null|
+|**2026-12-09**|**Classical algorithms for quantum many-body systems in equilibrium**|Naixu Guo et.al.|[2612.15446](http://arxiv.org/abs/2612.15446)|null|
+|**2026-12-09**|**Distributed Hybrid Feedback for Global Nash Equilibrium Seeking in Attitude Games on $\mathrm{SO}(3)$**|Abdelhamid Tayebi et.al.|[2612.15444](http://arxiv.org/abs/2612.15444)|null|
+|**2026-12-09**|**One-Step Feature Learning in Two-Layer Networks: Polynomial Features**|Ethan Young et.al.|[2612.15423](http://arxiv.org/abs/2612.15423)|null|
+|**2026-12-09**|**Strongly Polynomial Linear Programming in $O(nm^2 + m^{50})$ Operations**|Yanyi Li et.al.|[2612.15390](http://arxiv.org/abs/2612.15390)|null|
+|**2026-12-09**|**Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks**|Dyuman Bhattacharya et.al.|[2612.15302](http://arxiv.org/abs/2612.15302)|null|
+|**2026-12-09**|**Elton's ergodic theorem for iterated function systems with place-dependent measures**|Elismar R. Oliveira et.al.|[2612.15278](http://arxiv.org/abs/2612.15278)|null|
+|**2026-12-09**|**Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory**|Kristina Bodeman et.al.|[2612.15265](http://arxiv.org/abs/2612.15265)|null|
+|**2026-12-09**|**Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning**|Zhizezhang Gao et.al.|[2612.15129](http://arxiv.org/abs/2612.15129)|null|
 |**2026-12-08**|**Belief Propagation for Tensor Networks: A Free Energy Perspective**|Joseph Tindall et.al.|[2612.13693](http://arxiv.org/abs/2612.13693)|null|
 |**2026-12-08**|**Subset contraction and shape evolution in Brownian particle systems with singular attraction**|Hakeem Hannoon et.al.|[2612.13568](http://arxiv.org/abs/2612.13568)|null|
 |**2026-12-08**|**Training Language Models to Orchestrate Their Own Exploration**|Ian Wu et.al.|[2612.13552](http://arxiv.org/abs/2612.13552)|null|
@@ -3746,7 +3758,7 @@
 |**2026-02-04**|**Homological Mirror Symmetry for orbifold log Calabi-Yau surfaces**|Bogdan Simeonov et.al.|[2602.04866](http://arxiv.org/abs/2602.04866)|null|
 |**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Soumya Jahagirdar et.al.|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Consensus
 
@@ -5466,7 +5478,7 @@
 |**2026-02-04**|**Requirements for Teleportation in an Intercity Quantum Network**|Soubhadra Maiti et.al.|[2602.04869](http://arxiv.org/abs/2602.04869)|null|
 |**2026-02-04**|**CRoSS: A Continual Robotic Simulation Suite for Scalable Reinforcement Learning with High Task Diversity and Realistic Physics Simulation**|Yannick Denker et.al.|[2602.04868](http://arxiv.org/abs/2602.04868)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## DeFi
 
@@ -7216,12 +7228,22 @@
 |**2026-02-05**|**TxRay: Agentic Postmortem of Live Blockchain Attacks**|Ziyue Wang et.al.|[2602.01317](http://arxiv.org/abs/2602.01317)|null|
 |**2026-01-30**|**Quasiperiodic Skin Criticality in an Exactly Solvable Non-Hermitian Quasicrystal**|Zhangyuan Chen et.al.|[2601.23015](http://arxiv.org/abs/2601.23015)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## Cryptography
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Xvyuan Liu et.al.|[2612.15470](http://arxiv.org/abs/2612.15470)|null|
+|**2026-12-09**|**Scalar polynomial functions of triangular matrices over finite fields**|Amr Ali Abdulkader Al-Maktry et.al.|[2612.15468](http://arxiv.org/abs/2612.15468)|null|
+|**2026-12-09**|**Proof or Hack? Hacks are Contagious, Intelligence is Less So**|Hongzhou Lin et.al.|[2612.15466](http://arxiv.org/abs/2612.15466)|null|
+|**2026-12-09**|**A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport**|Di Hou et.al.|[2612.15463](http://arxiv.org/abs/2612.15463)|null|
+|**2026-12-09**|**Quantitative stability of nonlocal Pólya-Szegö inequality, Faber-Krahn inequality and Gidas-Ni-Nirenberg symmetry under domain perturbation**|Avas Banerjee et.al.|[2612.15462](http://arxiv.org/abs/2612.15462)|null|
+|**2026-12-09**|**Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation**|Ali Martin Zynda et.al.|[2612.15454](http://arxiv.org/abs/2612.15454)|null|
+|**2026-12-09**|**Akcoglu's maximal ergodic theorem on non-commutative $L_p$ -spaces**|Hiranmoy Ghorui et.al.|[2612.15450](http://arxiv.org/abs/2612.15450)|null|
+|**2026-12-09**|**Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization**|Weibo Gao et.al.|[2612.15448](http://arxiv.org/abs/2612.15448)|null|
+|**2026-12-09**|**Classical algorithms for quantum many-body systems in equilibrium**|Naixu Guo et.al.|[2612.15446](http://arxiv.org/abs/2612.15446)|null|
+|**2026-12-09**|**Normalized ground states of a Schrödinger equation with Caffarelli--Kohn--Nirenberg weights: well-posedness, uniqueness and stability**|Asmita Rai et.al.|[2612.15443](http://arxiv.org/abs/2612.15443)|null|
 |**2026-12-08**|**Linear Perturbation Theory for Cosmological First-Order Phase Transitions**|Yann Gouttenoire et.al.|[2612.13696](http://arxiv.org/abs/2612.13696)|null|
 |**2026-12-08**|**Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies**|Tanuj Khattar et.al.|[2612.13694](http://arxiv.org/abs/2612.13694)|null|
 |**2026-12-08**|**Belief Propagation for Tensor Networks: A Free Energy Perspective**|Joseph Tindall et.al.|[2612.13693](http://arxiv.org/abs/2612.13693)|null|
@@ -8983,12 +9005,22 @@
 |**2026-02-04**|**Characterizing $(d,h)$ -elliptic stable irreducible curves**|Juliana Coelho et.al.|[2602.04865](http://arxiv.org/abs/2602.04865)|null|
 |**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Soumya Jahagirdar et.al.|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## AI in Finance
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers**|Yunjae Won et.al.|[2612.15491](http://arxiv.org/abs/2612.15491)|null|
+|**2026-12-09**|**StreamJIT: Duplex inference for Timely Proactive Video Interaction**|Xuyi Yang et.al.|[2612.15490](http://arxiv.org/abs/2612.15490)|null|
+|**2026-12-09**|**Learning to Write Contextualized Visual Memories for Personal AI Agents**|Thao Nguyen et.al.|[2612.15489](http://arxiv.org/abs/2612.15489)|null|
+|**2026-12-09**|**On the science of autonomous research and discovery I**|Tianze Jiang et.al.|[2612.15488](http://arxiv.org/abs/2612.15488)|null|
+|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Yeji Choi et.al.|[2612.15485](http://arxiv.org/abs/2612.15485)|null|
+|**2026-12-09**|**Learning to Reason over Long-Horizon Personal Visual Data**|Thao Nguyen et.al.|[2612.15482](http://arxiv.org/abs/2612.15482)|null|
+|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Xvyuan Liu et.al.|[2612.15470](http://arxiv.org/abs/2612.15470)|null|
+|**2026-12-09**|**MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design**|Yongjun He et.al.|[2612.15467](http://arxiv.org/abs/2612.15467)|null|
+|**2026-12-09**|**Proof or Hack? Hacks are Contagious, Intelligence is Less So**|Hongzhou Lin et.al.|[2612.15466](http://arxiv.org/abs/2612.15466)|null|
+|**2026-12-09**|**CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology**|Haipeng Zhao et.al.|[2612.15465](http://arxiv.org/abs/2612.15465)|null|
 |**2026-12-08**|**Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models**|Byungjun Kim et.al.|[2612.13701](http://arxiv.org/abs/2612.13701)|null|
 |**2026-12-08**|**WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**|Mengting Chen et.al.|[2612.13700](http://arxiv.org/abs/2612.13700)|null|
 |**2026-12-08**|**Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone**|Hai Zhu et.al.|[2612.13698](http://arxiv.org/abs/2612.13698)|null|
@@ -10731,7 +10763,7 @@
 |**2026-02-04**|**Multi-layer Cross-Attention is Provably Optimal for Multi-modal In-context Learning**|Nicholas Barnfield et.al.|[2602.04872](http://arxiv.org/abs/2602.04872)|null|
 |**2026-02-04**|**Multi-Head LatentMoE and Head Parallel: Communication-Efficient and Deterministic MoE Parallelism**|Chenwei Cui et.al.|[2602.04870](http://arxiv.org/abs/2602.04870)|null|
 
-<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/jhy-3/AI4Blockchain-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/jhy-3/AI4Blockchain-arxiv-daily/graphs/contributors
