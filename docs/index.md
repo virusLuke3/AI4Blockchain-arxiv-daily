@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -1965,6 +1965,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting**|Rui Wang et.al.|[2612.18959](http://arxiv.org/abs/2612.18959)|null|
+|**2026-12-11**|**Balancing Stability and Expressivity in Reservoir Computing**|Trevor Larsen et.al.|[2612.18872](http://arxiv.org/abs/2612.18872)|null|
+|**2026-12-11**|**When Do Unlabeled States Improve Markov Prediction?**|Xinyu Chen et.al.|[2612.18822](http://arxiv.org/abs/2612.18822)|null|
+|**2026-12-11**|**Genesis of non-Hermitian spectral scaling**|Si-Yu Yuan et.al.|[2612.18803](http://arxiv.org/abs/2612.18803)|null|
+|**2026-12-11**|**KCert: A Verified Optimizing Compiler for GPU Kernels**|Aananth Venkatesh et.al.|[2612.18795](http://arxiv.org/abs/2612.18795)|null|
+|**2026-12-11**|**Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift**|Huy Hoang Le et.al.|[2612.18771](http://arxiv.org/abs/2612.18771)|null|
+|**2026-12-11**|**Exponential stabilization of the Airy and Korteweg--de Vries equations on looping-edge graphs**|Alexander Muñoz et.al.|[2612.18754](http://arxiv.org/abs/2612.18754)|null|
+|**2026-12-11**|**Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code**|Modesto Orozco-Ruiz et.al.|[2612.18734](http://arxiv.org/abs/2612.18734)|null|
+|**2026-12-11**|**On the optimal angle of dimension-free analyticity for vector-valued Ornstein--Uhlenbeck semigroups**|Jan van Neerven et.al.|[2612.18724](http://arxiv.org/abs/2612.18724)|null|
+|**2026-12-11**|**ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts**|Samy Bettaieb et.al.|[2612.18628](http://arxiv.org/abs/2612.18628)|null|
 |**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](http://arxiv.org/abs/2612.17347)|null|
 |**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
 |**2026-12-10**|**VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing**|Li-Zhong Szu-Tu et.al.|[2612.17345](http://arxiv.org/abs/2612.17345)|null|
@@ -3760,6 +3770,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering**|João Viterbo Vieira et.al.|[2612.19018](http://arxiv.org/abs/2612.19018)|null|
+|**2026-12-11**|**Accelerating elastoplastic property characterization under manufacturing-induced variability through stochastic inverse modeling of indentation data**|Ridwan Olabiyi et.al.|[2612.19006](http://arxiv.org/abs/2612.19006)|null|
+|**2026-12-11**|**Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control**|Juan E. Arias-Martinez et.al.|[2612.18995](http://arxiv.org/abs/2612.18995)|null|
+|**2026-12-11**|**No baryogenesis from Callan--Rubakov processes in the Standard Model**|Rodrigo Alonso et.al.|[2612.18980](http://arxiv.org/abs/2612.18980)|null|
+|**2026-12-11**|**Text Preprocessing for Red Teaming of Large Language Models**|Erion Çano et.al.|[2612.18946](http://arxiv.org/abs/2612.18946)|null|
+|**2026-12-11**|**Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search**|Yi Wang et.al.|[2612.18940](http://arxiv.org/abs/2612.18940)|null|
+|**2026-12-11**|**On the self-polarization of positrons accompanying their channeling radiation in bent crystals**|V. G. Baryshevsky et.al.|[2612.18934](http://arxiv.org/abs/2612.18934)|null|
+|**2026-12-11**|**Emergent trade-offs between expansion and separation phases for orientational order of proliferating disks**|Tobias Büchner et.al.|[2612.18932](http://arxiv.org/abs/2612.18932)|null|
+|**2026-12-11**|**Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges**|Suhib Bani Melhem et.al.|[2612.18928](http://arxiv.org/abs/2612.18928)|null|
+|**2026-12-11**|**Gray Soliton Lattice Emerging from the Helical State of Rashba Superconductors**|Kohei Mukasa et.al.|[2612.18925](http://arxiv.org/abs/2612.18925)|null|
 |**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
 |**2026-12-10**|**SoundingBoxes: What, When, and Where Sounds Occur in Videos**|Mengyu Yang et.al.|[2612.17343](http://arxiv.org/abs/2612.17343)|null|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
@@ -5508,6 +5528,8 @@ layout: default
 |**2026-12-08**|**The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated**|David Hartmann et.al.|[2612.13623](http://arxiv.org/abs/2612.13623)|null|
 |**2026-12-08**|**Bayesian Positionwise Testing for Partial Rankings: Landslide or Photo Finish at the Ballon d'Or?**|Guanyu Hu et.al.|[2612.13615](http://arxiv.org/abs/2612.13615)|null|
 |**2026-12-08**|**Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2**|Umair Mehmood Imam et.al.|[2612.13614](http://arxiv.org/abs/2612.13614)|null|
+|**2026-12-08**|**STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration**|Wenyang Zhang et.al.|[2612.12784](http://arxiv.org/abs/2612.12784)|null|
+|**2026-12-07**|**TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence**|Xiaohai Xu et.al.|[2612.10624](http://arxiv.org/abs/2612.10624)|null|
 |**2026-12-03**|**Linear? Representation? Hypothesis?**|Benjamin Heinzerling et.al.|[2612.06321](http://arxiv.org/abs/2612.06321)|null|
 |**2026-12-03**|**Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator**|Chan Bin Bark et.al.|[2612.06317](http://arxiv.org/abs/2612.06317)|null|
 |**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316](http://arxiv.org/abs/2612.06316)|null|
@@ -5540,6 +5562,7 @@ layout: default
 |**2026-12-01**|**Shallow quantum circuits are deeper than you think**|Marten Folkertsma et.al.|[2612.02413](http://arxiv.org/abs/2612.02413)|null|
 |**2026-12-01**|**Minimal Ancilla Dimensions for Unambiguous Discrimination**|Anna Honeycutt et.al.|[2612.02410](http://arxiv.org/abs/2612.02410)|null|
 |**2026-12-01**|**Do Causal-Inspired Optimizers Improve Optimization Quality and Consistency? A Negative Result in Software Optimization**|Amirali Rayegan et.al.|[2612.02408](http://arxiv.org/abs/2612.02408)|null|
+|**2026-12-09**|**Nernst Collapse and Finite Thermopower in the Bose Metal**|Dong Qiu et.al.|[2612.02162](http://arxiv.org/abs/2612.02162)|null|
 |**2026-11-30**|**JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b**|Måns Holmberg et.al.|[2611.41912](http://arxiv.org/abs/2611.41912)|null|
 |**2026-11-30**|**RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement**|Xueyi Liu et.al.|[2611.41908](http://arxiv.org/abs/2611.41908)|null|
 |**2026-11-30**|**DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors**|Junyuan Xiao et.al.|[2611.41907](http://arxiv.org/abs/2611.41907)|null|
