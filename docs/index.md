@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis**|Xin Shao et.al.|[2612.22963](http://arxiv.org/abs/2612.22963)|null|
+|**2026-12-14**|**Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs**|Wenxuan Hu et.al.|[2612.22954](http://arxiv.org/abs/2612.22954)|null|
+|**2026-12-14**|**A Bernoulli geodesic flow on a positively curved two-sphere**|Hongyu Chen et.al.|[2612.22949](http://arxiv.org/abs/2612.22949)|null|
+|**2026-12-14**|**A discretely Lindelöf space which is not Lindelöf**|Gabriel Fernandes et.al.|[2612.22947](http://arxiv.org/abs/2612.22947)|null|
+|**2026-12-14**|**First Betti Numbers of Collapsing Tamed Spaces with Kato Curvature Bounds**|Shaosai Huang et.al.|[2612.22946](http://arxiv.org/abs/2612.22946)|null|
+|**2026-12-14**|**Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment**|Manyuan Zhang et.al.|[2612.22941](http://arxiv.org/abs/2612.22941)|null|
+|**2026-12-14**|**Asymptotic dimension and dimension spectrum of multidimensional continued fractions**|Vasileios Chousionis et.al.|[2612.22938](http://arxiv.org/abs/2612.22938)|null|
+|**2026-12-14**|**Maximal curves of large genus and Hermitian quotients**|Liming Ma et.al.|[2612.22937](http://arxiv.org/abs/2612.22937)|null|
+|**2026-12-14**|**PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation**|Yuanzhe Ni et.al.|[2612.22936](http://arxiv.org/abs/2612.22936)|null|
+|**2026-12-14**|**BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching**|Nengneng Yu et.al.|[2612.22935](http://arxiv.org/abs/2612.22935)|null|
 |**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](http://arxiv.org/abs/2612.17347)|null|
 |**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|null|
@@ -1965,6 +1975,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962](http://arxiv.org/abs/2612.22962)|null|
+|**2026-12-14**|**Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis**|Ibrahim Engin Taze et.al.|[2612.22960](http://arxiv.org/abs/2612.22960)|null|
+|**2026-12-14**|**Hilbert space staggering for model non-Hermitian operators**|Priyanshi Bhasin et.al.|[2612.22958](http://arxiv.org/abs/2612.22958)|null|
+|**2026-12-14**|**How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols**|Atul Singh Arora et.al.|[2612.22955](http://arxiv.org/abs/2612.22955)|null|
+|**2026-12-14**|**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**|Canyu Zhao et.al.|[2612.22951](http://arxiv.org/abs/2612.22951)|null|
+|**2026-12-14**|**A cyber-physical platform for aeroelastic system evaluation and its application to rigid inverted flags**|Winthrop Townsend et.al.|[2612.22948](http://arxiv.org/abs/2612.22948)|null|
+|**2026-12-14**|**Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy**|Jini Yang et.al.|[2612.22942](http://arxiv.org/abs/2612.22942)|null|
+|**2026-12-14**|**Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment**|Manyuan Zhang et.al.|[2612.22941](http://arxiv.org/abs/2612.22941)|null|
+|**2026-12-14**|**BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching**|Nengneng Yu et.al.|[2612.22935](http://arxiv.org/abs/2612.22935)|null|
+|**2026-12-14**|**GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**|Qi Wu et.al.|[2612.22925](http://arxiv.org/abs/2612.22925)|null|
 |**2026-12-11**|**Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting**|Rui Wang et.al.|[2612.18959](http://arxiv.org/abs/2612.18959)|null|
 |**2026-12-11**|**Balancing Stability and Expressivity in Reservoir Computing**|Trevor Larsen et.al.|[2612.18872](http://arxiv.org/abs/2612.18872)|null|
 |**2026-12-11**|**When Do Unlabeled States Improve Markov Prediction?**|Xinyu Chen et.al.|[2612.18822](http://arxiv.org/abs/2612.18822)|null|
@@ -3770,6 +3790,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962](http://arxiv.org/abs/2612.22962)|null|
+|**2026-12-14**|**Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis**|Ibrahim Engin Taze et.al.|[2612.22960](http://arxiv.org/abs/2612.22960)|null|
+|**2026-12-14**|**How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols**|Atul Singh Arora et.al.|[2612.22955](http://arxiv.org/abs/2612.22955)|null|
+|**2026-12-14**|**Provenance Tracing for World Models: Was This Agent Trained in My World Model?**|Bihe Zhao et.al.|[2612.22953](http://arxiv.org/abs/2612.22953)|null|
+|**2026-12-14**|**Silent Completion: What Language Models Do with Unstated Physical Premises**|Arkan Kautsar et.al.|[2612.22952](http://arxiv.org/abs/2612.22952)|null|
+|**2026-12-14**|**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**|Canyu Zhao et.al.|[2612.22951](http://arxiv.org/abs/2612.22951)|null|
+|**2026-12-14**|**Non-Hermitian Percolation**|Jun Wei Tan et.al.|[2612.22950](http://arxiv.org/abs/2612.22950)|null|
+|**2026-12-14**|**A cyber-physical platform for aeroelastic system evaluation and its application to rigid inverted flags**|Winthrop Townsend et.al.|[2612.22948](http://arxiv.org/abs/2612.22948)|null|
+|**2026-12-14**|**First Betti Numbers of Collapsing Tamed Spaces with Kato Curvature Bounds**|Shaosai Huang et.al.|[2612.22946](http://arxiv.org/abs/2612.22946)|null|
+|**2026-12-14**|**Pointed bases for infinite rank cluster algebras and monoidal categorifications**|Fan Qin et.al.|[2612.22945](http://arxiv.org/abs/2612.22945)|null|
 |**2026-12-11**|**HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering**|João Viterbo Vieira et.al.|[2612.19018](http://arxiv.org/abs/2612.19018)|null|
 |**2026-12-11**|**Accelerating elastoplastic property characterization under manufacturing-induced variability through stochastic inverse modeling of indentation data**|Ridwan Olabiyi et.al.|[2612.19006](http://arxiv.org/abs/2612.19006)|null|
 |**2026-12-11**|**Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control**|Juan E. Arias-Martinez et.al.|[2612.18995](http://arxiv.org/abs/2612.18995)|null|
@@ -5508,6 +5538,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis**|Xin Shao et.al.|[2612.22963](http://arxiv.org/abs/2612.22963)|null|
+|**2026-12-14**|**How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols**|Atul Singh Arora et.al.|[2612.22955](http://arxiv.org/abs/2612.22955)|null|
+|**2026-12-14**|**Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs**|Wenxuan Hu et.al.|[2612.22954](http://arxiv.org/abs/2612.22954)|null|
+|**2026-12-14**|**Non-Hermitian Percolation**|Jun Wei Tan et.al.|[2612.22950](http://arxiv.org/abs/2612.22950)|null|
+|**2026-12-14**|**First Betti Numbers of Collapsing Tamed Spaces with Kato Curvature Bounds**|Shaosai Huang et.al.|[2612.22946](http://arxiv.org/abs/2612.22946)|null|
+|**2026-12-14**|**A counterexample to the total-current Hohenberg-Kohn conjecture with bounded potentials and full Coulomb coupling**|Andre Laestadius et.al.|[2612.22943](http://arxiv.org/abs/2612.22943)|null|
+|**2026-12-14**|**BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching**|Nengneng Yu et.al.|[2612.22935](http://arxiv.org/abs/2612.22935)|null|
+|**2026-12-14**|**From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo**|Haoyan Yang et.al.|[2612.22933](http://arxiv.org/abs/2612.22933)|null|
+|**2026-12-14**|**Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**|Khiem Vuong et.al.|[2612.22924](http://arxiv.org/abs/2612.22924)|null|
+|**2026-12-14**|**Automated discovery of quantum-enhanced telescopes**|Sören Arlt et.al.|[2612.22914](http://arxiv.org/abs/2612.22914)|null|
 |**2026-12-10**|**Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?**|Jiacheng Zhu et.al.|[2612.17333](http://arxiv.org/abs/2612.17333)|null|
 |**2026-12-10**|**Cosmic Magnetogenesis from Population III.1 Flash Induction**|Jorie McDermott et.al.|[2612.17327](http://arxiv.org/abs/2612.17327)|null|
 |**2026-12-10**|**An efficient quantum Fourier transform over the symmetric group**|Joel Rajakumar et.al.|[2612.17325](http://arxiv.org/abs/2612.17325)|null|
@@ -7269,6 +7309,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**A composite worldsheet axion in holographic QCD**|Edwan Préau et.al.|[2612.22961](http://arxiv.org/abs/2612.22961)|null|
+|**2026-12-14**|**AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots**|Wenrui Bao et.al.|[2612.22959](http://arxiv.org/abs/2612.22959)|null|
+|**2026-12-14**|**Giant three-point functions from supersymmetric D3-branes**|Prokopii Anempodistov et.al.|[2612.22957](http://arxiv.org/abs/2612.22957)|null|
+|**2026-12-14**|**How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols**|Atul Singh Arora et.al.|[2612.22955](http://arxiv.org/abs/2612.22955)|null|
+|**2026-12-14**|**Silent Completion: What Language Models Do with Unstated Physical Premises**|Arkan Kautsar et.al.|[2612.22952](http://arxiv.org/abs/2612.22952)|null|
+|**2026-12-14**|**Non-Hermitian Percolation**|Jun Wei Tan et.al.|[2612.22950](http://arxiv.org/abs/2612.22950)|null|
+|**2026-12-14**|**A Bernoulli geodesic flow on a positively curved two-sphere**|Hongyu Chen et.al.|[2612.22949](http://arxiv.org/abs/2612.22949)|null|
+|**2026-12-14**|**A discretely Lindelöf space which is not Lindelöf**|Gabriel Fernandes et.al.|[2612.22947](http://arxiv.org/abs/2612.22947)|null|
+|**2026-12-14**|**First Betti Numbers of Collapsing Tamed Spaces with Kato Curvature Bounds**|Shaosai Huang et.al.|[2612.22946](http://arxiv.org/abs/2612.22946)|null|
+|**2026-12-14**|**Yang-Mills Lagrangians Manifesting Color-Kinematics Duality**|Gareth Mansfield et.al.|[2612.22944](http://arxiv.org/abs/2612.22944)|null|
 |**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](http://arxiv.org/abs/2612.17347)|null|
 |**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
 |**2026-12-10**|**SoPhy: Physically Plausible Video Generation via Self-Distillation**|Md Haider Zama et.al.|[2612.17344](http://arxiv.org/abs/2612.17344)|null|
@@ -9054,6 +9104,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis**|Xin Shao et.al.|[2612.22963](http://arxiv.org/abs/2612.22963)|null|
+|**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962](http://arxiv.org/abs/2612.22962)|null|
+|**2026-12-14**|**Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis**|Ibrahim Engin Taze et.al.|[2612.22960](http://arxiv.org/abs/2612.22960)|null|
+|**2026-12-14**|**How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols**|Atul Singh Arora et.al.|[2612.22955](http://arxiv.org/abs/2612.22955)|null|
+|**2026-12-14**|**Provenance Tracing for World Models: Was This Agent Trained in My World Model?**|Bihe Zhao et.al.|[2612.22953](http://arxiv.org/abs/2612.22953)|null|
+|**2026-12-14**|**Silent Completion: What Language Models Do with Unstated Physical Premises**|Arkan Kautsar et.al.|[2612.22952](http://arxiv.org/abs/2612.22952)|null|
+|**2026-12-14**|**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**|Canyu Zhao et.al.|[2612.22951](http://arxiv.org/abs/2612.22951)|null|
+|**2026-12-14**|**A cyber-physical platform for aeroelastic system evaluation and its application to rigid inverted flags**|Winthrop Townsend et.al.|[2612.22948](http://arxiv.org/abs/2612.22948)|null|
+|**2026-12-14**|**Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy**|Jini Yang et.al.|[2612.22942](http://arxiv.org/abs/2612.22942)|null|
+|**2026-12-14**|**Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment**|Manyuan Zhang et.al.|[2612.22941](http://arxiv.org/abs/2612.22941)|null|
 |**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](http://arxiv.org/abs/2612.17347)|null|
 |**2026-12-10**|**SoPhy: Physically Plausible Video Generation via Self-Distillation**|Md Haider Zama et.al.|[2612.17344](http://arxiv.org/abs/2612.17344)|null|
 |**2026-12-10**|**SoundingBoxes: What, When, and Where Sounds Occur in Videos**|Mengyu Yang et.al.|[2612.17343](http://arxiv.org/abs/2612.17343)|null|
