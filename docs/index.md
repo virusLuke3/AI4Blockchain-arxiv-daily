@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit**|Madhur Mehta et.al.|[2612.25150](http://arxiv.org/abs/2612.25150)|null|
+|**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
+|**2026-12-15**|**Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks**|Aislyn Bell et.al.|[2612.25147](http://arxiv.org/abs/2612.25147)|null|
+|**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](http://arxiv.org/abs/2612.25144)|null|
+|**2026-12-15**|**A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy**|Lukas J. Furtak et.al.|[2612.25143](http://arxiv.org/abs/2612.25143)|null|
+|**2026-12-15**|**Euler zigzag numbers in symmetry-reduced min-plus evaluation trees**|J. R. G. Mendonça et.al.|[2612.25142](http://arxiv.org/abs/2612.25142)|null|
+|**2026-12-15**|**BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget**|Walter Simoncini et.al.|[2612.25139](http://arxiv.org/abs/2612.25139)|null|
+|**2026-12-15**|**Classical Verification of Quantum Computation without Structure**|Atul Mantri et.al.|[2612.25138](http://arxiv.org/abs/2612.25138)|null|
+|**2026-12-15**|**The Multicolour Ramsey Number of Triangle-free Graphs with Bounded Degree**|Sean Jaffe et.al.|[2612.25134](http://arxiv.org/abs/2612.25134)|null|
+|**2026-12-15**|**KAAN: Kolmogorov-Arnold attention network for medical image segmentation**|Dalia Alzu'bi et.al.|[2612.25130](http://arxiv.org/abs/2612.25130)|null|
 |**2026-12-14**|**A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis**|Xin Shao et.al.|[2612.22963](http://arxiv.org/abs/2612.22963)|null|
 |**2026-12-14**|**Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs**|Wenxuan Hu et.al.|[2612.22954](http://arxiv.org/abs/2612.22954)|null|
 |**2026-12-14**|**A Bernoulli geodesic flow on a positively curved two-sphere**|Hongyu Chen et.al.|[2612.22949](http://arxiv.org/abs/2612.22949)|null|
@@ -1975,6 +1985,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
+|**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
+|**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
+|**2026-12-15**|**SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards**|Viet Nguyen et.al.|[2612.25141](http://arxiv.org/abs/2612.25141)|null|
+|**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](http://arxiv.org/abs/2612.25140)|null|
+|**2026-12-15**|**BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget**|Walter Simoncini et.al.|[2612.25139](http://arxiv.org/abs/2612.25139)|null|
+|**2026-12-15**|**Classical Verification of Quantum Computation without Structure**|Atul Mantri et.al.|[2612.25138](http://arxiv.org/abs/2612.25138)|null|
+|**2026-12-15**|**SELFPro: Single Image to Editable Element-Level Facade Programs**|Jiyeon Han et.al.|[2612.25137](http://arxiv.org/abs/2612.25137)|null|
+|**2026-12-15**|**OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy**|Tianye Ding et.al.|[2612.25136](http://arxiv.org/abs/2612.25136)|null|
+|**2026-12-15**|**Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability**|Xiaoyu Luo et.al.|[2612.25131](http://arxiv.org/abs/2612.25131)|null|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962](http://arxiv.org/abs/2612.22962)|null|
 |**2026-12-14**|**Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis**|Ibrahim Engin Taze et.al.|[2612.22960](http://arxiv.org/abs/2612.22960)|null|
 |**2026-12-14**|**Hilbert space staggering for model non-Hermitian operators**|Priyanshi Bhasin et.al.|[2612.22958](http://arxiv.org/abs/2612.22958)|null|
@@ -3790,6 +3810,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
+|**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
+|**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
+|**2026-12-15**|**Classical Verification of Quantum Computation without Structure**|Atul Mantri et.al.|[2612.25138](http://arxiv.org/abs/2612.25138)|null|
+|**2026-12-15**|**Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability**|Xiaoyu Luo et.al.|[2612.25131](http://arxiv.org/abs/2612.25131)|null|
+|**2026-12-15**|**KAAN: Kolmogorov-Arnold attention network for medical image segmentation**|Dalia Alzu'bi et.al.|[2612.25130](http://arxiv.org/abs/2612.25130)|null|
+|**2026-12-15**|**A tight lower bound for the Ramsey number $r(4,t)$**|Chong Shangguan et.al.|[2612.25127](http://arxiv.org/abs/2612.25127)|null|
+|**2026-12-15**|**The Bipartisan Set is the Most Discriminating Stable Tournament Solution**|Felix Brandt et.al.|[2612.25125](http://arxiv.org/abs/2612.25125)|null|
+|**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Kevin Sheridan et.al.|[2612.25124](http://arxiv.org/abs/2612.25124)|null|
+|**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Weiye Hu et.al.|[2612.25122](http://arxiv.org/abs/2612.25122)|null|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962](http://arxiv.org/abs/2612.22962)|null|
 |**2026-12-14**|**Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis**|Ibrahim Engin Taze et.al.|[2612.22960](http://arxiv.org/abs/2612.22960)|null|
 |**2026-12-14**|**How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols**|Atul Singh Arora et.al.|[2612.22955](http://arxiv.org/abs/2612.22955)|null|
@@ -5538,6 +5568,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
+|**2026-12-15**|**Classical Verification of Quantum Computation without Structure**|Atul Mantri et.al.|[2612.25138](http://arxiv.org/abs/2612.25138)|null|
+|**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Weiye Hu et.al.|[2612.25122](http://arxiv.org/abs/2612.25122)|null|
+|**2026-12-15**|**An End-to-End Framework for Architecture Trades for the LIFE Space Mission**|Philipp A. Huber et.al.|[2612.25120](http://arxiv.org/abs/2612.25120)|null|
+|**2026-12-15**|**Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion**|Mario Ghossoub et.al.|[2612.25119](http://arxiv.org/abs/2612.25119)|null|
+|**2026-12-15**|**NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks**|Borun Shi et.al.|[2612.25112](http://arxiv.org/abs/2612.25112)|null|
+|**2026-12-15**|**Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking**|Yuxin Wu et.al.|[2612.25108](http://arxiv.org/abs/2612.25108)|null|
+|**2026-12-15**|**Two-way assisted quantum and secret-key capacities from bipartite state distillation**|Vishal Singh et.al.|[2612.25102](http://arxiv.org/abs/2612.25102)|null|
+|**2026-12-15**|**Exact quantum capacities of low-noise bosonic Gaussian channels**|Stefano Pirandola et.al.|[2612.25094](http://arxiv.org/abs/2612.25094)|null|
+|**2026-12-15**|**Single-letter quantum capacity and the limits of local analysis**|Siddhartha Das et.al.|[2612.25093](http://arxiv.org/abs/2612.25093)|null|
 |**2026-12-14**|**A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis**|Xin Shao et.al.|[2612.22963](http://arxiv.org/abs/2612.22963)|null|
 |**2026-12-14**|**How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols**|Atul Singh Arora et.al.|[2612.22955](http://arxiv.org/abs/2612.22955)|null|
 |**2026-12-14**|**Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs**|Wenxuan Hu et.al.|[2612.22954](http://arxiv.org/abs/2612.22954)|null|
@@ -7309,6 +7349,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit**|Madhur Mehta et.al.|[2612.25150](http://arxiv.org/abs/2612.25150)|null|
+|**2026-12-15**|**Shockwaves in type IIB warped compactifications and graviton mediated amplitudes**|Naman Agarwal et.al.|[2612.25146](http://arxiv.org/abs/2612.25146)|null|
+|**2026-12-15**|**Euler zigzag numbers in symmetry-reduced min-plus evaluation trees**|J. R. G. Mendonça et.al.|[2612.25142](http://arxiv.org/abs/2612.25142)|null|
+|**2026-12-15**|**SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards**|Viet Nguyen et.al.|[2612.25141](http://arxiv.org/abs/2612.25141)|null|
+|**2026-12-15**|**BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget**|Walter Simoncini et.al.|[2612.25139](http://arxiv.org/abs/2612.25139)|null|
+|**2026-12-15**|**Classical Verification of Quantum Computation without Structure**|Atul Mantri et.al.|[2612.25138](http://arxiv.org/abs/2612.25138)|null|
+|**2026-12-15**|**SELFPro: Single Image to Editable Element-Level Facade Programs**|Jiyeon Han et.al.|[2612.25137](http://arxiv.org/abs/2612.25137)|null|
+|**2026-12-15**|**OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy**|Tianye Ding et.al.|[2612.25136](http://arxiv.org/abs/2612.25136)|null|
+|**2026-12-15**|**The Case for Machine Cognition**|Adrian de Wynter et.al.|[2612.25135](http://arxiv.org/abs/2612.25135)|null|
+|**2026-12-15**|**Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions**|Benjamin Huth et.al.|[2612.25133](http://arxiv.org/abs/2612.25133)|null|
 |**2026-12-14**|**A composite worldsheet axion in holographic QCD**|Edwan Préau et.al.|[2612.22961](http://arxiv.org/abs/2612.22961)|null|
 |**2026-12-14**|**AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots**|Wenrui Bao et.al.|[2612.22959](http://arxiv.org/abs/2612.22959)|null|
 |**2026-12-14**|**Giant three-point functions from supersymmetric D3-branes**|Prokopii Anempodistov et.al.|[2612.22957](http://arxiv.org/abs/2612.22957)|null|
@@ -9104,6 +9154,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
+|**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
+|**2026-12-15**|**Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks**|Aislyn Bell et.al.|[2612.25147](http://arxiv.org/abs/2612.25147)|null|
+|**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
+|**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](http://arxiv.org/abs/2612.25144)|null|
+|**2026-12-15**|**A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy**|Lukas J. Furtak et.al.|[2612.25143](http://arxiv.org/abs/2612.25143)|null|
+|**2026-12-15**|**SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards**|Viet Nguyen et.al.|[2612.25141](http://arxiv.org/abs/2612.25141)|null|
+|**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](http://arxiv.org/abs/2612.25140)|null|
+|**2026-12-15**|**BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget**|Walter Simoncini et.al.|[2612.25139](http://arxiv.org/abs/2612.25139)|null|
+|**2026-12-15**|**Classical Verification of Quantum Computation without Structure**|Atul Mantri et.al.|[2612.25138](http://arxiv.org/abs/2612.25138)|null|
 |**2026-12-14**|**A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis**|Xin Shao et.al.|[2612.22963](http://arxiv.org/abs/2612.22963)|null|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962](http://arxiv.org/abs/2612.22962)|null|
 |**2026-12-14**|**Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis**|Ibrahim Engin Taze et.al.|[2612.22960](http://arxiv.org/abs/2612.22960)|null|
