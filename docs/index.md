@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Hochschild cohomology for infinitesimal deformations**|Emmanuel Jerez et.al.|[2612.26366](http://arxiv.org/abs/2612.26366)|null|
+|**2026-12-16**|**Description of baryons in the mean-field model of QCD vacuum**|Vladimir Voronin et.al.|[2612.26364](http://arxiv.org/abs/2612.26364)|null|
+|**2026-12-16**|**Failure of weak type (1,1) for singular integrals with spherical Hardy space kernels**|Xudong Lai et.al.|[2612.26358](http://arxiv.org/abs/2612.26358)|null|
+|**2026-12-16**|**LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models**|Wenzhe Gu et.al.|[2612.26357](http://arxiv.org/abs/2612.26357)|null|
+|**2026-12-16**|**Exact asymptotics of a generalised sine kernel with a saddle point: applications to the impenetrable electron and Bose gases**|Wenhao Liu et.al.|[2612.26354](http://arxiv.org/abs/2612.26354)|null|
+|**2026-12-16**|**LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models**|Wenshuai Yao et.al.|[2612.26350](http://arxiv.org/abs/2612.26350)|null|
+|**2026-12-16**|**Probing the crossover to power-law tails in identified-hadron spectra**|Ke-Ming Shen et.al.|[2612.26347](http://arxiv.org/abs/2612.26347)|null|
+|**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
+|**2026-12-16**|**Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts**|Woojin Kim et.al.|[2612.26341](http://arxiv.org/abs/2612.26341)|null|
+|**2026-12-16**|**A fixed-memory Halanay inequality for fractional pantograph systems under aperiodically intermittent control**|Junqi Yin et.al.|[2612.26337](http://arxiv.org/abs/2612.26337)|null|
 |**2026-12-15**|**Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit**|Madhur Mehta et.al.|[2612.25150](http://arxiv.org/abs/2612.25150)|null|
 |**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
 |**2026-12-15**|**Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks**|Aislyn Bell et.al.|[2612.25147](http://arxiv.org/abs/2612.25147)|null|
@@ -1985,6 +1995,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Peak AoI-Aware Resource Allocation for Non-Uniform Multi-UAV Cooperative Computing Networks**|Binghan Lei et.al.|[2612.26360](http://arxiv.org/abs/2612.26360)|null|
+|**2026-12-16**|**LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models**|Wenzhe Gu et.al.|[2612.26357](http://arxiv.org/abs/2612.26357)|null|
+|**2026-12-16**|**Exact asymptotics of a generalised sine kernel with a saddle point: applications to the impenetrable electron and Bose gases**|Wenhao Liu et.al.|[2612.26354](http://arxiv.org/abs/2612.26354)|null|
+|**2026-12-16**|**SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans**|Dinh Nam Pham et.al.|[2612.26353](http://arxiv.org/abs/2612.26353)|null|
+|**2026-12-16**|**Any CLUE Wheres WALDO?: Golden Circuit-Free Standard Cell Localization and Classification from Noisy IC SEM Images**|Tishya Sarma Sarkar et.al.|[2612.26352](http://arxiv.org/abs/2612.26352)|null|
+|**2026-12-16**|**Weighted likelihoods complement particle filter practice to account for observation noise misspecification**|Hans Reimann et.al.|[2612.26349](http://arxiv.org/abs/2612.26349)|null|
+|**2026-12-16**|**High-throughput First-principles Dielectric Function Screening and Device-level Electromagnetic Benchmarking of Binary Compounds for Infrared Plasmonics**|Thien Duc Ngo et.al.|[2612.26348](http://arxiv.org/abs/2612.26348)|null|
+|**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
+|**2026-12-16**|**Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts**|Woojin Kim et.al.|[2612.26341](http://arxiv.org/abs/2612.26341)|null|
+|**2026-12-16**|**PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation**|Jinrang Jia et.al.|[2612.26339](http://arxiv.org/abs/2612.26339)|null|
 |**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
 |**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
 |**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
@@ -3810,6 +3830,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies**|Maximilian Leutschafft et.al.|[2612.26367](http://arxiv.org/abs/2612.26367)|null|
+|**2026-12-16**|**Hochschild cohomology for infinitesimal deformations**|Emmanuel Jerez et.al.|[2612.26366](http://arxiv.org/abs/2612.26366)|null|
+|**2026-12-16**|**Hensel-minimality with section I: dense valuations**|Xavier Pigé et.al.|[2612.26365](http://arxiv.org/abs/2612.26365)|null|
+|**2026-12-16**|**Extreme values of the Riemann zeta function near zeros**|Seth Hardy et.al.|[2612.26363](http://arxiv.org/abs/2612.26363)|null|
+|**2026-12-16**|**Tight Bounds for Non-Clairvoyant Service with Delay on the Line**|Marcin Bienkowski et.al.|[2612.26361](http://arxiv.org/abs/2612.26361)|null|
+|**2026-12-16**|**Peak AoI-Aware Resource Allocation for Non-Uniform Multi-UAV Cooperative Computing Networks**|Binghan Lei et.al.|[2612.26360](http://arxiv.org/abs/2612.26360)|null|
+|**2026-12-16**|**Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression**|Jiří Kubalík et.al.|[2612.26359](http://arxiv.org/abs/2612.26359)|null|
+|**2026-12-16**|**LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models**|Wenzhe Gu et.al.|[2612.26357](http://arxiv.org/abs/2612.26357)|null|
+|**2026-12-16**|**Uniform-in-time propagation of chaos for the three-dimensional repulsive Vlasov--Poisson--Fokker--Planck system**|Ning Jiang et.al.|[2612.26355](http://arxiv.org/abs/2612.26355)|null|
+|**2026-12-16**|**SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans**|Dinh Nam Pham et.al.|[2612.26353](http://arxiv.org/abs/2612.26353)|null|
 |**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
 |**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
 |**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|null|
@@ -5568,6 +5598,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Skew Characteristic Sets of Matroids**|Yanru Chen et.al.|[2612.26370](http://arxiv.org/abs/2612.26370)|null|
+|**2026-12-16**|**Hochschild cohomology for infinitesimal deformations**|Emmanuel Jerez et.al.|[2612.26366](http://arxiv.org/abs/2612.26366)|null|
+|**2026-12-16**|**Uniform-in-time propagation of chaos for the three-dimensional repulsive Vlasov--Poisson--Fokker--Planck system**|Ning Jiang et.al.|[2612.26355](http://arxiv.org/abs/2612.26355)|null|
+|**2026-12-16**|**High-throughput First-principles Dielectric Function Screening and Device-level Electromagnetic Benchmarking of Binary Compounds for Infrared Plasmonics**|Thien Duc Ngo et.al.|[2612.26348](http://arxiv.org/abs/2612.26348)|null|
+|**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|null|
+|**2026-12-16**|**Universal models for characteristic classes and orthogonality in dynamics. II (enclosedness)**|J. Aaronson et.al.|[2612.26344](http://arxiv.org/abs/2612.26344)|null|
+|**2026-12-16**|**A fixed-memory Halanay inequality for fractional pantograph systems under aperiodically intermittent control**|Junqi Yin et.al.|[2612.26337](http://arxiv.org/abs/2612.26337)|null|
+|**2026-12-16**|**Characterizations of additive generators of uninorms on bounded lattices**|Yaru Sun et.al.|[2612.26336](http://arxiv.org/abs/2612.26336)|null|
+|**2026-12-16**|**Universal machine-learning potentials for solvation chemistry with r $^2$ SCAN accuracy**|Markus Fasching et.al.|[2612.26332](http://arxiv.org/abs/2612.26332)|null|
+|**2026-12-16**|**A Unified PHY-MAC Queuing Theoretical Framework for MU-MIMO Optimization**|Idriss Merah et.al.|[2612.26323](http://arxiv.org/abs/2612.26323)|null|
 |**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
 |**2026-12-15**|**Classical Verification of Quantum Computation without Structure**|Atul Mantri et.al.|[2612.25138](http://arxiv.org/abs/2612.25138)|null|
 |**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Weiye Hu et.al.|[2612.25122](http://arxiv.org/abs/2612.25122)|null|
@@ -7349,6 +7389,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Skew Characteristic Sets of Matroids**|Yanru Chen et.al.|[2612.26370](http://arxiv.org/abs/2612.26370)|null|
+|**2026-12-16**|**Low-Reynolds-number drag on a sphere to cubic order**|Andrei A. Osiptsov et.al.|[2612.26369](http://arxiv.org/abs/2612.26369)|null|
+|**2026-12-16**|**Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies**|Maximilian Leutschafft et.al.|[2612.26367](http://arxiv.org/abs/2612.26367)|null|
+|**2026-12-16**|**Hochschild cohomology for infinitesimal deformations**|Emmanuel Jerez et.al.|[2612.26366](http://arxiv.org/abs/2612.26366)|null|
+|**2026-12-16**|**Hensel-minimality with section I: dense valuations**|Xavier Pigé et.al.|[2612.26365](http://arxiv.org/abs/2612.26365)|null|
+|**2026-12-16**|**Extreme values of the Riemann zeta function near zeros**|Seth Hardy et.al.|[2612.26363](http://arxiv.org/abs/2612.26363)|null|
+|**2026-12-16**|**EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance**|Lisheng Chen et.al.|[2612.26362](http://arxiv.org/abs/2612.26362)|null|
+|**2026-12-16**|**Tight Bounds for Non-Clairvoyant Service with Delay on the Line**|Marcin Bienkowski et.al.|[2612.26361](http://arxiv.org/abs/2612.26361)|null|
+|**2026-12-16**|**Peak AoI-Aware Resource Allocation for Non-Uniform Multi-UAV Cooperative Computing Networks**|Binghan Lei et.al.|[2612.26360](http://arxiv.org/abs/2612.26360)|null|
+|**2026-12-16**|**Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression**|Jiří Kubalík et.al.|[2612.26359](http://arxiv.org/abs/2612.26359)|null|
 |**2026-12-15**|**Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit**|Madhur Mehta et.al.|[2612.25150](http://arxiv.org/abs/2612.25150)|null|
 |**2026-12-15**|**Shockwaves in type IIB warped compactifications and graviton mediated amplitudes**|Naman Agarwal et.al.|[2612.25146](http://arxiv.org/abs/2612.25146)|null|
 |**2026-12-15**|**Euler zigzag numbers in symmetry-reduced min-plus evaluation trees**|J. R. G. Mendonça et.al.|[2612.25142](http://arxiv.org/abs/2612.25142)|null|
@@ -9154,6 +9204,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Stochastic Evolution Equations in an Invariant Subspace: An Integrated Semigroup Approach**|Moustapha Dieye et.al.|[2612.26368](http://arxiv.org/abs/2612.26368)|null|
+|**2026-12-16**|**Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies**|Maximilian Leutschafft et.al.|[2612.26367](http://arxiv.org/abs/2612.26367)|null|
+|**2026-12-16**|**EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance**|Lisheng Chen et.al.|[2612.26362](http://arxiv.org/abs/2612.26362)|null|
+|**2026-12-16**|**Tight Bounds for Non-Clairvoyant Service with Delay on the Line**|Marcin Bienkowski et.al.|[2612.26361](http://arxiv.org/abs/2612.26361)|null|
+|**2026-12-16**|**Peak AoI-Aware Resource Allocation for Non-Uniform Multi-UAV Cooperative Computing Networks**|Binghan Lei et.al.|[2612.26360](http://arxiv.org/abs/2612.26360)|null|
+|**2026-12-16**|**Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression**|Jiří Kubalík et.al.|[2612.26359](http://arxiv.org/abs/2612.26359)|null|
+|**2026-12-16**|**Failure of weak type (1,1) for singular integrals with spherical Hardy space kernels**|Xudong Lai et.al.|[2612.26358](http://arxiv.org/abs/2612.26358)|null|
+|**2026-12-16**|**LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models**|Wenzhe Gu et.al.|[2612.26357](http://arxiv.org/abs/2612.26357)|null|
+|**2026-12-16**|**Normality transfer for holomorphic functions of operators**|Hranislav Stanković et.al.|[2612.26356](http://arxiv.org/abs/2612.26356)|null|
+|**2026-12-16**|**Uniform-in-time propagation of chaos for the three-dimensional repulsive Vlasov--Poisson--Fokker--Planck system**|Ning Jiang et.al.|[2612.26355](http://arxiv.org/abs/2612.26355)|null|
 |**2026-12-15**|**Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks**|Kavini Thenuwara et.al.|[2612.25149](http://arxiv.org/abs/2612.25149)|null|
 |**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
 |**2026-12-15**|**Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks**|Aislyn Bell et.al.|[2612.25147](http://arxiv.org/abs/2612.25147)|null|
