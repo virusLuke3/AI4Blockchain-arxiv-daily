@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.18
+## Updated on 2026.12.19
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
+|**2026-12-17**|**Self-Sparsifying Representations in Joint-Embedding Predictive Architectures**|Shravan Venkatraman et.al.|[2612.29447](http://arxiv.org/abs/2612.29447)|null|
+|**2026-12-17**|**Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597**|Osase Omoruyi et.al.|[2612.29438](http://arxiv.org/abs/2612.29438)|null|
+|**2026-12-17**|**Joint Discrete Diffusion**|Andreas Bjerregaard et.al.|[2612.29437](http://arxiv.org/abs/2612.29437)|null|
+|**2026-12-17**|**Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes**|Zehao Chen et.al.|[2612.29435](http://arxiv.org/abs/2612.29435)|null|
+|**2026-12-17**|**Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$**|Helena Treiber et.al.|[2612.29432](http://arxiv.org/abs/2612.29432)|null|
+|**2026-12-17**|**A gluing construction for nearly Kähler and nearly parallel $\mathrm{G}_2$ -structures**|Yuanbo Zhou et.al.|[2612.29430](http://arxiv.org/abs/2612.29430)|null|
+|**2026-12-17**|**Hybrid Analytic Differentiability for Physics Simulation**|Eliot Xing et.al.|[2612.29429](http://arxiv.org/abs/2612.29429)|null|
+|**2026-12-17**|**Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional**|Håkan Andréasson et.al.|[2612.29428](http://arxiv.org/abs/2612.29428)|null|
+|**2026-12-17**|**Quantum phase-space lithography**|Wonyong Chung et.al.|[2612.29426](http://arxiv.org/abs/2612.29426)|null|
 |**2026-12-17**|**Robust subband adaptive filters: A Review**|Haiquan Zhao et.al.|[2612.28481](http://arxiv.org/abs/2612.28481)|null|
 |**2026-12-17**|**One-Shot Transfer of a Physics-Structured SOA Gain Model Across Bias Current and Temperature**|Agastya Raj et.al.|[2612.28480](http://arxiv.org/abs/2612.28480)|null|
 |**2026-12-17**|**Regulation-Constrained Multi-Stage Stochastic Decision Learning for Strategic Retailers**|Murari Jha et.al.|[2612.28475](http://arxiv.org/abs/2612.28475)|null|
@@ -2005,6 +2015,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Squeezing and upconversion with adiabatic guiding-center control**|Wonyong Chung et.al.|[2612.29419](http://arxiv.org/abs/2612.29419)|null|
+|**2026-12-17**|**Mean dimension of Brody curves and the geometry of rational curves**|Chunlin Liu et.al.|[2612.29364](http://arxiv.org/abs/2612.29364)|null|
+|**2026-12-17**|**Contractive orbit closures and the classification of totally geodesic submanifolds of Teichmuller space**|Paul Apisa et.al.|[2612.29359](http://arxiv.org/abs/2612.29359)|null|
+|**2026-12-17**|**Executable contracts and version selection govern capability retention in artificial intelligence agents**|Tianyi Yu et.al.|[2612.29296](http://arxiv.org/abs/2612.29296)|null|
+|**2026-12-17**|**Some metric theory of contracted Farey--Ostrowski expansions**|Slade Sanderson et.al.|[2612.29208](http://arxiv.org/abs/2612.29208)|null|
+|**2026-12-17**|**On Confidence Estimation in Knowledge-Based Visual Question Answering**|Jan Strich et.al.|[2612.29107](http://arxiv.org/abs/2612.29107)|null|
+|**2026-12-17**|**Flexibility of Bar-and-Joint Frameworks via Slope Varieties**|Yvan Grinspan et.al.|[2612.29105](http://arxiv.org/abs/2612.29105)|null|
+|**2026-12-17**|**Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection**|Wenxuan Li et.al.|[2612.29076](http://arxiv.org/abs/2612.29076)|null|
+|**2026-12-17**|**Modelling Templates: an open, object-oriented modelling language for engineers and agents**|Mehdi Tarkian et.al.|[2612.29043](http://arxiv.org/abs/2612.29043)|null|
+|**2026-12-17**|**Converse Lyapunov Theorems for Planar Singularities and Two Oscillatory Modes**|Magomedyusuf V. Gasanov et.al.|[2612.28914](http://arxiv.org/abs/2612.28914)|null|
 |**2026-12-17**|**Data centres on the distribution grid underuse their connection capacity**|C. Fusar Bassini et.al.|[2612.28439](http://arxiv.org/abs/2612.28439)|null|
 |**2026-12-17**|**HyperCactus: Finding All Minimum Cuts in Hypergraphs**|Adil Chhabra et.al.|[2612.28393](http://arxiv.org/abs/2612.28393)|null|
 |**2026-12-17**|**Quantitative Gauss--Kuzmin Estimates for $r$ -Generalized Continued Fractions via Szüsz and Wirsing Methods**|Alexandru Ionel Toma et.al.|[2612.28371](http://arxiv.org/abs/2612.28371)|null|
@@ -3850,6 +3870,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models**|Ritesh Thawkar et.al.|[2612.29446](http://arxiv.org/abs/2612.29446)|null|
+|**2026-12-17**|**Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597**|Osase Omoruyi et.al.|[2612.29438](http://arxiv.org/abs/2612.29438)|null|
+|**2026-12-17**|**Squeezing and upconversion with adiabatic guiding-center control**|Wonyong Chung et.al.|[2612.29419](http://arxiv.org/abs/2612.29419)|null|
+|**2026-12-17**|**Information-Optimal Correlated Decoding of Quantum LDPC Codes**|Zac Tobias et.al.|[2612.29412](http://arxiv.org/abs/2612.29412)|null|
+|**2026-12-17**|**Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation**|Arnav Mantro et.al.|[2612.29410](http://arxiv.org/abs/2612.29410)|null|
+|**2026-12-17**|**Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility**|Sebastian Benthall et.al.|[2612.29395](http://arxiv.org/abs/2612.29395)|null|
+|**2026-12-17**|**Benchmarking Embodied Fluid Intelligence**|Boyang Deng et.al.|[2612.29393](http://arxiv.org/abs/2612.29393)|null|
+|**2026-12-17**|**Algorithmic mirror dualization through bad theories: symplectic theories and antisymmetric matter**|Riccardo Comi et.al.|[2612.29349](http://arxiv.org/abs/2612.29349)|null|
+|**2026-12-17**|**Wigner's friend doesn't know quantum mechanics**|Alessio Serafini et.al.|[2612.29339](http://arxiv.org/abs/2612.29339)|null|
+|**2026-12-17**|**PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?**|Alan Zhu et.al.|[2612.29306](http://arxiv.org/abs/2612.29306)|null|
 |**2026-12-17**|**DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)**|Jiayi Qu et.al.|[2612.28483](http://arxiv.org/abs/2612.28483)|null|
 |**2026-12-17**|**Structure-dependent energy transfer of Sm $^{3+}$ in fluoride hosts: A comparative study of K$_2$YF$_5$, LiYF$_4$, and KY$_3$F$_{10}$**|Pakwan Chanprakhon et.al.|[2612.28448](http://arxiv.org/abs/2612.28448)|null|
 |**2026-12-17**|**Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement**|Yongkang Pi et.al.|[2612.28440](http://arxiv.org/abs/2612.28440)|null|
@@ -5628,6 +5658,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**On Post-Hoc Dimensionality Reduction of Text Embeddings**|Konstantinos Kalyfommatos et.al.|[2612.29450](http://arxiv.org/abs/2612.29450)|null|
+|**2026-12-17**|**What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models**|Ritesh Thawkar et.al.|[2612.29446](http://arxiv.org/abs/2612.29446)|null|
+|**2026-12-17**|**Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images**|Jameel Hassan et.al.|[2612.29443](http://arxiv.org/abs/2612.29443)|null|
+|**2026-12-17**|**Algebraic structures from lattice surgery on Hopf-algebra surface codes**|Da-Chuan Lu et.al.|[2612.29440](http://arxiv.org/abs/2612.29440)|null|
+|**2026-12-17**|**Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$**|Helena Treiber et.al.|[2612.29432](http://arxiv.org/abs/2612.29432)|null|
+|**2026-12-17**|**FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation**|Qingle Liu et.al.|[2612.29424](http://arxiv.org/abs/2612.29424)|null|
+|**2026-12-17**|**Squeezing and upconversion with adiabatic guiding-center control**|Wonyong Chung et.al.|[2612.29419](http://arxiv.org/abs/2612.29419)|null|
+|**2026-12-17**|**Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion**|Benito van der Zander et.al.|[2612.29405](http://arxiv.org/abs/2612.29405)|null|
+|**2026-12-17**|**Curse of Corpus: Do Models Reason Beyond Counting and Composition?**|Subrata Ashe et.al.|[2612.29403](http://arxiv.org/abs/2612.29403)|null|
+|**2026-12-17**|**EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration**|Fanzhe Yan et.al.|[2612.29397](http://arxiv.org/abs/2612.29397)|null|
 |**2026-12-16**|**Skew Characteristic Sets of Matroids**|Yanru Chen et.al.|[2612.26370](http://arxiv.org/abs/2612.26370)|null|
 |**2026-12-16**|**Hochschild cohomology for infinitesimal deformations**|Emmanuel Jerez et.al.|[2612.26366](http://arxiv.org/abs/2612.26366)|null|
 |**2026-12-16**|**Uniform-in-time propagation of chaos for the three-dimensional repulsive Vlasov--Poisson--Fokker--Planck system**|Ning Jiang et.al.|[2612.26355](http://arxiv.org/abs/2612.26355)|null|
@@ -7419,6 +7459,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**On Post-Hoc Dimensionality Reduction of Text Embeddings**|Konstantinos Kalyfommatos et.al.|[2612.29450](http://arxiv.org/abs/2612.29450)|null|
+|**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441](http://arxiv.org/abs/2612.29441)|null|
+|**2026-12-17**|**Joint Discrete Diffusion**|Andreas Bjerregaard et.al.|[2612.29437](http://arxiv.org/abs/2612.29437)|null|
+|**2026-12-17**|**Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics**|Guglielmo Pellitteri et.al.|[2612.29436](http://arxiv.org/abs/2612.29436)|null|
+|**2026-12-17**|**Imaging spin-glass formation one flip at a time**|David Atri Schuller et.al.|[2612.29433](http://arxiv.org/abs/2612.29433)|null|
+|**2026-12-17**|**Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$**|Helena Treiber et.al.|[2612.29432](http://arxiv.org/abs/2612.29432)|null|
+|**2026-12-17**|**Hybrid Analytic Differentiability for Physics Simulation**|Eliot Xing et.al.|[2612.29429](http://arxiv.org/abs/2612.29429)|null|
+|**2026-12-17**|**Static solutions to the Einstein-Vlasov system as minimisers to the particle number-Casimir functional**|Håkan Andréasson et.al.|[2612.29428](http://arxiv.org/abs/2612.29428)|null|
+|**2026-12-17**|**Structure Constant Deformation in Symmetric Product Orbifold Conformal Field Theories**|Giorgio Belleri et.al.|[2612.29427](http://arxiv.org/abs/2612.29427)|null|
+|**2026-12-17**|**Quantum phase-space lithography**|Wonyong Chung et.al.|[2612.29426](http://arxiv.org/abs/2612.29426)|null|
 |**2026-12-17**|**Robust subband adaptive filters: A Review**|Haiquan Zhao et.al.|[2612.28481](http://arxiv.org/abs/2612.28481)|null|
 |**2026-12-17**|**Quasinormal modes of nonlinearly scalarized black holes in Einstein--scalar--Gauss--Bonnet gravity**|Ming Zhang et.al.|[2612.28479](http://arxiv.org/abs/2612.28479)|null|
 |**2026-12-17**|**Regulation-Constrained Multi-Stage Stochastic Decision Learning for Strategic Retailers**|Murari Jha et.al.|[2612.28475](http://arxiv.org/abs/2612.28475)|null|
@@ -9244,6 +9294,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
+|**2026-12-17**|**Self-Sparsifying Representations in Joint-Embedding Predictive Architectures**|Shravan Venkatraman et.al.|[2612.29447](http://arxiv.org/abs/2612.29447)|null|
+|**2026-12-17**|**What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models**|Ritesh Thawkar et.al.|[2612.29446](http://arxiv.org/abs/2612.29446)|null|
+|**2026-12-17**|**Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images**|Jameel Hassan et.al.|[2612.29443](http://arxiv.org/abs/2612.29443)|null|
+|**2026-12-17**|**The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets**|Stefan Pelletier et.al.|[2612.29439](http://arxiv.org/abs/2612.29439)|null|
+|**2026-12-17**|**Joint Discrete Diffusion**|Andreas Bjerregaard et.al.|[2612.29437](http://arxiv.org/abs/2612.29437)|null|
+|**2026-12-17**|**Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes**|Zehao Chen et.al.|[2612.29435](http://arxiv.org/abs/2612.29435)|null|
+|**2026-12-17**|**Hybrid Analytic Differentiability for Physics Simulation**|Eliot Xing et.al.|[2612.29429](http://arxiv.org/abs/2612.29429)|null|
+|**2026-12-17**|**Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding**|Tommaso Galliena et.al.|[2612.29421](http://arxiv.org/abs/2612.29421)|null|
+|**2026-12-17**|**HierGeo: Place-Aware Image-Text Retrieval for Earth Observation**|Shubham Patle et.al.|[2612.29418](http://arxiv.org/abs/2612.29418)|null|
 |**2026-12-16**|**Stochastic Evolution Equations in an Invariant Subspace: An Integrated Semigroup Approach**|Moustapha Dieye et.al.|[2612.26368](http://arxiv.org/abs/2612.26368)|null|
 |**2026-12-16**|**Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies**|Maximilian Leutschafft et.al.|[2612.26367](http://arxiv.org/abs/2612.26367)|null|
 |**2026-12-16**|**EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance**|Lisheng Chen et.al.|[2612.26362](http://arxiv.org/abs/2612.26362)|null|
