@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.19
+## Updated on 2026.12.20
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -2015,6 +2015,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**AMoMo: The Future as a Query for World Motion Models**|Xiaoqian Liang et.al.|[2612.29449](http://arxiv.org/abs/2612.29449)|null|
+|**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
+|**2026-12-17**|**Self-Sparsifying Representations in Joint-Embedding Predictive Architectures**|Shravan Venkatraman et.al.|[2612.29447](http://arxiv.org/abs/2612.29447)|null|
+|**2026-12-17**|**What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models**|Ritesh Thawkar et.al.|[2612.29446](http://arxiv.org/abs/2612.29446)|null|
+|**2026-12-17**|**OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation**|Tahira Kazimi et.al.|[2612.29445](http://arxiv.org/abs/2612.29445)|null|
+|**2026-12-17**|**Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**|Umair Nawaz et.al.|[2612.29444](http://arxiv.org/abs/2612.29444)|null|
+|**2026-12-17**|**Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images**|Jameel Hassan et.al.|[2612.29443](http://arxiv.org/abs/2612.29443)|null|
+|**2026-12-17**|**DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language**|Xin Zhou et.al.|[2612.29442](http://arxiv.org/abs/2612.29442)|null|
+|**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441](http://arxiv.org/abs/2612.29441)|null|
+|**2026-12-17**|**Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597**|Osase Omoruyi et.al.|[2612.29438](http://arxiv.org/abs/2612.29438)|null|
 |**2026-12-17**|**Squeezing and upconversion with adiabatic guiding-center control**|Wonyong Chung et.al.|[2612.29419](http://arxiv.org/abs/2612.29419)|null|
 |**2026-12-17**|**Mean dimension of Brody curves and the geometry of rational curves**|Chunlin Liu et.al.|[2612.29364](http://arxiv.org/abs/2612.29364)|null|
 |**2026-12-17**|**Contractive orbit closures and the classification of totally geodesic submanifolds of Teichmuller space**|Paul Apisa et.al.|[2612.29359](http://arxiv.org/abs/2612.29359)|null|
@@ -3870,8 +3880,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**On Post-Hoc Dimensionality Reduction of Text Embeddings**|Konstantinos Kalyfommatos et.al.|[2612.29450](http://arxiv.org/abs/2612.29450)|null|
+|**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
 |**2026-12-17**|**What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models**|Ritesh Thawkar et.al.|[2612.29446](http://arxiv.org/abs/2612.29446)|null|
+|**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441](http://arxiv.org/abs/2612.29441)|null|
+|**2026-12-17**|**Algebraic structures from lattice surgery on Hopf-algebra surface codes**|Da-Chuan Lu et.al.|[2612.29440](http://arxiv.org/abs/2612.29440)|null|
 |**2026-12-17**|**Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597**|Osase Omoruyi et.al.|[2612.29438](http://arxiv.org/abs/2612.29438)|null|
+|**2026-12-17**|**Joint Discrete Diffusion**|Andreas Bjerregaard et.al.|[2612.29437](http://arxiv.org/abs/2612.29437)|null|
+|**2026-12-17**|**Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics**|Guglielmo Pellitteri et.al.|[2612.29436](http://arxiv.org/abs/2612.29436)|null|
+|**2026-12-17**|**Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes**|Zehao Chen et.al.|[2612.29435](http://arxiv.org/abs/2612.29435)|null|
+|**2026-12-17**|**The Causal Geometry of Pairs of Spacelike Strings**|Lucas T. Cardoso et.al.|[2612.29431](http://arxiv.org/abs/2612.29431)|null|
 |**2026-12-17**|**Squeezing and upconversion with adiabatic guiding-center control**|Wonyong Chung et.al.|[2612.29419](http://arxiv.org/abs/2612.29419)|null|
 |**2026-12-17**|**Information-Optimal Correlated Decoding of Quantum LDPC Codes**|Zac Tobias et.al.|[2612.29412](http://arxiv.org/abs/2612.29412)|null|
 |**2026-12-17**|**Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation**|Arnav Mantro et.al.|[2612.29410](http://arxiv.org/abs/2612.29410)|null|
@@ -9294,12 +9312,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**AMoMo: The Future as a Query for World Motion Models**|Xiaoqian Liang et.al.|[2612.29449](http://arxiv.org/abs/2612.29449)|null|
 |**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
 |**2026-12-17**|**Self-Sparsifying Representations in Joint-Embedding Predictive Architectures**|Shravan Venkatraman et.al.|[2612.29447](http://arxiv.org/abs/2612.29447)|null|
 |**2026-12-17**|**What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models**|Ritesh Thawkar et.al.|[2612.29446](http://arxiv.org/abs/2612.29446)|null|
+|**2026-12-17**|**Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring**|Umair Nawaz et.al.|[2612.29444](http://arxiv.org/abs/2612.29444)|null|
 |**2026-12-17**|**Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images**|Jameel Hassan et.al.|[2612.29443](http://arxiv.org/abs/2612.29443)|null|
+|**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441](http://arxiv.org/abs/2612.29441)|null|
 |**2026-12-17**|**The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets**|Stefan Pelletier et.al.|[2612.29439](http://arxiv.org/abs/2612.29439)|null|
 |**2026-12-17**|**Joint Discrete Diffusion**|Andreas Bjerregaard et.al.|[2612.29437](http://arxiv.org/abs/2612.29437)|null|
+|**2026-12-17**|**Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics**|Guglielmo Pellitteri et.al.|[2612.29436](http://arxiv.org/abs/2612.29436)|null|
 |**2026-12-17**|**Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes**|Zehao Chen et.al.|[2612.29435](http://arxiv.org/abs/2612.29435)|null|
 |**2026-12-17**|**Hybrid Analytic Differentiability for Physics Simulation**|Eliot Xing et.al.|[2612.29429](http://arxiv.org/abs/2612.29429)|null|
 |**2026-12-17**|**Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding**|Tommaso Galliena et.al.|[2612.29421](http://arxiv.org/abs/2612.29421)|null|
