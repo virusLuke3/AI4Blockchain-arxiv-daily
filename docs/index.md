@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -2035,6 +2035,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**The Welfare-Stability Equilibrium: Escaping the Prisoner's Dilemma via Individual Subsidies**|Huaiguang Cai et.al.|[2612.37030](http://arxiv.org/abs/2612.37030)|null|
+|**2026-12-22**|**Prelinearity and Russell's Paradox: The Inconsistency of Cantor--Łukasiewicz Set Theory**|Takahiro Sanada et.al.|[2612.36986](http://arxiv.org/abs/2612.36986)|null|
+|**2026-12-22**|**FuturePS: Source-Level Causal Patch Sampler for Efficient Active Video Perception**|Huixing Zhu et.al.|[2612.36953](http://arxiv.org/abs/2612.36953)|null|
+|**2026-12-22**|**Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates**|Hang Diao et.al.|[2612.36802](http://arxiv.org/abs/2612.36802)|null|
+|**2026-12-22**|**A Counterexample to a Fifty-Year-Old Conjecture on Polynomial Coherence**|Hwankoo Kim et.al.|[2612.36799](http://arxiv.org/abs/2612.36799)|null|
+|**2026-12-22**|**A disconnected flip graph for $31$ points in $\mathbb R^4$ via toric fivefolds**|Osamu Fujino et.al.|[2612.36749](http://arxiv.org/abs/2612.36749)|null|
+|**2026-12-22**|**A complete sevenfold without elementary contractions**|Osamu Fujino et.al.|[2612.36736](http://arxiv.org/abs/2612.36736)|null|
+|**2026-12-22**|**Dynamical transitions between scattering and bound states of magnons driven by complex interactions**|Kun-Liang Zhang et.al.|[2612.36717](http://arxiv.org/abs/2612.36717)|null|
+|**2026-12-22**|**Logarithmic Hausdorff measures for contracted rotations**|Svante Janson et.al.|[2612.36674](http://arxiv.org/abs/2612.36674)|null|
+|**2026-12-22**|**CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation**|Tianjiao Liang et.al.|[2612.36576](http://arxiv.org/abs/2612.36576)|null|
 |**2026-12-20**|**AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3**|Deepank Kumar Singh et.al.|[2612.33114](http://arxiv.org/abs/2612.33114)|null|
 |**2026-12-20**|**Measuring and Explaining the Detection Boundary of Static Security Analysis for Model Context Protocol Servers: A Mutation-Based Study**|Farid Feyzi et.al.|[2612.33110](http://arxiv.org/abs/2612.33110)|null|
 |**2026-12-20**|**Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis**|Nicolas Schuler et.al.|[2612.33108](http://arxiv.org/abs/2612.33108)|null|
@@ -5747,7 +5757,7 @@ layout: default
 |**2026-12-20**|**Periodic Photometric Variation of Gaia BH4: Ellipsoidal and Doppler Beaming Modulations**|Avraham Binnenfeld et.al.|[2612.33098](http://arxiv.org/abs/2612.33098)|null|
 |**2026-12-20**|**The Dividing-the-Pie Order**|Mark Whitmeyer et.al.|[2612.33092](http://arxiv.org/abs/2612.33092)|null|
 |**2026-12-17**|**Relating negative moment of inertia and phase structure of vortical gluon plasma**|V. V. Braguta et.al.|[2612.29608](http://arxiv.org/abs/2612.29608)|null|
-|**2026-12-17**|**Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity**|Yunchao Zhang et.al.|[2612.29534](http://arxiv.org/abs/2612.29534)|null|
+|**2026-12-21**|**Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity**|Yunchao Zhang et.al.|[2612.29534](http://arxiv.org/abs/2612.29534)|null|
 |**2026-12-17**|**On Post-Hoc Dimensionality Reduction of Text Embeddings**|Konstantinos Kalyfommatos et.al.|[2612.29450](http://arxiv.org/abs/2612.29450)|null|
 |**2026-12-17**|**What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models**|Ritesh Thawkar et.al.|[2612.29446](http://arxiv.org/abs/2612.29446)|null|
 |**2026-12-17**|**Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images**|Jameel Hassan et.al.|[2612.29443](http://arxiv.org/abs/2612.29443)|null|
@@ -7551,6 +7561,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**The section conjecture for projective Fermat curves over the rational numbers**|Zhong-Peng Zhou et.al.|[2612.37200](http://arxiv.org/abs/2612.37200)|null|
+|**2026-12-22**|**Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises**|AX Future Technology Institute et.al.|[2612.37199](http://arxiv.org/abs/2612.37199)|null|
+|**2026-12-22**|**Logarithmic Bias at Low First-Harmonic SNR in X-ray Grating Interferometry**|Longchao Men et.al.|[2612.37197](http://arxiv.org/abs/2612.37197)|null|
+|**2026-12-22**|**Spin-density functional for alternating Heisenberg spin-chains**|Felipe D. Picoli et.al.|[2612.37193](http://arxiv.org/abs/2612.37193)|null|
+|**2026-12-22**|**Boundary value problems for first-order differential operators on bundles of Hilbert C*-modules**|Thomas Tony et.al.|[2612.37188](http://arxiv.org/abs/2612.37188)|null|
+|**2026-12-22**|**Physical intelligence through interaction and unified belief-grounded reasoning**|Zhengrong Ling et.al.|[2612.37187](http://arxiv.org/abs/2612.37187)|null|
+|**2026-12-22**|**Fast Distributed $(Δ+1)$ -Coloring with Near-Linear Total Communication**|Magnús M. Halldórsson et.al.|[2612.37184](http://arxiv.org/abs/2612.37184)|null|
+|**2026-12-22**|**Controlled Mechanism Migration: Joint Intervention and Polyhedral Dynamic Control**|Yusen Wu et.al.|[2612.37179](http://arxiv.org/abs/2612.37179)|null|
+|**2026-12-22**|**Mode-Avoiding Unlearning via Negative-Order Rényi Divergence**|Efstratios Zaradoukas et.al.|[2612.37178](http://arxiv.org/abs/2612.37178)|null|
+|**2026-12-22**|**The number of antichains in $[t]^n$**|Rotem Ashkenazi et.al.|[2612.37176](http://arxiv.org/abs/2612.37176)|null|
 |**2026-12-20**|**Diophantus Strikes Back: Undecidability of Bag Containment**|George Konstantinidis et.al.|[2612.33121](http://arxiv.org/abs/2612.33121)|null|
 |**2026-12-20**|**New Ways to Construct Graph Neural Networks from Variational Models and Control Approaches**|Lingfeng Li et.al.|[2612.33119](http://arxiv.org/abs/2612.33119)|null|
 |**2026-12-20**|**Analytical multiparametric mapping with frequency-modulated balanced steady-state free precession**|Nils M. J. Plähn et.al.|[2612.33118](http://arxiv.org/abs/2612.33118)|null|
@@ -9406,6 +9426,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](http://arxiv.org/abs/2612.37198)|null|
+|**2026-12-22**|**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**|Yufei Chen et.al.|[2612.37194](http://arxiv.org/abs/2612.37194)|null|
+|**2026-12-22**|**Physical intelligence through interaction and unified belief-grounded reasoning**|Zhengrong Ling et.al.|[2612.37187](http://arxiv.org/abs/2612.37187)|null|
+|**2026-12-22**|**Fast Distributed $(Δ+1)$ -Coloring with Near-Linear Total Communication**|Magnús M. Halldórsson et.al.|[2612.37184](http://arxiv.org/abs/2612.37184)|null|
+|**2026-12-22**|**RGBMimic: Direct Humanoid Control from Monocular RGB Video**|Zejian Kang et.al.|[2612.37182](http://arxiv.org/abs/2612.37182)|null|
+|**2026-12-22**|**Mode-Avoiding Unlearning via Negative-Order Rényi Divergence**|Efstratios Zaradoukas et.al.|[2612.37178](http://arxiv.org/abs/2612.37178)|null|
+|**2026-12-22**|**KV Thickets: Task Experts from Random Prefix-Cache Perturbations**|Liyao Wu et.al.|[2612.37173](http://arxiv.org/abs/2612.37173)|null|
+|**2026-12-22**|**Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion**|Sergey Musienko et.al.|[2612.37154](http://arxiv.org/abs/2612.37154)|null|
+|**2026-12-22**|**FP32 In, 1e-10 Out: Conjugate Gradients on a Wafer**|Daniel Renschler et.al.|[2612.37149](http://arxiv.org/abs/2612.37149)|null|
+|**2026-12-22**|**Scalable Supervised Optimal Transport of Gaussian Mixture Models**|Damin Kühn et.al.|[2612.37146](http://arxiv.org/abs/2612.37146)|null|
 |**2026-12-20**|**New Ways to Construct Graph Neural Networks from Variational Models and Control Approaches**|Lingfeng Li et.al.|[2612.33119](http://arxiv.org/abs/2612.33119)|null|
 |**2026-12-20**|**AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3**|Deepank Kumar Singh et.al.|[2612.33114](http://arxiv.org/abs/2612.33114)|null|
 |**2026-12-20**|**Hardy Spaces on Product Spheres**|Jiecheng Chen et.al.|[2612.33111](http://arxiv.org/abs/2612.33111)|null|
