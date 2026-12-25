@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy**|Devaraja Mallesha Naik et.al.|[2612.40811](http://arxiv.org/abs/2612.40811)|null|
+|**2026-12-24**|**Nodeless spin-triplet pairing in K $_{2}$Cr$_{3}$As$_{3}$ evidenced by $μ$ SR**|Hao-Yuan Tang et.al.|[2612.40809](http://arxiv.org/abs/2612.40809)|null|
+|**2026-12-24**|**Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission**|Gianluca Balestra et.al.|[2612.40808](http://arxiv.org/abs/2612.40808)|null|
+|**2026-12-24**|**Fast Mixture Modelling Using Symmetric $α$ -Stable Distribution**|Mahdi Teimouri et.al.|[2612.40805](http://arxiv.org/abs/2612.40805)|null|
+|**2026-12-24**|**Quantum Geometric Bound in 3D Class-AII Topological Insulators**|Wenyun Wu et.al.|[2612.40804](http://arxiv.org/abs/2612.40804)|null|
+|**2026-12-24**|**Global existence for the multiplicative stochastic heat equation with superlinear drift**|Mathew Joseph et.al.|[2612.40803](http://arxiv.org/abs/2612.40803)|null|
+|**2026-12-24**|**Self-similar sets of positive measure and empty interior**|Kan Jiang et.al.|[2612.40802](http://arxiv.org/abs/2612.40802)|null|
+|**2026-12-24**|**On De Giorgi's Definition of Quasi-Riemannian Manifolds**|Hongyan Sun et.al.|[2612.40798](http://arxiv.org/abs/2612.40798)|null|
+|**2026-12-24**|**Orbifold degenerations of del Pezzo surfaces**|Joaquín Moraga et.al.|[2612.40795](http://arxiv.org/abs/2612.40795)|null|
+|**2026-12-24**|**Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP**|Julius Gassert et.al.|[2612.39814](http://arxiv.org/abs/2612.39814)|null|
 |**2026-12-23**|**Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns**|Huilin Li et.al.|[2612.38960](http://arxiv.org/abs/2612.38960)|null|
 |**2026-12-22**|**From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture**|Serhii Zabolotnii et.al.|[2612.37956](http://arxiv.org/abs/2612.37956)|null|
 |**2026-12-22**|**Quantum Bitcoin: Quantum Work with Classical Verification**|Mohammed Barhoush et.al.|[2612.36291](http://arxiv.org/abs/2612.36291)|null|
@@ -2045,6 +2055,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
+|**2026-12-24**|**Density Estimation through Power Tilting**|V. Roshan Joseph et.al.|[2612.40810](http://arxiv.org/abs/2612.40810)|null|
+|**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
+|**2026-12-24**|**Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier**|Krzysztof Kluza et.al.|[2612.40797](http://arxiv.org/abs/2612.40797)|null|
+|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796](http://arxiv.org/abs/2612.40796)|null|
+|**2026-12-24**|**Reference-guided Video Camouflaged Object Detection**|Xin Zhang et.al.|[2612.40792](http://arxiv.org/abs/2612.40792)|null|
+|**2026-12-24**|**A fully autonomous ellipsometry AI scientist capable of scientific decision-making**|Ren Iwayama et.al.|[2612.40791](http://arxiv.org/abs/2612.40791)|null|
+|**2026-12-24**|**When Object Replacement Fails: Imaging-Aware Reference Editing for X-ray Security Images**|Naixin Zhang et.al.|[2612.40782](http://arxiv.org/abs/2612.40782)|null|
+|**2026-12-24**|**X-rays from RR Lyrae stars. The weak energetic coupling between shock and magnetic activities in the atmosphere**|Junzhang Li et.al.|[2612.40780](http://arxiv.org/abs/2612.40780)|null|
+|**2026-12-24**|**Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP**|Julius Gassert et.al.|[2612.39814](http://arxiv.org/abs/2612.39814)|null|
 |**2026-12-23**|**On the third problem of Halmos: a counterexample with annular spectrum**|Catalin Badea et.al.|[2612.39388](http://arxiv.org/abs/2612.39388)|null|
 |**2026-12-23**|**Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning**|Yaoxin Wu et.al.|[2612.39379](http://arxiv.org/abs/2612.39379)|null|
 |**2026-12-23**|**What Attention Attends to in Hyperbolic PDE Operator Learning with PITT**|Shuyang Xiang et.al.|[2612.39322](http://arxiv.org/abs/2612.39322)|null|
@@ -3950,6 +3970,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
+|**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
+|**2026-12-24**|**Fast Mixture Modelling Using Symmetric $α$ -Stable Distribution**|Mahdi Teimouri et.al.|[2612.40805](http://arxiv.org/abs/2612.40805)|null|
+|**2026-12-24**|**Self-similar sets of positive measure and empty interior**|Kan Jiang et.al.|[2612.40802](http://arxiv.org/abs/2612.40802)|null|
+|**2026-12-24**|**Continuous twist engineering of moiré photonic bilayers**|Rafael Luque Merino et.al.|[2612.40801](http://arxiv.org/abs/2612.40801)|null|
+|**2026-12-24**|**The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws**|Ivano Colombaro et.al.|[2612.40800](http://arxiv.org/abs/2612.40800)|null|
+|**2026-12-24**|**Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier**|Krzysztof Kluza et.al.|[2612.40797](http://arxiv.org/abs/2612.40797)|null|
+|**2026-12-24**|**Orbifold degenerations of del Pezzo surfaces**|Joaquín Moraga et.al.|[2612.40795](http://arxiv.org/abs/2612.40795)|null|
+|**2026-12-24**|**PC-LeanQR: Partially Collapsed Lean Gibbs Sampling for High-Dimensional Quantile Regression**|Jiahao Wu et.al.|[2612.40790](http://arxiv.org/abs/2612.40790)|null|
+|**2026-12-24**|**Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP**|Julius Gassert et.al.|[2612.39814](http://arxiv.org/abs/2612.39814)|null|
 |**2026-12-20**|**Diophantus Strikes Back: Undecidability of Bag Containment**|George Konstantinidis et.al.|[2612.33121](http://arxiv.org/abs/2612.33121)|null|
 |**2026-12-20**|**New Ways to Construct Graph Neural Networks from Variational Models and Control Approaches**|Lingfeng Li et.al.|[2612.33119](http://arxiv.org/abs/2612.33119)|null|
 |**2026-12-20**|**Analytical multiparametric mapping with frequency-modulated balanced steady-state free precession**|Nils M. J. Plähn et.al.|[2612.33118](http://arxiv.org/abs/2612.33118)|null|
@@ -5766,6 +5796,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
+|**2026-12-24**|**FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments**|Yi Zhao et.al.|[2612.40807](http://arxiv.org/abs/2612.40807)|null|
+|**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
+|**2026-12-24**|**Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback**|Weiyao Zhang et.al.|[2612.40783](http://arxiv.org/abs/2612.40783)|null|
+|**2026-12-24**|**Distribution-Aware Feature Response Explanations**|Javier Paris-Uhryn et.al.|[2612.40779](http://arxiv.org/abs/2612.40779)|null|
+|**2026-12-24**|**Landweber Exactness of the Buchstaber-Krichever Formal Group Law**|Malkhaz Bakuradze et.al.|[2612.40775](http://arxiv.org/abs/2612.40775)|null|
+|**2026-12-24**|**All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation**|Yiwu Qiu et.al.|[2612.40769](http://arxiv.org/abs/2612.40769)|null|
+|**2026-12-24**|**Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents**|Chethana Prasad Kabgere et.al.|[2612.40764](http://arxiv.org/abs/2612.40764)|null|
+|**2026-12-24**|**Optimal noise and trace spaces for stochastic maximal regularity**|Xiuting Li et.al.|[2612.40762](http://arxiv.org/abs/2612.40762)|null|
+|**2026-12-24**|**Authorization-Preserving Context for AI Agents**|Genliang Zhu et.al.|[2612.40743](http://arxiv.org/abs/2612.40743)|null|
 |**2026-12-20**|**Diophantus Strikes Back: Undecidability of Bag Containment**|George Konstantinidis et.al.|[2612.33121](http://arxiv.org/abs/2612.33121)|null|
 |**2026-12-20**|**New Ways to Construct Graph Neural Networks from Variational Models and Control Approaches**|Lingfeng Li et.al.|[2612.33119](http://arxiv.org/abs/2612.33119)|null|
 |**2026-12-20**|**Existence and degenerate-perturbation bifurcation of viscous critical-layer eigenmodes in swirling vortices**|Sangjoon Lee et.al.|[2612.33115](http://arxiv.org/abs/2612.33115)|null|
@@ -7581,6 +7621,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
+|**2026-12-24**|**Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy**|Devaraja Mallesha Naik et.al.|[2612.40811](http://arxiv.org/abs/2612.40811)|null|
+|**2026-12-24**|**Density Estimation through Power Tilting**|V. Roshan Joseph et.al.|[2612.40810](http://arxiv.org/abs/2612.40810)|null|
+|**2026-12-24**|**Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission**|Gianluca Balestra et.al.|[2612.40808](http://arxiv.org/abs/2612.40808)|null|
+|**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
+|**2026-12-24**|**Fast Mixture Modelling Using Symmetric $α$ -Stable Distribution**|Mahdi Teimouri et.al.|[2612.40805](http://arxiv.org/abs/2612.40805)|null|
+|**2026-12-24**|**Global existence for the multiplicative stochastic heat equation with superlinear drift**|Mathew Joseph et.al.|[2612.40803](http://arxiv.org/abs/2612.40803)|null|
+|**2026-12-24**|**Self-similar sets of positive measure and empty interior**|Kan Jiang et.al.|[2612.40802](http://arxiv.org/abs/2612.40802)|null|
+|**2026-12-24**|**The confluent Kelvin atlas: embedding passive Bessel media into Tricomi memory laws**|Ivano Colombaro et.al.|[2612.40800](http://arxiv.org/abs/2612.40800)|null|
+|**2026-12-24**|**On De Giorgi's Definition of Quasi-Riemannian Manifolds**|Hongyan Sun et.al.|[2612.40798](http://arxiv.org/abs/2612.40798)|null|
 |**2026-12-23**|**FPDou: Mastering DouDizhu with Fictitious Play**|Hongming Zhang et.al.|[2612.39450](http://arxiv.org/abs/2612.39450)|null|
 |**2026-12-23**|**BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models**|Xiyao Wang et.al.|[2612.39449](http://arxiv.org/abs/2612.39449)|null|
 |**2026-12-23**|**Holographic c-theorem for the 3d vector-tensor Einstein-Gauss-Bonnet theory**|Hikmet Özşahin et.al.|[2612.39440](http://arxiv.org/abs/2612.39440)|null|
@@ -9456,6 +9506,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
+|**2026-12-24**|**Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy**|Devaraja Mallesha Naik et.al.|[2612.40811](http://arxiv.org/abs/2612.40811)|null|
+|**2026-12-24**|**Density Estimation through Power Tilting**|V. Roshan Joseph et.al.|[2612.40810](http://arxiv.org/abs/2612.40810)|null|
+|**2026-12-24**|**Nodeless spin-triplet pairing in K $_{2}$Cr$_{3}$As$_{3}$ evidenced by $μ$ SR**|Hao-Yuan Tang et.al.|[2612.40809](http://arxiv.org/abs/2612.40809)|null|
+|**2026-12-24**|**Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission**|Gianluca Balestra et.al.|[2612.40808](http://arxiv.org/abs/2612.40808)|null|
+|**2026-12-24**|**FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments**|Yi Zhao et.al.|[2612.40807](http://arxiv.org/abs/2612.40807)|null|
+|**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
+|**2026-12-24**|**Fast Mixture Modelling Using Symmetric $α$ -Stable Distribution**|Mahdi Teimouri et.al.|[2612.40805](http://arxiv.org/abs/2612.40805)|null|
+|**2026-12-24**|**Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier**|Krzysztof Kluza et.al.|[2612.40797](http://arxiv.org/abs/2612.40797)|null|
+|**2026-12-24**|**Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP**|Julius Gassert et.al.|[2612.39814](http://arxiv.org/abs/2612.39814)|null|
 |**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](http://arxiv.org/abs/2612.37198)|null|
 |**2026-12-22**|**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**|Yufei Chen et.al.|[2612.37194](http://arxiv.org/abs/2612.37194)|null|
 |**2026-12-22**|**Physical intelligence through interaction and unified belief-grounded reasoning**|Zhengrong Ling et.al.|[2612.37187](http://arxiv.org/abs/2612.37187)|null|
