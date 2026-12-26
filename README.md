@@ -1,4 +1,4 @@
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -61,7 +61,7 @@
 |**2025-04-22**|**Trustworthy Decentralized Autonomous Machines: A New Paradigm in Automation Economy**|Fernando Castillo et.al.|[2504.15676](http://arxiv.org/abs/2504.15676)|null|
 |**2025-03-20**|**Financial Twin Chain, a Platform to Support Financial Sustainability in Supply Chains**|Giuseppe Galante et.al.|[2503.15980](http://arxiv.org/abs/2503.15980)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Smart Contracts & AI
 
@@ -88,7 +88,7 @@
 |**2025-10-07**|**Smart Contract Adoption under Discrete Overdispersed Demand: A Negative Binomial Optimization Perspective**|Jinho Cha et.al.|[2510.05487](http://arxiv.org/abs/2510.05487)|null|
 |**2025-10-06**|**LMM-Incentive: Large Multimodal Model-based Incentive Design for User-Generated Content in Web 3.0**|Jinbo Wen et.al.|[2510.04765](http://arxiv.org/abs/2510.04765)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Blockchain Consensus & AI
 
@@ -124,7 +124,7 @@
 |**2022-09-30**|**Blockchain-based Monitoring for Poison Attack Detection in Decentralized Federated Learning**|Ranwa Al Mallah et.al.|[2210.02873](http://arxiv.org/abs/2210.02873)|null|
 |**2021-11-12**|**Device-Independent-Quantum-Randomness-Enhanced Zero-Knowledge Proof**|Cheng-Long Li et.al.|[2111.06717](http://arxiv.org/abs/2111.06717)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## DeFi & AI
 
@@ -143,12 +143,22 @@
 |**2025-10-24**|**Machine Learning Prediction of Magnetic Proximity Effect in van der Waals Heterostructures: From Atoms to Moiré**|Lukas Cvitkovich et.al.|[2508.12406](http://arxiv.org/abs/2508.12406)|null|
 |**2025-09-12**|**Web3 x AI Agents: Landscape, Integrations, and Foundational Challenges**|Yiming Shen et.al.|[2508.02773](http://arxiv.org/abs/2508.02773)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Blockchain
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction**|Zhi-Zhen Wang et.al.|[2612.41451](http://arxiv.org/abs/2612.41451)|null|
+|**2026-12-24**|**Calabi's Conjectures for Hypersurfaces**|Niels Martin Møller et.al.|[2612.41446](http://arxiv.org/abs/2612.41446)|null|
+|**2026-12-24**|**Nonlinearity-induced active cooling**|Ruicheng Bao et.al.|[2612.41444](http://arxiv.org/abs/2612.41444)|null|
+|**2026-12-24**|**Anti-symplectic involutions, traceless $SU(2)$ character varieties of punctured surfaces, and instanton homology of webs**|Mohamed Ghoneim et.al.|[2612.41442](http://arxiv.org/abs/2612.41442)|null|
+|**2026-12-24**|**Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms**|Mu-Xia Sun et.al.|[2612.41440](http://arxiv.org/abs/2612.41440)|null|
+|**2026-12-24**|**Quantum optics with native excitations of a quantum magnet**|Evgeny Pyshkin et.al.|[2612.41438](http://arxiv.org/abs/2612.41438)|null|
+|**2026-12-24**|**Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure**|Guanlin Mo et.al.|[2612.41435](http://arxiv.org/abs/2612.41435)|null|
+|**2026-12-24**|**Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence**|Şölen Balman et.al.|[2612.41431](http://arxiv.org/abs/2612.41431)|null|
+|**2026-12-24**|**Degree fluctuations in the dense regime of dynamic scale-free percolation**|Rajat Subhra Hazra et.al.|[2612.41422](http://arxiv.org/abs/2612.41422)|null|
+|**2026-12-24**|**Worldsheet constructions and multiplet splitting in MSW theory**|Zhi-Zhen Wang et.al.|[2612.41418](http://arxiv.org/abs/2612.41418)|null|
 |**2026-12-24**|**Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy**|Devaraja Mallesha Naik et.al.|[2612.40811](http://arxiv.org/abs/2612.40811)|null|
 |**2026-12-24**|**Nodeless spin-triplet pairing in K $_{2}$Cr$_{3}$As$_{3}$ evidenced by $μ$ SR**|Hao-Yuan Tang et.al.|[2612.40809](http://arxiv.org/abs/2612.40809)|null|
 |**2026-12-24**|**Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission**|Gianluca Balestra et.al.|[2612.40808](http://arxiv.org/abs/2612.40808)|null|
@@ -2071,12 +2081,22 @@
 |**2026-02-04**|**Capacity Bounds on Doppler OFDM Channels**|Pablo Orellana et.al.|[2602.04862](http://arxiv.org/abs/2602.04862)|null|
 |**2026-02-04**|**CoT is Not the Chain of Truth: An Empirical Internal Analysis of Reasoning LLMs for Fake News Generation**|Zhao Tong et.al.|[2602.04856](http://arxiv.org/abs/2602.04856)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Smart Contract
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
+|**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](http://arxiv.org/abs/2612.41456)|null|
+|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|null|
+|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](http://arxiv.org/abs/2612.41454)|null|
+|**2026-12-24**|**StreamFork: Ultra-Fast Parallel Streaming Video Reasoning**|You Qin et.al.|[2612.41453](http://arxiv.org/abs/2612.41453)|null|
+|**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
+|**2026-12-24**|**PixRenderer: VAE-Free Streaming Generative Reference Rendering**|Guian Fang et.al.|[2612.41443](http://arxiv.org/abs/2612.41443)|null|
+|**2026-12-24**|**Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?**|Wei Cao et.al.|[2612.41441](http://arxiv.org/abs/2612.41441)|null|
+|**2026-12-24**|**Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms**|Mu-Xia Sun et.al.|[2612.41440](http://arxiv.org/abs/2612.41440)|null|
 |**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
 |**2026-12-24**|**Density Estimation through Power Tilting**|V. Roshan Joseph et.al.|[2612.40810](http://arxiv.org/abs/2612.40810)|null|
 |**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
@@ -3988,12 +4008,22 @@
 |**2026-02-04**|**Homological Mirror Symmetry for orbifold log Calabi-Yau surfaces**|Bogdan Simeonov et.al.|[2602.04866](http://arxiv.org/abs/2602.04866)|null|
 |**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Soumya Jahagirdar et.al.|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Consensus
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|null|
+|**2026-12-24**|**StreamFork: Ultra-Fast Parallel Streaming Video Reasoning**|You Qin et.al.|[2612.41453](http://arxiv.org/abs/2612.41453)|null|
+|**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
+|**2026-12-24**|**Nonlinearity-induced active cooling**|Ruicheng Bao et.al.|[2612.41444](http://arxiv.org/abs/2612.41444)|null|
+|**2026-12-24**|**PixRenderer: VAE-Free Streaming Generative Reference Rendering**|Guian Fang et.al.|[2612.41443](http://arxiv.org/abs/2612.41443)|null|
+|**2026-12-24**|**Anti-symplectic involutions, traceless $SU(2)$ character varieties of punctured surfaces, and instanton homology of webs**|Mohamed Ghoneim et.al.|[2612.41442](http://arxiv.org/abs/2612.41442)|null|
+|**2026-12-24**|**Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms**|Mu-Xia Sun et.al.|[2612.41440](http://arxiv.org/abs/2612.41440)|null|
+|**2026-12-24**|**Sharp nodal length for bounded real potentials on surfaces**|Igor Kukavica et.al.|[2612.41436](http://arxiv.org/abs/2612.41436)|null|
+|**2026-12-24**|**Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure**|Guanlin Mo et.al.|[2612.41435](http://arxiv.org/abs/2612.41435)|null|
 |**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
 |**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
 |**2026-12-24**|**Fast Mixture Modelling Using Symmetric $α$ -Stable Distribution**|Mahdi Teimouri et.al.|[2612.40805](http://arxiv.org/abs/2612.40805)|null|
@@ -5816,12 +5846,22 @@
 |**2026-02-04**|**Requirements for Teleportation in an Intercity Quantum Network**|Soubhadra Maiti et.al.|[2602.04869](http://arxiv.org/abs/2602.04869)|null|
 |**2026-02-04**|**CRoSS: A Continual Robotic Simulation Suite for Scalable Reinforcement Learning with High Task Diversity and Realistic Physics Simulation**|Yannick Denker et.al.|[2602.04868](http://arxiv.org/abs/2602.04868)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## DeFi
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
+|**2026-12-24**|**Calabi's Conjectures for Hypersurfaces**|Niels Martin Møller et.al.|[2612.41446](http://arxiv.org/abs/2612.41446)|null|
+|**2026-12-24**|**Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms**|Mu-Xia Sun et.al.|[2612.41440](http://arxiv.org/abs/2612.41440)|null|
+|**2026-12-24**|**Quantum optics with native excitations of a quantum magnet**|Evgeny Pyshkin et.al.|[2612.41438](http://arxiv.org/abs/2612.41438)|null|
+|**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Sooyoung Kim et.al.|[2612.41434](http://arxiv.org/abs/2612.41434)|null|
+|**2026-12-24**|**MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution**|Shabnam Hassani et.al.|[2612.41428](http://arxiv.org/abs/2612.41428)|null|
+|**2026-12-24**|**Eikonals, Saddles and Observables**|Yuchen Du et.al.|[2612.41427](http://arxiv.org/abs/2612.41427)|null|
+|**2026-12-24**|**Resolving Higgs-Goldstone coupling with two-dimensional spectroscopy**|Ekaterina Vlasiuk et.al.|[2612.41426](http://arxiv.org/abs/2612.41426)|null|
+|**2026-12-24**|**Automating Coherent-Error Compensation with a Learned Quantum Compiler**|Zian Wang et.al.|[2612.41425](http://arxiv.org/abs/2612.41425)|null|
+|**2026-12-24**|**Learning to Trade Efficiently with Financial World Models**|Humzah Merchant et.al.|[2612.41421](http://arxiv.org/abs/2612.41421)|null|
 |**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
 |**2026-12-24**|**FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments**|Yi Zhao et.al.|[2612.40807](http://arxiv.org/abs/2612.40807)|null|
 |**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
@@ -7643,12 +7683,22 @@
 |**2026-02-05**|**TxRay: Agentic Postmortem of Live Blockchain Attacks**|Ziyue Wang et.al.|[2602.01317](http://arxiv.org/abs/2602.01317)|null|
 |**2026-01-30**|**Quasiperiodic Skin Criticality in an Exactly Solvable Non-Hermitian Quasicrystal**|Zhangyuan Chen et.al.|[2601.23015](http://arxiv.org/abs/2601.23015)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Cryptography
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
+|**2026-12-24**|**Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction**|Zhi-Zhen Wang et.al.|[2612.41451](http://arxiv.org/abs/2612.41451)|null|
+|**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|
+|**2026-12-24**|**Calabi's Conjectures for Hypersurfaces**|Niels Martin Møller et.al.|[2612.41446](http://arxiv.org/abs/2612.41446)|null|
+|**2026-12-24**|**Theory and applications of Hardy-space resultants**|Henning Wunderlich et.al.|[2612.41445](http://arxiv.org/abs/2612.41445)|null|
+|**2026-12-24**|**Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms**|Mu-Xia Sun et.al.|[2612.41440](http://arxiv.org/abs/2612.41440)|null|
+|**2026-12-24**|**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**|Zhexuan Xu et.al.|[2612.41437](http://arxiv.org/abs/2612.41437)|null|
+|**2026-12-24**|**Sharp nodal length for bounded real potentials on surfaces**|Igor Kukavica et.al.|[2612.41436](http://arxiv.org/abs/2612.41436)|null|
+|**2026-12-24**|**Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure**|Guanlin Mo et.al.|[2612.41435](http://arxiv.org/abs/2612.41435)|null|
+|**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Sooyoung Kim et.al.|[2612.41434](http://arxiv.org/abs/2612.41434)|null|
 |**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
 |**2026-12-24**|**Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy**|Devaraja Mallesha Naik et.al.|[2612.40811](http://arxiv.org/abs/2612.40811)|null|
 |**2026-12-24**|**Density Estimation through Power Tilting**|V. Roshan Joseph et.al.|[2612.40810](http://arxiv.org/abs/2612.40810)|null|
@@ -9530,12 +9580,22 @@
 |**2026-02-04**|**Characterizing $(d,h)$ -elliptic stable irreducible curves**|Juliana Coelho et.al.|[2602.04865](http://arxiv.org/abs/2602.04865)|null|
 |**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Soumya Jahagirdar et.al.|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## AI in Finance
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
+|**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](http://arxiv.org/abs/2612.41456)|null|
+|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](http://arxiv.org/abs/2612.41454)|null|
+|**2026-12-24**|**Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction**|Zhi-Zhen Wang et.al.|[2612.41451](http://arxiv.org/abs/2612.41451)|null|
+|**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|
+|**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|George Z. Wei et.al.|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
+|**2026-12-24**|**Motion World Models for Robot Control**|Xiang Li et.al.|[2612.41448](http://arxiv.org/abs/2612.41448)|null|
+|**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
+|**2026-12-24**|**Calabi's Conjectures for Hypersurfaces**|Niels Martin Møller et.al.|[2612.41446](http://arxiv.org/abs/2612.41446)|null|
+|**2026-12-24**|**Theory and applications of Hardy-space resultants**|Henning Wunderlich et.al.|[2612.41445](http://arxiv.org/abs/2612.41445)|null|
 |**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
 |**2026-12-24**|**Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy**|Devaraja Mallesha Naik et.al.|[2612.40811](http://arxiv.org/abs/2612.40811)|null|
 |**2026-12-24**|**Density Estimation through Power Tilting**|V. Roshan Joseph et.al.|[2612.40810](http://arxiv.org/abs/2612.40810)|null|
@@ -11372,7 +11432,7 @@
 |**2026-02-04**|**Multi-layer Cross-Attention is Provably Optimal for Multi-modal In-context Learning**|Nicholas Barnfield et.al.|[2602.04872](http://arxiv.org/abs/2602.04872)|null|
 |**2026-02-04**|**Multi-Head LatentMoE and Head Parallel: Communication-Efficient and Deterministic MoE Parallelism**|Chenwei Cui et.al.|[2602.04870](http://arxiv.org/abs/2602.04870)|null|
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/jhy-3/AI4Blockchain-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/jhy-3/AI4Blockchain-arxiv-daily/graphs/contributors
