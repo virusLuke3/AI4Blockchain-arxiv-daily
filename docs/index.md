@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models**|Hongyi Wu et.al.|[2612.43553](http://arxiv.org/abs/2612.43553)|null|
+|**2026-12-27**|**Critical Points and Higher-Order Zeros of Eigenfunctions on Closed Surfaces**|Guiyu Xie et.al.|[2612.43548](http://arxiv.org/abs/2612.43548)|null|
+|**2026-12-27**|**The maximum number of perfect matchings of 3-connected cubic graphs**|Wei Li et.al.|[2612.43547](http://arxiv.org/abs/2612.43547)|null|
+|**2026-12-27**|**Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds**|Yulian Wu et.al.|[2612.43546](http://arxiv.org/abs/2612.43546)|null|
+|**2026-12-27**|**Public vs Private Communication in Bayesian Games**|Keita Kuwahara et.al.|[2612.43542](http://arxiv.org/abs/2612.43542)|null|
+|**2026-12-27**|**$D$ -meson decay into pions and invisible particles: prospects for Belle II**|N. Akopov et.al.|[2612.43541](http://arxiv.org/abs/2612.43541)|null|
+|**2026-12-27**|**A finite Penrose-Ward transform for the Kapustin-Witten equations and boundary data at Nahm poles**|Guangzhen Ren et.al.|[2612.43539](http://arxiv.org/abs/2612.43539)|null|
+|**2026-12-27**|**Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?**|Xiangjie Sui et.al.|[2612.43536](http://arxiv.org/abs/2612.43536)|null|
+|**2026-12-27**|**Discounted domination and the limit points of its thresholds**|Julian Allagan et.al.|[2612.43533](http://arxiv.org/abs/2612.43533)|null|
+|**2026-12-27**|**The Exact Alphabet Threshold for Positive-Rate Traceability Codes**|Hong-Bin Chen et.al.|[2612.43527](http://arxiv.org/abs/2612.43527)|null|
 |**2026-12-24**|**Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction**|Zhi-Zhen Wang et.al.|[2612.41451](http://arxiv.org/abs/2612.41451)|null|
 |**2026-12-24**|**Calabi's Conjectures for Hypersurfaces**|Niels Martin Møller et.al.|[2612.41446](http://arxiv.org/abs/2612.41446)|null|
 |**2026-12-24**|**Nonlinearity-induced active cooling**|Ruicheng Bao et.al.|[2612.41444](http://arxiv.org/abs/2612.41444)|null|
@@ -2065,6 +2075,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers**|Zikang Yu et.al.|[2612.43551](http://arxiv.org/abs/2612.43551)|null|
+|**2026-12-27**|**Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds**|Yulian Wu et.al.|[2612.43546](http://arxiv.org/abs/2612.43546)|null|
+|**2026-12-27**|**Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization**|Zikang Yu et.al.|[2612.43545](http://arxiv.org/abs/2612.43545)|null|
+|**2026-12-27**|**Landing on the edge: minimal seeds and their sensitivity to parameters**|Colin Leclercq et.al.|[2612.43544](http://arxiv.org/abs/2612.43544)|null|
+|**2026-12-27**|**Public vs Private Communication in Bayesian Games**|Keita Kuwahara et.al.|[2612.43542](http://arxiv.org/abs/2612.43542)|null|
+|**2026-12-27**|**What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States**|Junhao Zhang et.al.|[2612.43540](http://arxiv.org/abs/2612.43540)|null|
+|**2026-12-27**|**Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?**|Xiangjie Sui et.al.|[2612.43536](http://arxiv.org/abs/2612.43536)|null|
+|**2026-12-27**|**Vanishing discount and viscosity of Hamilton-Jacobi equations**|Renato Iturriaga et.al.|[2612.43529](http://arxiv.org/abs/2612.43529)|null|
+|**2026-12-27**|**The sharp quantitative Petty projection inequality**|Youjiang Lin et.al.|[2612.43526](http://arxiv.org/abs/2612.43526)|null|
+|**2026-12-27**|**Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?**|Dongsik Yoon et.al.|[2612.43522](http://arxiv.org/abs/2612.43522)|null|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
 |**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](http://arxiv.org/abs/2612.41456)|null|
 |**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|null|
@@ -3990,6 +4010,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models**|Hongyi Wu et.al.|[2612.43553](http://arxiv.org/abs/2612.43553)|null|
+|**2026-12-27**|**Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers**|Zikang Yu et.al.|[2612.43551](http://arxiv.org/abs/2612.43551)|null|
+|**2026-12-27**|**The maximum number of perfect matchings of 3-connected cubic graphs**|Wei Li et.al.|[2612.43547](http://arxiv.org/abs/2612.43547)|null|
+|**2026-12-27**|**Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization**|Zikang Yu et.al.|[2612.43545](http://arxiv.org/abs/2612.43545)|null|
+|**2026-12-27**|**Four questions for a frontier de Sitter vacuum**|Omer Guleryuz et.al.|[2612.43543](http://arxiv.org/abs/2612.43543)|null|
+|**2026-12-27**|**Public vs Private Communication in Bayesian Games**|Keita Kuwahara et.al.|[2612.43542](http://arxiv.org/abs/2612.43542)|null|
+|**2026-12-27**|**What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States**|Junhao Zhang et.al.|[2612.43540](http://arxiv.org/abs/2612.43540)|null|
+|**2026-12-27**|**A finite Penrose-Ward transform for the Kapustin-Witten equations and boundary data at Nahm poles**|Guangzhen Ren et.al.|[2612.43539](http://arxiv.org/abs/2612.43539)|null|
+|**2026-12-27**|**Symmetry of nonnegative weak solutions to a class of quasilinear elliptic equations**|Weicheng Zhan et.al.|[2612.43537](http://arxiv.org/abs/2612.43537)|null|
+|**2026-12-27**|**Learning Temporal and Topological Representations for Nonlinear Time Series Classification Using a Hybrid CNN TDA Fusion Framework**|Niket Girdhar et.al.|[2612.43534](http://arxiv.org/abs/2612.43534)|null|
 |**2026-12-24**|**WorldShop: Training-Free Scene Editing for Interactive World Models**|Kiymet Akdemir et.al.|[2612.41455](http://arxiv.org/abs/2612.41455)|null|
 |**2026-12-24**|**StreamFork: Ultra-Fast Parallel Streaming Video Reasoning**|You Qin et.al.|[2612.41453](http://arxiv.org/abs/2612.41453)|null|
 |**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|
@@ -5826,6 +5856,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**From the symmetry to the dynamical algebra of the generic superintegrable model on the two-sphere**|Nicolas Crampé et.al.|[2612.43549](http://arxiv.org/abs/2612.43549)|null|
+|**2026-12-27**|**What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States**|Junhao Zhang et.al.|[2612.43540](http://arxiv.org/abs/2612.43540)|null|
+|**2026-12-27**|**A finite Penrose-Ward transform for the Kapustin-Witten equations and boundary data at Nahm poles**|Guangzhen Ren et.al.|[2612.43539](http://arxiv.org/abs/2612.43539)|null|
+|**2026-12-27**|**Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies**|Filippo Luca Ferretti et.al.|[2612.43538](http://arxiv.org/abs/2612.43538)|null|
+|**2026-12-27**|**Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?**|Xiangjie Sui et.al.|[2612.43536](http://arxiv.org/abs/2612.43536)|null|
+|**2026-12-27**|**What Backtests Cannot See**|Marcell Molnár et.al.|[2612.43535](http://arxiv.org/abs/2612.43535)|null|
+|**2026-12-27**|**The Exact Alphabet Threshold for Positive-Rate Traceability Codes**|Hong-Bin Chen et.al.|[2612.43527](http://arxiv.org/abs/2612.43527)|null|
+|**2026-12-27**|**Decoding image categories with low-density EEG and fNIRS**|Gao Wang et.al.|[2612.43525](http://arxiv.org/abs/2612.43525)|null|
+|**2026-12-27**|**Unitary Similarity and Reduction to Complex Form for Commutative Quaternion Matrices**|Cailing Yao et.al.|[2612.43523](http://arxiv.org/abs/2612.43523)|null|
+|**2026-12-27**|**Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?**|Dongsik Yoon et.al.|[2612.43522](http://arxiv.org/abs/2612.43522)|null|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
 |**2026-12-24**|**Calabi's Conjectures for Hypersurfaces**|Niels Martin Møller et.al.|[2612.41446](http://arxiv.org/abs/2612.41446)|null|
 |**2026-12-24**|**Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms**|Mu-Xia Sun et.al.|[2612.41440](http://arxiv.org/abs/2612.41440)|null|
@@ -7661,6 +7701,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning**|Shenghao Ye et.al.|[2612.43552](http://arxiv.org/abs/2612.43552)|null|
+|**2026-12-27**|**Critical Points and Higher-Order Zeros of Eigenfunctions on Closed Surfaces**|Guiyu Xie et.al.|[2612.43548](http://arxiv.org/abs/2612.43548)|null|
+|**2026-12-27**|**The maximum number of perfect matchings of 3-connected cubic graphs**|Wei Li et.al.|[2612.43547](http://arxiv.org/abs/2612.43547)|null|
+|**2026-12-27**|**Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization**|Zikang Yu et.al.|[2612.43545](http://arxiv.org/abs/2612.43545)|null|
+|**2026-12-27**|**Landing on the edge: minimal seeds and their sensitivity to parameters**|Colin Leclercq et.al.|[2612.43544](http://arxiv.org/abs/2612.43544)|null|
+|**2026-12-27**|**Four questions for a frontier de Sitter vacuum**|Omer Guleryuz et.al.|[2612.43543](http://arxiv.org/abs/2612.43543)|null|
+|**2026-12-27**|**What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States**|Junhao Zhang et.al.|[2612.43540](http://arxiv.org/abs/2612.43540)|null|
+|**2026-12-27**|**A finite Penrose-Ward transform for the Kapustin-Witten equations and boundary data at Nahm poles**|Guangzhen Ren et.al.|[2612.43539](http://arxiv.org/abs/2612.43539)|null|
+|**2026-12-27**|**Symmetry of nonnegative weak solutions to a class of quasilinear elliptic equations**|Weicheng Zhan et.al.|[2612.43537](http://arxiv.org/abs/2612.43537)|null|
+|**2026-12-27**|**Discounted domination and the limit points of its thresholds**|Julian Allagan et.al.|[2612.43533](http://arxiv.org/abs/2612.43533)|null|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
 |**2026-12-24**|**Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction**|Zhi-Zhen Wang et.al.|[2612.41451](http://arxiv.org/abs/2612.41451)|null|
 |**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|
@@ -9556,6 +9606,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models**|Hongyi Wu et.al.|[2612.43553](http://arxiv.org/abs/2612.43553)|null|
+|**2026-12-27**|**CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning**|Shenghao Ye et.al.|[2612.43552](http://arxiv.org/abs/2612.43552)|null|
+|**2026-12-27**|**Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers**|Zikang Yu et.al.|[2612.43551](http://arxiv.org/abs/2612.43551)|null|
+|**2026-12-27**|**Critical Points and Higher-Order Zeros of Eigenfunctions on Closed Surfaces**|Guiyu Xie et.al.|[2612.43548](http://arxiv.org/abs/2612.43548)|null|
+|**2026-12-27**|**Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds**|Yulian Wu et.al.|[2612.43546](http://arxiv.org/abs/2612.43546)|null|
+|**2026-12-27**|**Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization**|Zikang Yu et.al.|[2612.43545](http://arxiv.org/abs/2612.43545)|null|
+|**2026-12-27**|**Landing on the edge: minimal seeds and their sensitivity to parameters**|Colin Leclercq et.al.|[2612.43544](http://arxiv.org/abs/2612.43544)|null|
+|**2026-12-27**|**Public vs Private Communication in Bayesian Games**|Keita Kuwahara et.al.|[2612.43542](http://arxiv.org/abs/2612.43542)|null|
+|**2026-12-27**|**$D$ -meson decay into pions and invisible particles: prospects for Belle II**|N. Akopov et.al.|[2612.43541](http://arxiv.org/abs/2612.43541)|null|
+|**2026-12-27**|**A finite Penrose-Ward transform for the Kapustin-Witten equations and boundary data at Nahm poles**|Guangzhen Ren et.al.|[2612.43539](http://arxiv.org/abs/2612.43539)|null|
 |**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Shengqiong Wu et.al.|[2612.41457](http://arxiv.org/abs/2612.41457)|null|
 |**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](http://arxiv.org/abs/2612.41456)|null|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454](http://arxiv.org/abs/2612.41454)|null|
