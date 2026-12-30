@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution**|Debarghya Nandi et.al.|[2612.47095](http://arxiv.org/abs/2612.47095)|null|
+|**2026-12-29**|**Global Solutions of the Multidimensional Kuramoto-Sivashinsky-Burgers Equation Beyond the Energy-Critical Dimension: The Brownian-Time Approach in Dimensions One through Fifteen**|Hassan Allouba et.al.|[2612.47092](http://arxiv.org/abs/2612.47092)|null|
+|**2026-12-29**|**Approximation and power gains on weighted projective lines**|SSajad Salami et.al.|[2612.47089](http://arxiv.org/abs/2612.47089)|null|
+|**2026-12-29**|**Benchmark calculations for the ground state of the boron anion**|Krzysztof Strasburger et.al.|[2612.47087](http://arxiv.org/abs/2612.47087)|null|
+|**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086](http://arxiv.org/abs/2612.47086)|null|
+|**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[2612.47085](http://arxiv.org/abs/2612.47085)|null|
+|**2026-12-29**|**Fibers, monodromy and lifts of plane Jacobian counterexamples over finite fields**|Shuhong Gao et.al.|[2612.47084](http://arxiv.org/abs/2612.47084)|null|
+|**2026-12-29**|**Replica symmetry breaking in long-range spin glasses: the Dyson hierarchical model and the one-dimensional ring, with and without a random field**|Silvio Franz et.al.|[2612.47081](http://arxiv.org/abs/2612.47081)|null|
+|**2026-12-29**|**Convex integration solutions to the $p$ -system with one entropy**|Andrew Lorent et.al.|[2612.47080](http://arxiv.org/abs/2612.47080)|null|
+|**2026-12-29**|**Derivation of the Painlevé VI Equation and the Garnier System via Kodaira--Spencer Theory**|Arata Komyo et.al.|[2612.47079](http://arxiv.org/abs/2612.47079)|null|
 |**2026-12-27**|**Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models**|Hongyi Wu et.al.|[2612.43553](http://arxiv.org/abs/2612.43553)|null|
 |**2026-12-27**|**Critical Points and Higher-Order Zeros of Eigenfunctions on Closed Surfaces**|Guiyu Xie et.al.|[2612.43548](http://arxiv.org/abs/2612.43548)|null|
 |**2026-12-27**|**The maximum number of perfect matchings of 3-connected cubic graphs**|Wei Li et.al.|[2612.43547](http://arxiv.org/abs/2612.43547)|null|
@@ -2075,6 +2085,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Rounding the Bidirected Cut Relaxation for Steiner Forest Below Two**|Morteza Alimi et.al.|[2612.47077](http://arxiv.org/abs/2612.47077)|null|
+|**2026-12-29**|**Convergence of Multigrid Methods in $L^p$- and $W^{1,p}$ -norms**|Zhenglei Li et.al.|[2612.47065](http://arxiv.org/abs/2612.47065)|null|
+|**2026-12-29**|**Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution**|Haomin Luo et.al.|[2612.47016](http://arxiv.org/abs/2612.47016)|null|
+|**2026-12-29**|**Holograms of matrix configurations**|Michal Fabinger et.al.|[2612.47010](http://arxiv.org/abs/2612.47010)|null|
+|**2026-12-29**|**Rotational invariance in lattice Boltzmann models: From kinetic symmetry to directional errors**|Xuhui Li et.al.|[2612.46994](http://arxiv.org/abs/2612.46994)|null|
+|**2026-12-29**|**Safe Policy Improvement Across Projection-Induced Switches**|Roya Khalili-Amirabadi et.al.|[2612.46989](http://arxiv.org/abs/2612.46989)|null|
+|**2026-12-29**|**Apparent predictability and hidden dynamics of imperfectly observed valuation gaps**|Alejandro Rodriguez Dominguez et.al.|[2612.46849](http://arxiv.org/abs/2612.46849)|null|
+|**2026-12-29**|**Minimax-Optimal Average-Reward RL via $λ$ -Targeted Q-Learning**|Zijun Chen et.al.|[2612.46828](http://arxiv.org/abs/2612.46828)|null|
+|**2026-12-29**|**Neutron optical potentials from experimental scattering observables using radial basis function neural networks**|Lucas A. Souza et.al.|[2612.46782](http://arxiv.org/abs/2612.46782)|null|
+|**2026-12-29**|**Repeated Linear Contract under Joint Learning**|Hari Prapan et.al.|[2612.46752](http://arxiv.org/abs/2612.46752)|null|
 |**2026-12-27**|**Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers**|Zikang Yu et.al.|[2612.43551](http://arxiv.org/abs/2612.43551)|null|
 |**2026-12-27**|**Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds**|Yulian Wu et.al.|[2612.43546](http://arxiv.org/abs/2612.43546)|null|
 |**2026-12-27**|**Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization**|Zikang Yu et.al.|[2612.43545](http://arxiv.org/abs/2612.43545)|null|
@@ -4010,6 +4030,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**A roadmap for laser-plasma acceleration of spin-polarized protons and electrons**|Lars Reichwein et.al.|[2612.47096](http://arxiv.org/abs/2612.47096)|null|
+|**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[2612.47085](http://arxiv.org/abs/2612.47085)|null|
+|**2026-12-29**|**Information Freshness with Multi-Channel Rateless Codes**|Subhankar Banerjee et.al.|[2612.47076](http://arxiv.org/abs/2612.47076)|null|
+|**2026-12-29**|**From broken to exact symmetry: Path-dependent multiplet assignments of hadron resonances**|Teng Ji et.al.|[2612.47073](http://arxiv.org/abs/2612.47073)|null|
+|**2026-12-29**|**An $n^{O(\log\log n)}$ -Time Algorithm for Strongly Regular Graph Isomorphism**|Rana Dbouk et.al.|[2612.47054](http://arxiv.org/abs/2612.47054)|null|
+|**2026-12-29**|**Unlocking reliable dexterous manipulation from real-world online learning through a soft hand**|Longyan Wu et.al.|[2612.47051](http://arxiv.org/abs/2612.47051)|null|
+|**2026-12-29**|**Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity**|Ankita Agarwal et.al.|[2612.47026](http://arxiv.org/abs/2612.47026)|null|
+|**2026-12-29**|**What single-cell mechanics can constriction rheometry read? Identifiability theory and pore-geometry design**|Mengren Wu et.al.|[2612.47011](http://arxiv.org/abs/2612.47011)|null|
+|**2026-12-29**|**MemResidue: Measuring Risk Propagation in Evolving Agent Memory**|Jingxian Shuai et.al.|[2612.47006](http://arxiv.org/abs/2612.47006)|null|
+|**2026-12-29**|**Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment**|Parwat Singh Anjana et.al.|[2612.47003](http://arxiv.org/abs/2612.47003)|null|
 |**2026-12-27**|**Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models**|Hongyi Wu et.al.|[2612.43553](http://arxiv.org/abs/2612.43553)|null|
 |**2026-12-27**|**Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers**|Zikang Yu et.al.|[2612.43551](http://arxiv.org/abs/2612.43551)|null|
 |**2026-12-27**|**The maximum number of perfect matchings of 3-connected cubic graphs**|Wei Li et.al.|[2612.43547](http://arxiv.org/abs/2612.43547)|null|
@@ -5856,6 +5886,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States**|Hayatullah Hassanpour et.al.|[2612.44320](http://arxiv.org/abs/2612.44320)|null|
 |**2026-12-27**|**From the symmetry to the dynamical algebra of the generic superintegrable model on the two-sphere**|Nicolas Crampé et.al.|[2612.43549](http://arxiv.org/abs/2612.43549)|null|
 |**2026-12-27**|**What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States**|Junhao Zhang et.al.|[2612.43540](http://arxiv.org/abs/2612.43540)|null|
 |**2026-12-27**|**A finite Penrose-Ward transform for the Kapustin-Witten equations and boundary data at Nahm poles**|Guangzhen Ren et.al.|[2612.43539](http://arxiv.org/abs/2612.43539)|null|
@@ -5876,6 +5907,7 @@ layout: default
 |**2026-12-24**|**Resolving Higgs-Goldstone coupling with two-dimensional spectroscopy**|Ekaterina Vlasiuk et.al.|[2612.41426](http://arxiv.org/abs/2612.41426)|null|
 |**2026-12-24**|**Automating Coherent-Error Compensation with a Learned Quantum Compiler**|Zian Wang et.al.|[2612.41425](http://arxiv.org/abs/2612.41425)|null|
 |**2026-12-24**|**Learning to Trade Efficiently with Financial World Models**|Humzah Merchant et.al.|[2612.41421](http://arxiv.org/abs/2612.41421)|null|
+|**2026-12-24**|**Defying the curse of dimensionality with multivariate higher-order kernel smoothers**|José E. Chacón et.al.|[2612.40878](http://arxiv.org/abs/2612.40878)|null|
 |**2026-12-24**|**Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation**|Xizhe Zhang et.al.|[2612.40812](http://arxiv.org/abs/2612.40812)|null|
 |**2026-12-24**|**FlexVLMs: Vision-Grounded Flexible Generation of VLMs in Dynamic Environments**|Yi Zhao et.al.|[2612.40807](http://arxiv.org/abs/2612.40807)|null|
 |**2026-12-24**|**Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs**|Guilong Li et.al.|[2612.40806](http://arxiv.org/abs/2612.40806)|null|
@@ -7701,6 +7733,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**A roadmap for laser-plasma acceleration of spin-polarized protons and electrons**|Lars Reichwein et.al.|[2612.47096](http://arxiv.org/abs/2612.47096)|null|
+|**2026-12-29**|**Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution**|Debarghya Nandi et.al.|[2612.47095](http://arxiv.org/abs/2612.47095)|null|
+|**2026-12-29**|**Global Solutions of the Multidimensional Kuramoto-Sivashinsky-Burgers Equation Beyond the Energy-Critical Dimension: The Brownian-Time Approach in Dimensions One through Fifteen**|Hassan Allouba et.al.|[2612.47092](http://arxiv.org/abs/2612.47092)|null|
+|**2026-12-29**|**Sublinear Worst-Case Time and Subquadratic Space for Fully-Dynamic Steiner Tree on Graphs with Constant Recourse**|Bibek Maharjan et.al.|[2612.47091](http://arxiv.org/abs/2612.47091)|null|
+|**2026-12-29**|**Approximation and power gains on weighted projective lines**|SSajad Salami et.al.|[2612.47089](http://arxiv.org/abs/2612.47089)|null|
+|**2026-12-29**|**Benchmark calculations for the ground state of the boron anion**|Krzysztof Strasburger et.al.|[2612.47087](http://arxiv.org/abs/2612.47087)|null|
+|**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086](http://arxiv.org/abs/2612.47086)|null|
+|**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[2612.47085](http://arxiv.org/abs/2612.47085)|null|
+|**2026-12-29**|**Fibers, monodromy and lifts of plane Jacobian counterexamples over finite fields**|Shuhong Gao et.al.|[2612.47084](http://arxiv.org/abs/2612.47084)|null|
+|**2026-12-29**|**Rethinking Evaluation Awareness in LLMs: What are we Measuring?**|Darpan Aswal et.al.|[2612.47083](http://arxiv.org/abs/2612.47083)|null|
 |**2026-12-27**|**CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning**|Shenghao Ye et.al.|[2612.43552](http://arxiv.org/abs/2612.43552)|null|
 |**2026-12-27**|**Critical Points and Higher-Order Zeros of Eigenfunctions on Closed Surfaces**|Guiyu Xie et.al.|[2612.43548](http://arxiv.org/abs/2612.43548)|null|
 |**2026-12-27**|**The maximum number of perfect matchings of 3-connected cubic graphs**|Wei Li et.al.|[2612.43547](http://arxiv.org/abs/2612.43547)|null|
@@ -9606,6 +9648,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086](http://arxiv.org/abs/2612.47086)|null|
+|**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[2612.47085](http://arxiv.org/abs/2612.47085)|null|
+|**2026-12-29**|**Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation**|Dario Garigliotti et.al.|[2612.47078](http://arxiv.org/abs/2612.47078)|null|
+|**2026-12-29**|**Toward Calibrating Mental Models of LLM-Infused Search through Onboarding**|Huang Oliver et.al.|[2612.47068](http://arxiv.org/abs/2612.47068)|null|
+|**2026-12-29**|**How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures**|Akilan Ramasamy et.al.|[2612.47067](http://arxiv.org/abs/2612.47067)|null|
+|**2026-12-29**|**Discovering Efficient Formulas from Code World Models**|Kai Ruan et.al.|[2612.47064](http://arxiv.org/abs/2612.47064)|null|
+|**2026-12-29**|**Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding**|Jikai Wang et.al.|[2612.47059](http://arxiv.org/abs/2612.47059)|null|
+|**2026-12-29**|**Unlocking reliable dexterous manipulation from real-world online learning through a soft hand**|Longyan Wu et.al.|[2612.47051](http://arxiv.org/abs/2612.47051)|null|
+|**2026-12-29**|**Unlocking Precomputation for Temporal Link Prediction**|Xiaoteng Fan et.al.|[2612.47049](http://arxiv.org/abs/2612.47049)|null|
+|**2026-12-29**|**Clew: Using Predicted Flag Effects to Reduce Code Size**|Reza Sajjadinasab et.al.|[2612.47047](http://arxiv.org/abs/2612.47047)|null|
 |**2026-12-27**|**Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models**|Hongyi Wu et.al.|[2612.43553](http://arxiv.org/abs/2612.43553)|null|
 |**2026-12-27**|**CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning**|Shenghao Ye et.al.|[2612.43552](http://arxiv.org/abs/2612.43552)|null|
 |**2026-12-27**|**Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers**|Zikang Yu et.al.|[2612.43551](http://arxiv.org/abs/2612.43551)|null|
