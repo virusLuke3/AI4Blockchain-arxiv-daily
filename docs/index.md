@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Solvable Lie algebras satisfying the standard identity of degree five**|Nurlan Ismailov et.al.|[2612.48930](http://arxiv.org/abs/2612.48930)|null|
+|**2026-12-30**|**Frobenius deformations of Ramanujan's $\frac1π$ -series**|Henri Cohen et.al.|[2612.48920](http://arxiv.org/abs/2612.48920)|null|
+|**2026-12-30**|**On sets with many determined $(d+1)$ -rich hyperplanes**|Mehdi Makhul et.al.|[2612.48916](http://arxiv.org/abs/2612.48916)|null|
+|**2026-12-30**|**Harish-Chandra theorem for two-parameter quantum groups: II. Centers in all ranks and a non-isomorphism theorem**|Hengyi Wang et.al.|[2612.48912](http://arxiv.org/abs/2612.48912)|null|
+|**2026-12-30**|**Sharp stability thresholds for sinusoidal $n$-jets on the $β$ -plane**|Adrian Constantin et.al.|[2612.48907](http://arxiv.org/abs/2612.48907)|null|
+|**2026-12-30**|**KwantGPU: Drop-in GPU acceleration of Kwant for quantum-transport parameter sweeps and disorder ensembles**|Jacob R. Taylor et.al.|[2612.48903](http://arxiv.org/abs/2612.48903)|null|
+|**2026-12-30**|**Spectral non-self-adjoint block convolution operators**|Ewelina Zalot et.al.|[2612.48901](http://arxiv.org/abs/2612.48901)|null|
+|**2026-12-30**|**Comparing symbolic powers of edge ideals of k-edge weighted vew graphs**|Dipak Kumar Pradhan et.al.|[2612.48899](http://arxiv.org/abs/2612.48899)|null|
+|**2026-12-30**|**PAMPA: Photos And Multilingual Polygon Annotations**|Noé Y. Flandre et.al.|[2612.48898](http://arxiv.org/abs/2612.48898)|null|
+|**2026-12-30**|**Riemann--Hurwitz and Geometric Singularities via Arithmetic Tensor Geometry**|Chongning Wang et.al.|[2612.48896](http://arxiv.org/abs/2612.48896)|null|
 |**2026-12-29**|**Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution**|Debarghya Nandi et.al.|[2612.47095](http://arxiv.org/abs/2612.47095)|null|
 |**2026-12-29**|**Global Solutions of the Multidimensional Kuramoto-Sivashinsky-Burgers Equation Beyond the Energy-Critical Dimension: The Brownian-Time Approach in Dimensions One through Fifteen**|Hassan Allouba et.al.|[2612.47092](http://arxiv.org/abs/2612.47092)|null|
 |**2026-12-29**|**Approximation and power gains on weighted projective lines**|SSajad Salami et.al.|[2612.47089](http://arxiv.org/abs/2612.47089)|null|
@@ -2085,6 +2095,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition**|Junhao Shen et.al.|[2612.48923](http://arxiv.org/abs/2612.48923)|null|
+|**2026-12-30**|**On sets with many determined $(d+1)$ -rich hyperplanes**|Mehdi Makhul et.al.|[2612.48916](http://arxiv.org/abs/2612.48916)|null|
+|**2026-12-30**|**EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses**|Yan Zhan et.al.|[2612.48915](http://arxiv.org/abs/2612.48915)|null|
+|**2026-12-30**|**Sparsity and Microscopic Uniqueness in Divergence-Regularized Quadratic Optimal Transport**|Jiaping Yang et.al.|[2612.48914](http://arxiv.org/abs/2612.48914)|null|
+|**2026-12-30**|**Sharp stability thresholds for sinusoidal $n$-jets on the $β$ -plane**|Adrian Constantin et.al.|[2612.48907](http://arxiv.org/abs/2612.48907)|null|
+|**2026-12-30**|**Global controllability of the Navier-Stokes equations with a scalar control**|Feizheng Huang et.al.|[2612.48905](http://arxiv.org/abs/2612.48905)|null|
+|**2026-12-30**|**PAMPA: Photos And Multilingual Polygon Annotations**|Noé Y. Flandre et.al.|[2612.48898](http://arxiv.org/abs/2612.48898)|null|
+|**2026-12-30**|**PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction**|Tangtangfang Fang et.al.|[2612.48894](http://arxiv.org/abs/2612.48894)|null|
+|**2026-12-30**|**City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction**|Sourav Ghosh et.al.|[2612.48892](http://arxiv.org/abs/2612.48892)|null|
+|**2026-12-30**|**Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds**|Michael Sullins et.al.|[2612.48891](http://arxiv.org/abs/2612.48891)|null|
 |**2026-12-29**|**Rounding the Bidirected Cut Relaxation for Steiner Forest Below Two**|Morteza Alimi et.al.|[2612.47077](http://arxiv.org/abs/2612.47077)|null|
 |**2026-12-29**|**Convergence of Multigrid Methods in $L^p$- and $W^{1,p}$ -norms**|Zhenglei Li et.al.|[2612.47065](http://arxiv.org/abs/2612.47065)|null|
 |**2026-12-29**|**Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution**|Haomin Luo et.al.|[2612.47016](http://arxiv.org/abs/2612.47016)|null|
@@ -4030,6 +4050,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Density of Vertex-Transitive Graphs in the Homomorphism Order**|Muhammad Abu Radi et.al.|[2612.48928](http://arxiv.org/abs/2612.48928)|null|
+|**2026-12-30**|**AI Agents Replacing Human Players: Application in Game Balancing**|Carlos J. Costa et.al.|[2612.48927](http://arxiv.org/abs/2612.48927)|null|
+|**2026-12-30**|**Recursive Integration-By-Parts Reduction and Differential Equations for Schwarzschild Perturbations at Arbitrary Order**|Jiaqi Chen et.al.|[2612.48926](http://arxiv.org/abs/2612.48926)|null|
+|**2026-12-30**|**Lepton Number Violation in the Type-II Seesaw Model at a Muon Collider**|K. S. Babu et.al.|[2612.48922](http://arxiv.org/abs/2612.48922)|null|
+|**2026-12-30**|**SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays**|Danielle Yaffe et.al.|[2612.48919](http://arxiv.org/abs/2612.48919)|null|
+|**2026-12-30**|**On sets with many determined $(d+1)$ -rich hyperplanes**|Mehdi Makhul et.al.|[2612.48916](http://arxiv.org/abs/2612.48916)|null|
+|**2026-12-30**|**Sparsity and Microscopic Uniqueness in Divergence-Regularized Quadratic Optimal Transport**|Jiaping Yang et.al.|[2612.48914](http://arxiv.org/abs/2612.48914)|null|
+|**2026-12-30**|**NIP and distality of enriched structures, and tame expansions of $(\mathbb{N},<)$ and the real field**|Jakob Schreiber et.al.|[2612.48909](http://arxiv.org/abs/2612.48909)|null|
+|**2026-12-30**|**Complex geometric optics and the local Calderón problem**|Ali Feizmohammadi et.al.|[2612.48908](http://arxiv.org/abs/2612.48908)|null|
+|**2026-12-30**|**Sharp stability thresholds for sinusoidal $n$-jets on the $β$ -plane**|Adrian Constantin et.al.|[2612.48907](http://arxiv.org/abs/2612.48907)|null|
 |**2026-12-29**|**A roadmap for laser-plasma acceleration of spin-polarized protons and electrons**|Lars Reichwein et.al.|[2612.47096](http://arxiv.org/abs/2612.47096)|null|
 |**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[2612.47085](http://arxiv.org/abs/2612.47085)|null|
 |**2026-12-29**|**Information Freshness with Multi-Channel Rateless Codes**|Subhankar Banerjee et.al.|[2612.47076](http://arxiv.org/abs/2612.47076)|null|
@@ -5886,6 +5916,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**AI Agents Replacing Human Players: Application in Game Balancing**|Carlos J. Costa et.al.|[2612.48927](http://arxiv.org/abs/2612.48927)|null|
+|**2026-12-30**|**Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts**|William Watson et.al.|[2612.48925](http://arxiv.org/abs/2612.48925)|null|
+|**2026-12-30**|**ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition**|Junhao Shen et.al.|[2612.48923](http://arxiv.org/abs/2612.48923)|null|
+|**2026-12-30**|**The Finite Model Property for IKt4 and IKtS4**|Fei Liang et.al.|[2612.48921](http://arxiv.org/abs/2612.48921)|null|
+|**2026-12-30**|**SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala**|K. M. S. S. Kumarasingha et.al.|[2612.48917](http://arxiv.org/abs/2612.48917)|null|
+|**2026-12-30**|**NIP and distality of enriched structures, and tame expansions of $(\mathbb{N},<)$ and the real field**|Jakob Schreiber et.al.|[2612.48909](http://arxiv.org/abs/2612.48909)|null|
+|**2026-12-30**|**PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction**|Tangtangfang Fang et.al.|[2612.48894](http://arxiv.org/abs/2612.48894)|null|
+|**2026-12-30**|**HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics**|Cyrin Neeraj et.al.|[2612.48890](http://arxiv.org/abs/2612.48890)|null|
+|**2026-12-30**|**Reproducing Three Knowledge Tracing Models**|Haiwei Yu et.al.|[2612.48888](http://arxiv.org/abs/2612.48888)|null|
+|**2026-12-30**|**What Must an Agent Remember to Undo Its Work?**|Tianyi Huang et.al.|[2612.48887](http://arxiv.org/abs/2612.48887)|null|
 |**2026-12-28**|**DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States**|Hayatullah Hassanpour et.al.|[2612.44320](http://arxiv.org/abs/2612.44320)|null|
 |**2026-12-27**|**From the symmetry to the dynamical algebra of the generic superintegrable model on the two-sphere**|Nicolas Crampé et.al.|[2612.43549](http://arxiv.org/abs/2612.43549)|null|
 |**2026-12-27**|**What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States**|Junhao Zhang et.al.|[2612.43540](http://arxiv.org/abs/2612.43540)|null|
@@ -7733,6 +7773,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Solvable Lie algebras satisfying the standard identity of degree five**|Nurlan Ismailov et.al.|[2612.48930](http://arxiv.org/abs/2612.48930)|null|
+|**2026-12-30**|**Jump-induced quantum exceptional points in the dissipative Jaynes-Cummings model**|Aritra Ghosh et.al.|[2612.48929](http://arxiv.org/abs/2612.48929)|null|
+|**2026-12-30**|**Density of Vertex-Transitive Graphs in the Homomorphism Order**|Muhammad Abu Radi et.al.|[2612.48928](http://arxiv.org/abs/2612.48928)|null|
+|**2026-12-30**|**Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts**|William Watson et.al.|[2612.48925](http://arxiv.org/abs/2612.48925)|null|
+|**2026-12-30**|**Bifurcation of quasilinear overdetermined problems from cylinders**|Yuanyuan Lian et.al.|[2612.48924](http://arxiv.org/abs/2612.48924)|null|
+|**2026-12-30**|**Frobenius deformations of Ramanujan's $\frac1π$ -series**|Henri Cohen et.al.|[2612.48920](http://arxiv.org/abs/2612.48920)|null|
+|**2026-12-30**|**The Frobenius homomorphism for hyper Yangians**|Hao Chang et.al.|[2612.48918](http://arxiv.org/abs/2612.48918)|null|
+|**2026-12-30**|**SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala**|K. M. S. S. Kumarasingha et.al.|[2612.48917](http://arxiv.org/abs/2612.48917)|null|
+|**2026-12-30**|**On sets with many determined $(d+1)$ -rich hyperplanes**|Mehdi Makhul et.al.|[2612.48916](http://arxiv.org/abs/2612.48916)|null|
+|**2026-12-30**|**EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses**|Yan Zhan et.al.|[2612.48915](http://arxiv.org/abs/2612.48915)|null|
 |**2026-12-29**|**A roadmap for laser-plasma acceleration of spin-polarized protons and electrons**|Lars Reichwein et.al.|[2612.47096](http://arxiv.org/abs/2612.47096)|null|
 |**2026-12-29**|**Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution**|Debarghya Nandi et.al.|[2612.47095](http://arxiv.org/abs/2612.47095)|null|
 |**2026-12-29**|**Global Solutions of the Multidimensional Kuramoto-Sivashinsky-Burgers Equation Beyond the Energy-Critical Dimension: The Brownian-Time Approach in Dimensions One through Fifteen**|Hassan Allouba et.al.|[2612.47092](http://arxiv.org/abs/2612.47092)|null|
@@ -9648,6 +9698,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**AI Agents Replacing Human Players: Application in Game Balancing**|Carlos J. Costa et.al.|[2612.48927](http://arxiv.org/abs/2612.48927)|null|
+|**2026-12-30**|**Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts**|William Watson et.al.|[2612.48925](http://arxiv.org/abs/2612.48925)|null|
+|**2026-12-30**|**Bifurcation of quasilinear overdetermined problems from cylinders**|Yuanyuan Lian et.al.|[2612.48924](http://arxiv.org/abs/2612.48924)|null|
+|**2026-12-30**|**ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition**|Junhao Shen et.al.|[2612.48923](http://arxiv.org/abs/2612.48923)|null|
+|**2026-12-30**|**SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays**|Danielle Yaffe et.al.|[2612.48919](http://arxiv.org/abs/2612.48919)|null|
+|**2026-12-30**|**EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses**|Yan Zhan et.al.|[2612.48915](http://arxiv.org/abs/2612.48915)|null|
+|**2026-12-30**|**Sparsity and Microscopic Uniqueness in Divergence-Regularized Quadratic Optimal Transport**|Jiaping Yang et.al.|[2612.48914](http://arxiv.org/abs/2612.48914)|null|
+|**2026-12-30**|**Complex geometric optics and the local Calderón problem**|Ali Feizmohammadi et.al.|[2612.48908](http://arxiv.org/abs/2612.48908)|null|
+|**2026-12-30**|**Sharp stability thresholds for sinusoidal $n$-jets on the $β$ -plane**|Adrian Constantin et.al.|[2612.48907](http://arxiv.org/abs/2612.48907)|null|
+|**2026-12-30**|**Global controllability of the Navier-Stokes equations with a scalar control**|Feizheng Huang et.al.|[2612.48905](http://arxiv.org/abs/2612.48905)|null|
 |**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086](http://arxiv.org/abs/2612.47086)|null|
 |**2026-12-29**|**False Witnesses: When Irrelevant Facts Change Transformer Answers**|Xianquan Yan et.al.|[2612.47085](http://arxiv.org/abs/2612.47085)|null|
 |**2026-12-29**|**Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation**|Dario Garigliotti et.al.|[2612.47078](http://arxiv.org/abs/2612.47078)|null|
