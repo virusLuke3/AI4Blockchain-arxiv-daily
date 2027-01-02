@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2027.01.01
+## Updated on 2027.01.02
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## AI+Blockchain
@@ -129,6 +129,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**A generative algorithm for atomically heterogeneous materials**|Kamil Iwanowski et.al.|[2612.51200](http://arxiv.org/abs/2612.51200)|null|
+|**2026-12-31**|**Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction**|Stefan Đorđ ević et.al.|[2612.51198](http://arxiv.org/abs/2612.51198)|null|
+|**2026-12-31**|**Topological aspects of Anosov representations**|Fanny Kassel et.al.|[2612.51195](http://arxiv.org/abs/2612.51195)|null|
+|**2026-12-31**|**Strong fixed points of random permutations**|Charles Burnette et.al.|[2612.51193](http://arxiv.org/abs/2612.51193)|null|
+|**2026-12-31**|**DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models**|Junyu Zhang et.al.|[2612.51192](http://arxiv.org/abs/2612.51192)|null|
+|**2026-12-31**|**Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport**|Alexis Farman et.al.|[2612.51191](http://arxiv.org/abs/2612.51191)|null|
+|**2026-12-31**|**A counterexample to the Heppes-Lenz conjecture on coverings of the plane**|Alexander Tolmachev et.al.|[2612.51190](http://arxiv.org/abs/2612.51190)|null|
+|**2026-12-31**|**Microscopic Proof of Spin Transport and Crossover Exponents in the XXZ Chain at Infinite Temperature**|Kazuaki Takasan et.al.|[2612.51189](http://arxiv.org/abs/2612.51189)|null|
+|**2026-12-31**|**Deformations of $\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects**|Matthew Heydeman et.al.|[2612.51188](http://arxiv.org/abs/2612.51188)|null|
+|**2026-12-31**|**Hammock descent and the crown dichotomy for $Σ$ -pure-injectivity over tame hereditary string algebras**|Shantanu Sardar et.al.|[2612.51187](http://arxiv.org/abs/2612.51187)|null|
 |**2026-12-31**|**Asymptotic anytime-valid simultaneous confidence regions for distribution functions**|Leheng Cai et.al.|[2612.50959](http://arxiv.org/abs/2612.50959)|null|
 |**2026-12-31**|**Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation**|Yueyang Liu et.al.|[2612.50958](http://arxiv.org/abs/2612.50958)|null|
 |**2026-12-31**|**Comparing Hybrid KEM Combiners Across Component Pairs**|Mohammadreza Khellat et.al.|[2612.50957](http://arxiv.org/abs/2612.50957)|null|
@@ -2105,6 +2115,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins**|Gyeongrak Choe et.al.|[2612.51199](http://arxiv.org/abs/2612.51199)|null|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Jiahua Dong et.al.|[2612.51197](http://arxiv.org/abs/2612.51197)|null|
+|**2026-12-31**|**A counterexample to the Heppes-Lenz conjecture on coverings of the plane**|Alexander Tolmachev et.al.|[2612.51190](http://arxiv.org/abs/2612.51190)|null|
+|**2026-12-31**|**Deformations of $\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects**|Matthew Heydeman et.al.|[2612.51188](http://arxiv.org/abs/2612.51188)|null|
+|**2026-12-31**|**Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior**|Samarth Raina et.al.|[2612.51184](http://arxiv.org/abs/2612.51184)|null|
+|**2026-12-31**|**Asymptotically optimal sequential unitary transposition**|Dmitry Grinko et.al.|[2612.51182](http://arxiv.org/abs/2612.51182)|null|
+|**2026-12-31**|**Boosting Your Confidence with Gradient Clipping under Heavy-Tailed Noise**|Junchi Yang et.al.|[2612.51181](http://arxiv.org/abs/2612.51181)|null|
+|**2026-12-31**|**Clio: Long Video Generation with Memory Caching**|Arshia Izadyari et.al.|[2612.51179](http://arxiv.org/abs/2612.51179)|null|
+|**2026-12-31**|**Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model**|Florian Bourgey et.al.|[2612.51177](http://arxiv.org/abs/2612.51177)|null|
+|**2026-12-31**|**Data analytics via quantum optimization algorithms**|Arunangshu Debnath et.al.|[2612.51174](http://arxiv.org/abs/2612.51174)|null|
 |**2026-12-31**|**Comparing Hybrid KEM Combiners Across Component Pairs**|Mohammadreza Khellat et.al.|[2612.50957](http://arxiv.org/abs/2612.50957)|null|
 |**2026-12-31**|**From holonomy to electric flux: Analytical construction and tensor networks for periodic SU(2) lattice gauge theory**|Yasar Yilmaz Atas et.al.|[2612.50955](http://arxiv.org/abs/2612.50955)|null|
 |**2026-12-31**|**Sharp coordinate decompositions and explicit Fourier concentration bounds**|Ahmadreza Azimifard et.al.|[2612.50947](http://arxiv.org/abs/2612.50947)|null|
@@ -4070,6 +4090,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**A generative algorithm for atomically heterogeneous materials**|Kamil Iwanowski et.al.|[2612.51200](http://arxiv.org/abs/2612.51200)|null|
+|**2026-12-31**|**FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins**|Gyeongrak Choe et.al.|[2612.51199](http://arxiv.org/abs/2612.51199)|null|
+|**2026-12-31**|**Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction**|Stefan Đorđ ević et.al.|[2612.51198](http://arxiv.org/abs/2612.51198)|null|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Jiahua Dong et.al.|[2612.51197](http://arxiv.org/abs/2612.51197)|null|
+|**2026-12-31**|**Infinitely many primes of basic reduction for some abelian six-folds**|Enoch Guo et.al.|[2612.51196](http://arxiv.org/abs/2612.51196)|null|
+|**2026-12-31**|**Strong fixed points of random permutations**|Charles Burnette et.al.|[2612.51193](http://arxiv.org/abs/2612.51193)|null|
+|**2026-12-31**|**A counterexample to the Heppes-Lenz conjecture on coverings of the plane**|Alexander Tolmachev et.al.|[2612.51190](http://arxiv.org/abs/2612.51190)|null|
+|**2026-12-31**|**Microscopic Proof of Spin Transport and Crossover Exponents in the XXZ Chain at Infinite Temperature**|Kazuaki Takasan et.al.|[2612.51189](http://arxiv.org/abs/2612.51189)|null|
+|**2026-12-31**|**Duality and exact reduction for twisted Burnside processes**|Ivan Z. Feng et.al.|[2612.51183](http://arxiv.org/abs/2612.51183)|null|
+|**2026-12-31**|**Modified scattering and asymptotic stability of dark solitons for the Gross--Pitaevskii equation**|Justin Holmer et.al.|[2612.51180](http://arxiv.org/abs/2612.51180)|null|
 |**2026-12-31**|**Asymptotic anytime-valid simultaneous confidence regions for distribution functions**|Leheng Cai et.al.|[2612.50959](http://arxiv.org/abs/2612.50959)|null|
 |**2026-12-31**|**Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation**|Yueyang Liu et.al.|[2612.50958](http://arxiv.org/abs/2612.50958)|null|
 |**2026-12-31**|**From holonomy to electric flux: Analytical construction and tensor networks for periodic SU(2) lattice gauge theory**|Yasar Yilmaz Atas et.al.|[2612.50955](http://arxiv.org/abs/2612.50955)|null|
@@ -5946,6 +5976,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**A generative algorithm for atomically heterogeneous materials**|Kamil Iwanowski et.al.|[2612.51200](http://arxiv.org/abs/2612.51200)|null|
+|**2026-12-31**|**Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction**|Stefan Đorđ ević et.al.|[2612.51198](http://arxiv.org/abs/2612.51198)|null|
+|**2026-12-31**|**Modified scattering and asymptotic stability of dark solitons for the Gross--Pitaevskii equation**|Justin Holmer et.al.|[2612.51180](http://arxiv.org/abs/2612.51180)|null|
+|**2026-12-31**|**Electromagnetic Fields on Kerr Black Holes I: Gauge Field Reconstruction**|Roman Berens et.al.|[2612.51178](http://arxiv.org/abs/2612.51178)|null|
+|**2026-12-31**|**Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model**|Florian Bourgey et.al.|[2612.51177](http://arxiv.org/abs/2612.51177)|null|
+|**2026-12-31**|**Higher-Order Expansions and Bias Correction for Entropic Self-Transport**|Alex Kokot et.al.|[2612.51171](http://arxiv.org/abs/2612.51171)|null|
+|**2026-12-31**|**High-dimensional Bayesian Inversion with Black-box Simulators**|Dhruv V. Patel et.al.|[2612.51164](http://arxiv.org/abs/2612.51164)|null|
+|**2026-12-31**|**The core recognizes the normal subgroups of Thompson's group $F$**|Gili Golan et.al.|[2612.51163](http://arxiv.org/abs/2612.51163)|null|
+|**2026-12-31**|**Nonclassicality and noise-induced coherences in coordinate-resolved vibronic motion**|Farhan T. Chowdhury et.al.|[2612.51159](http://arxiv.org/abs/2612.51159)|null|
+|**2026-12-31**|**Fully-Dynamic Directed Steiner Tree and Strongly Connected Steiner Subgraph**|Bibek Maharjan et.al.|[2612.51158](http://arxiv.org/abs/2612.51158)|null|
 |**2026-12-31**|**Asymptotic anytime-valid simultaneous confidence regions for distribution functions**|Leheng Cai et.al.|[2612.50959](http://arxiv.org/abs/2612.50959)|null|
 |**2026-12-31**|**From holonomy to electric flux: Analytical construction and tensor networks for periodic SU(2) lattice gauge theory**|Yasar Yilmaz Atas et.al.|[2612.50955](http://arxiv.org/abs/2612.50955)|null|
 |**2026-12-31**|**Improved $Λ_b \to p$ and $Λ_b \to Λ_c$ form factors from lattice QCD and application to $|V_{ub}/V_{cb}|$ and $R(Λ_c)$**|Stefan Meinel et.al.|[2612.50954](http://arxiv.org/abs/2612.50954)|null|
@@ -7813,6 +7853,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**A generative algorithm for atomically heterogeneous materials**|Kamil Iwanowski et.al.|[2612.51200](http://arxiv.org/abs/2612.51200)|null|
+|**2026-12-31**|**Infinitely many primes of basic reduction for some abelian six-folds**|Enoch Guo et.al.|[2612.51196](http://arxiv.org/abs/2612.51196)|null|
+|**2026-12-31**|**Topological aspects of Anosov representations**|Fanny Kassel et.al.|[2612.51195](http://arxiv.org/abs/2612.51195)|null|
+|**2026-12-31**|**Strong fixed points of random permutations**|Charles Burnette et.al.|[2612.51193](http://arxiv.org/abs/2612.51193)|null|
+|**2026-12-31**|**DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models**|Junyu Zhang et.al.|[2612.51192](http://arxiv.org/abs/2612.51192)|null|
+|**2026-12-31**|**Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport**|Alexis Farman et.al.|[2612.51191](http://arxiv.org/abs/2612.51191)|null|
+|**2026-12-31**|**Microscopic Proof of Spin Transport and Crossover Exponents in the XXZ Chain at Infinite Temperature**|Kazuaki Takasan et.al.|[2612.51189](http://arxiv.org/abs/2612.51189)|null|
+|**2026-12-31**|**Deformations of $\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects**|Matthew Heydeman et.al.|[2612.51188](http://arxiv.org/abs/2612.51188)|null|
+|**2026-12-31**|**Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior**|Samarth Raina et.al.|[2612.51184](http://arxiv.org/abs/2612.51184)|null|
+|**2026-12-31**|**Boosting Your Confidence with Gradient Clipping under Heavy-Tailed Noise**|Junchi Yang et.al.|[2612.51181](http://arxiv.org/abs/2612.51181)|null|
 |**2026-12-31**|**Asymptotic anytime-valid simultaneous confidence regions for distribution functions**|Leheng Cai et.al.|[2612.50959](http://arxiv.org/abs/2612.50959)|null|
 |**2026-12-31**|**Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation**|Yueyang Liu et.al.|[2612.50958](http://arxiv.org/abs/2612.50958)|null|
 |**2026-12-31**|**Comparing Hybrid KEM Combiners Across Component Pairs**|Mohammadreza Khellat et.al.|[2612.50957](http://arxiv.org/abs/2612.50957)|null|
@@ -9748,6 +9798,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**A generative algorithm for atomically heterogeneous materials**|Kamil Iwanowski et.al.|[2612.51200](http://arxiv.org/abs/2612.51200)|null|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Jiahua Dong et.al.|[2612.51197](http://arxiv.org/abs/2612.51197)|null|
+|**2026-12-31**|**(Don't) Mind the Gap II**|Enya McCarthy et.al.|[2612.51194](http://arxiv.org/abs/2612.51194)|null|
+|**2026-12-31**|**DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models**|Junyu Zhang et.al.|[2612.51192](http://arxiv.org/abs/2612.51192)|null|
+|**2026-12-31**|**Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport**|Alexis Farman et.al.|[2612.51191](http://arxiv.org/abs/2612.51191)|null|
+|**2026-12-31**|**A counterexample to the Heppes-Lenz conjecture on coverings of the plane**|Alexander Tolmachev et.al.|[2612.51190](http://arxiv.org/abs/2612.51190)|null|
+|**2026-12-31**|**Hammock descent and the crown dichotomy for $Σ$ -pure-injectivity over tame hereditary string algebras**|Shantanu Sardar et.al.|[2612.51187](http://arxiv.org/abs/2612.51187)|null|
+|**2026-12-31**|**Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior**|Samarth Raina et.al.|[2612.51184](http://arxiv.org/abs/2612.51184)|null|
+|**2026-12-31**|**Asymptotically optimal sequential unitary transposition**|Dmitry Grinko et.al.|[2612.51182](http://arxiv.org/abs/2612.51182)|null|
+|**2026-12-31**|**Boosting Your Confidence with Gradient Clipping under Heavy-Tailed Noise**|Junchi Yang et.al.|[2612.51181](http://arxiv.org/abs/2612.51181)|null|
 |**2026-12-31**|**Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation**|Yueyang Liu et.al.|[2612.50958](http://arxiv.org/abs/2612.50958)|null|
 |**2026-12-31**|**The critical exponent for stable cylindrical solutions of the Lane-Emden equation on the Heisenberg group**|Rongzhen Shi et.al.|[2612.50956](http://arxiv.org/abs/2612.50956)|null|
 |**2026-12-31**|**From holonomy to electric flux: Analytical construction and tensor networks for periodic SU(2) lattice gauge theory**|Yasar Yilmaz Atas et.al.|[2612.50955](http://arxiv.org/abs/2612.50955)|null|
